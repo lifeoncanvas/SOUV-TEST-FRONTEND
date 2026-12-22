@@ -15,16 +15,13 @@ const SHIPPING = [
   ['STANDARD', 'Standard delivery', '3–5 working days after production'],
 ];
 const UK_NAMES = /^(u\.?k\.?|gb|united kingdom|great britain|england|scotland|wales|northern ireland)$/i;
+const UK_POSTCODE = /^(GIR\s?0AA|([A-Z]{1,2}\d[A-Z\d]?)\s?\d[A-Z]{2})$/i;
 
 
 function getDeliveryEstimate(address) {
-  const country = (address?.country || '').toLowerCase().trim();
-  const isUK = !country || UK_NAMES.test(country);
-  
-  // Handcrafted production: 1–2 business days
-  // Standard transit: 3–5 working days (domestic) or 6–10 working days (international)
-  const minDays = isUK ? 4 : 7;
-  const maxDays = isUK ? 7 : 12;
+  // UK-only delivery: 1–2 business days preparation + 3–5 working days tracked courier transit
+  const minDays = 4;
+  const maxDays = 7;
 
   function addBusinessDays(date, days) {
     const result = new Date(date);
@@ -43,17 +40,16 @@ function getDeliveryEstimate(address) {
 
   const opts = { weekday: 'short', day: 'numeric', month: 'short' };
   const range = `${start.toLocaleDateString('en-GB', opts)} – ${end.toLocaleDateString('en-GB', opts)}`;
-  const transitTime = isUK ? '3–5 working days' : '6–10 working days';
-  const destination = [address?.city, address?.postalCode, address?.country].filter(Boolean).join(', ');
+  const transitTime = '3–5 working days';
+  const destination = [address?.city, address?.postalCode, 'United Kingdom'].filter(Boolean).join(', ');
 
   return { range, transitTime, destination };
 }
 const PAYPAL = ['PAYPAL', 'PayPal / Debit or Credit Card', 'Pay now with your PayPal account or debit/credit card via PayPal. Your order is confirmed straight away.'];
 const MANUAL_PAYMENT = [
-  ['PAY_ON_CONFIRMATION', 'Pay after proof approval', 'We email a proof and a secure payment link. Ideal for personalised orders.'],
   ['BANK_TRANSFER', 'Bank transfer', 'Transfer using your order number as reference. Details are emailed to you.'],
 ];
-const EMPTY_ADDR = { fullName: '', phone: '', line1: '', line2: '', city: '', region: '', postalCode: '', country: '' };
+const EMPTY_ADDR = { fullName: '', phone: '', line1: '', line2: '', city: '', region: '', postalCode: '', country: 'United Kingdom' };
 
 export default function Checkout() {
   const { cart, setCart, user, refreshCart } = useApp();
@@ -64,7 +60,7 @@ export default function Checkout() {
   const [savedAddresses, setSavedAddresses] = useState([]);
   const [saveAddress, setSaveAddress] = useState(true);
   const [shippingMethod, setShippingMethod] = useState('STANDARD');
-  const [paymentMethod, setPaymentMethod] = useState('PAY_ON_CONFIRMATION');
+  const [paymentMethod, setPaymentMethod] = useState('BANK_TRANSFER');
   const [notes, setNotes] = useState('');
   const [errors, setErrors] = useState({});
   const [submitError, setSubmitError] = useState('');
@@ -108,6 +104,12 @@ export default function Checkout() {
     if (!customer.customerName.trim()) e.customerName = 'Please enter your name.';
     if (customer.phone && !/^[+0-9 ()-]{6,40}$/.test(customer.phone)) e.phone = 'Please enter a valid phone number.';
     ['fullName', 'line1', 'city', 'postalCode', 'country'].forEach((k) => { if (!address[k]?.trim()) e[`a.${k}`] = 'Required'; });
+    if (address.postalCode?.trim() && !UK_POSTCODE.test(address.postalCode.trim())) {
+      e['a.postalCode'] = 'Please enter a valid UK postcode (e.g. SW1A 1AA).';
+    }
+    if (address.country?.trim() && !UK_NAMES.test(address.country.trim())) {
+      e['a.country'] = 'Sorry, we currently deliver within the United Kingdom only.';
+    }
     setErrors(e);
     return Object.keys(e).length === 0;
   };
@@ -179,12 +181,16 @@ export default function Checkout() {
                     </div>
                   )}
                   <div className="mt-6 grid gap-6 sm:grid-cols-2">
-                    {[['fullName', 'Recipient name', 'name'], ['phone', 'Recipient phone (optional)', 'tel'], ['line1', 'Address line 1', 'address-line1'], ['line2', 'Address line 2 (optional)', 'address-line2'], ['city', 'Town / City', 'address-level2'], ['region', 'County / State (optional)', 'address-level1'], ['postalCode', 'Postcode', 'postal-code'], ['country', 'Country', 'country-name']].map(([k, label, ac]) => (
+                    {[['fullName', 'Recipient name', 'name'], ['phone', 'Recipient phone (optional)', 'tel'], ['line1', 'Address line 1', 'address-line1'], ['line2', 'Address line 2 (optional)', 'address-line2'], ['city', 'Town / City', 'address-level2'], ['region', 'County (optional)', 'address-level1'], ['postalCode', 'UK Postcode', 'postal-code', 'e.g. SW1A 1AA']].map(([k, label, ac, ph]) => (
                       <Field key={k} label={label} error={errors[`a.${k}`] || errors[`shippingAddress.${k}`]}>
-                        <input autoComplete={ac} className="field" value={address[k] || ''} onChange={(e) => setAddress({ ...address, [k]: e.target.value, id: undefined })} />
+                        <input autoComplete={ac} placeholder={ph} className="field" value={address[k] || ''} onChange={(e) => setAddress({ ...address, [k]: e.target.value, id: undefined })} />
                       </Field>
                     ))}
+                    <Field label="Country (UK delivery only)" error={errors['a.country'] || errors['shippingAddress.country']}>
+                      <input autoComplete="country-name" className="field bg-linen/70 text-espresso-muted cursor-not-allowed" value="United Kingdom" readOnly />
+                    </Field>
                   </div>
+                  <p className="mt-3 text-xs text-espresso-muted">We currently deliver within the United Kingdom only.</p>
                   {user && (
                     <label className="mt-6 flex items-center gap-3 text-sm">
                       <input type="checkbox" checked={saveAddress} onChange={(e) => setSaveAddress(e.target.checked)} className="h-4 w-4 rounded-none border-espresso/30 text-espresso" />
@@ -221,7 +227,7 @@ export default function Checkout() {
                             className="mt-1 text-espresso"
                           />
                           <div>
-                            <span className="block text-sm font-medium">Standard delivery</span>
+                            <span className="block text-sm font-medium">UK standard delivery</span>
                             <p className="mt-1 text-xs text-espresso-muted">
                               Hand-finished and securely packaged. Dispatched from our studio within 1–2 working days.
                             </p>
@@ -273,25 +279,32 @@ export default function Checkout() {
                 <dl className="grid gap-6 border border-espresso/10 bg-linen/40 p-6 text-sm sm:grid-cols-2">
                   <div><dt className="label">Contact</dt><dd>{customer.customerName}<br />{customer.email}<br />{customer.phone}</dd></div>
                   <div><dt className="label">Deliver to</dt><dd>{address.fullName}<br />{address.line1}{address.line2 && <>, {address.line2}</>}<br />{address.city} {address.postalCode}<br />{address.country}</dd></div>
-                  <div><dt className="label">Shipping</dt><dd>Standard delivery ({estimate.range})</dd></div>
+                  <div><dt className="label">Shipping</dt><dd>UK standard delivery ({estimate.range})</dd></div>
                   <div><dt className="label">Payment</dt><dd>{PAYMENT.find(([v]) => v === paymentMethod)[1]}</dd></div>
                 </dl>
                 <p className="text-xs text-espresso-muted">By placing your order you agree to our <Link to="/policies/terms" className="underline">terms</Link> and <Link to="/policies/returns" className="underline">returns policy</Link>. Personalised pieces are made to order.</p>
                 <Captcha onToken={setCaptcha} resetKey={captchaReset} />
                 {submitError && <Notice tone="error">{submitError}</Notice>}
-                {paymentMethod === 'PAYPAL' && config?.paypalEnabled ? (
-                  <div className="space-y-4">
-                    <PayPalCheckout
-                      config={config}
-                      buildBody={checkoutBody}
-                      captchaToken={captcha}
-                      onStart={() => setSubmitError('')}
-                      onOrderCreated={() => setCaptchaReset((n) => n + 1)}
-                      onPaid={finish}
-                      onProblem={(message) => { setSubmitError(message); setCaptchaReset((n) => n + 1); }}
-                    />
-                    <button className="btn-outline" onClick={() => setStep(2)}>Back</button>
-                  </div>
+                {paymentMethod === 'PAYPAL' ? (
+                  config?.paypalEnabled ? (
+                    <div className="space-y-4">
+                      <PayPalCheckout
+                        config={config}
+                        buildBody={checkoutBody}
+                        captchaToken={captcha}
+                        onStart={() => setSubmitError('')}
+                        onOrderCreated={() => setCaptchaReset((n) => n + 1)}
+                        onPaid={finish}
+                        onProblem={(message) => { setSubmitError(message); setCaptchaReset((n) => n + 1); }}
+                      />
+                      <button className="btn-outline" onClick={() => setStep(2)}>Back</button>
+                    </div>
+                  ) : (
+                    <div className="space-y-4">
+                      <Notice tone="error">Online PayPal / card payment is not configured on this server yet, so your order cannot be placed with PayPal right now. Please go back and choose Bank transfer, or try again shortly.</Notice>
+                      <button className="btn-outline" onClick={() => setStep(2)}>Back</button>
+                    </div>
+                  )
                 ) : (
                   <div className="flex flex-col gap-3 sm:flex-row">
                     <button className="btn-outline" onClick={() => setStep(2)} disabled={busy}>Back</button>
