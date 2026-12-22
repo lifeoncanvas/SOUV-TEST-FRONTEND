@@ -71,6 +71,11 @@ export default function Header() {
             </nav>
             <div className="flex items-center justify-end gap-0.5">
               <button className={iconBtn} onClick={() => setSearchOpen(true)} aria-label="Search"><Search size={18} strokeWidth={1.6} /></button>
+              {user?.admin && (
+                <Link to="/admin" className="hidden items-center rounded-full border border-gold/60 bg-champagne/60 px-3.5 py-1.5 text-[11px] font-medium uppercase tracking-wide2 text-espresso transition hover:border-espresso hover:bg-espresso hover:text-ivory sm:inline-flex">
+                  Admin
+                </Link>
+              )}
               <Link to={user ? (user.admin ? '/admin' : '/account') : '/login'} className={`${iconBtn} hidden sm:flex`} aria-label={user ? 'Your account' : 'Sign in'}>
                 <User size={18} strokeWidth={1.6} />
               </Link>
@@ -109,6 +114,7 @@ export default function Header() {
           </nav>
           <div className="grid gap-3 border-t border-espresso/10 p-5">
             <Link to="/shop" className="btn-dark">Shop Now</Link>
+            {user?.admin && <Link to="/admin" className="btn-outline">Admin Portal</Link>}
             <Link to={user ? '/account' : '/login'} className="btn-outline">{user ? 'My Account' : 'Sign In'}</Link>
           </div>
         </aside>

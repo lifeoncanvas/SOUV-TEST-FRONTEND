@@ -89,7 +89,9 @@ export default function Footer() {
       <Ornament className="opacity-60" />
       <div className="container-site flex flex-col gap-5 py-8 text-xs text-champagne/60 md:flex-row md:items-center md:justify-between">
         <p>© {new Date().getFullYear()} LICHT Signature Souvenirs. All rights reserved. <span className="text-champagne/40">·</span> <span className="font-mono uppercase tracking-[0.14em] text-gold-soft">BROUGHT TO YOU BY LOVEWORLD.</span></p>
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center gap-3">
+          <Link to="/admin" className="hover:text-white">Admin Portal</Link>
+          <span className="text-champagne/40">·</span>
           <Link to="/policies/privacy" className="hover:text-white">Privacy Policy</Link>
           <span className="text-champagne/40">-</span>
           <Link to="/policies/terms" className="hover:text-white">Terms and Conditions</Link>
