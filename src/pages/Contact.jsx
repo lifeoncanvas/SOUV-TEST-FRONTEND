@@ -32,7 +32,6 @@ export default function Contact() {
               </li>
             ))}
           </ul>
-          {c.note && <p className="mt-8 text-xs text-gold-deep">{c.note}</p>}
         </aside>
         <div>
           <h2 className="display-md mb-10">Send a message</h2>

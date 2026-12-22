@@ -1843,13 +1843,12 @@
    ]
   },
   "contact": {
-   "email": "hello@licht-signature.example",
-   "phone": "+00 0000 000000",
-   "whatsapp": "+00 0000 000000",
+   "email": "info@lichtsignaturesouvenirs.store",
+   "phone": "07831 082965",
+   "whatsapp": "",
    "instagram": "@lichtsignature",
-   "location": "Studio address to be confirmed",
-   "hours": "Mon–Fri, 9:00–17:30",
-   "note": "Placeholder contact details — replace in Admin → Content → contact."
+   "location": "",
+   "hours": "Mon–Fri, 9:00–17:30"
   },
   "corporate": {
    "heading": "Corporate Gifting, With a Signature Touch.",
