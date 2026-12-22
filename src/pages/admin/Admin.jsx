@@ -1,19 +1,23 @@
 import { useEffect, useState } from 'react';
 import { Link, Navigate, NavLink, Route, Routes } from 'react-router-dom';
-import { LayoutDashboard, Package, ShoppingCart, Inbox, Users, FileText, Quote, HelpCircle, Tag, Star, Mail, Folder, LogOut, Menu, X, ExternalLink } from 'lucide-react';
+import { LayoutDashboard, Package, ShoppingCart, CreditCard, Truck, Inbox, Users, FileText, Quote, HelpCircle, Tag, Star, Mail, Folder, LogOut, Menu, X, ExternalLink } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { api } from '../../lib/api';
 import { date, money, titleCase } from '../../lib/format';
 import { PageLoader, Seo, Spinner } from '../../components/ui';
 import Products from './Products';
 import { Orders, Enquiries, Customers } from './Operations';
+import { Payments, Delivery } from './Fulfillment';
 import { ContentEditor, Testimonials, Faqs, Coupons, Reviews, Newsletter, Categories } from './ContentAdmin';
 
 const NAV = [
-  ['', 'Dashboard', LayoutDashboard], ['orders', 'Orders', ShoppingCart], ['enquiries', 'Enquiries', Inbox],
-  ['products', 'Products', Package], ['categories', 'Categories', Folder], ['customers', 'Customers', Users],
-  ['content', 'Site content', FileText], ['testimonials', 'Testimonials', Quote], ['faqs', 'FAQs', HelpCircle],
-  ['coupons', 'Coupons', Tag], ['reviews', 'Reviews', Star], ['newsletter', 'Newsletter', Mail],
+  ['', 'Dashboard', LayoutDashboard], ['orders', 'Orders', ShoppingCart],
+  ['payments', 'Payments', CreditCard], ['delivery', 'Delivery', Truck],
+  ['enquiries', 'Enquiries', Inbox], ['products', 'Products', Package],
+  ['categories', 'Categories', Folder], ['customers', 'Customers', Users],
+  ['content', 'Site content', FileText], ['testimonials', 'Testimonials', Quote],
+  ['faqs', 'FAQs', HelpCircle], ['coupons', 'Coupons', Tag],
+  ['reviews', 'Reviews', Star], ['newsletter', 'Newsletter', Mail],
 ];
 
 export default function Admin() {
@@ -64,6 +68,8 @@ export default function Admin() {
           <Routes>
             <Route index element={<Dashboard />} />
             <Route path="orders/*" element={<Orders />} />
+            <Route path="payments" element={<Payments />} />
+            <Route path="delivery" element={<Delivery />} />
             <Route path="enquiries" element={<Enquiries />} />
             <Route path="products/*" element={<Products />} />
             <Route path="categories" element={<Categories />} />
@@ -141,8 +147,8 @@ function Dashboard() {
   if (error) return <p className="text-red-800">{error}</p>;
   if (!d) return <div className="flex justify-center py-20"><Spinner /></div>;
   const stats = [
-    ['Total orders', d.totalOrders, '/admin/orders'], ['Revenue (paid)', money(d.totalRevenue), '/admin/orders?paymentStatus=PAID'],
-    ['Pending orders', d.pendingOrders, '/admin/orders?status=PENDING'], ['Completed orders', d.completedOrders, '/admin/orders?status=DELIVERED'],
+    ['Total orders', d.totalOrders, '/admin/orders'], ['Revenue (paid)', money(d.totalRevenue), '/admin/payments?paymentStatus=PAID'],
+    ['Pending orders', d.pendingOrders, '/admin/orders?status=PENDING'], ['Completed orders', d.completedOrders, '/admin/delivery?status=DELIVERED'],
     ['Customers', d.totalCustomers, '/admin/customers'], ['New enquiries', d.newEnquiries, '/admin/enquiries'],
   ];
   return (

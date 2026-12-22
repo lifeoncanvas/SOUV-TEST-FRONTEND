@@ -33,37 +33,88 @@ export function Orders() {
 }
 
 function OrderList() {
+  const { notify } = useApp();
   const [params, setParams] = useSearchParams();
   const [q, setQ] = useState('');
   const [data, setData] = useState(null);
+  const [error, setError] = useState('');
+  const [busyId, setBusyId] = useState(null);
   const status = params.get('status') || '';
   const paymentStatus = params.get('paymentStatus') || '';
   const page = Number(params.get('page') || 0);
   const set = (k, v) => { const n = new URLSearchParams(params); v ? n.set(k, v) : n.delete(k); if (k !== 'page') n.delete('page'); setParams(n, { replace: true }); };
+  const load = () => {
+    setError('');
+    api(`/api/admin/orders${qs({ q, status, paymentStatus, page })}`).then(setData).catch((e) => setError(e.message));
+  };
   useEffect(() => {
-    const t = setTimeout(() => api(`/api/admin/orders${qs({ q, status, paymentStatus, page })}`).then(setData).catch(() => {}), 200);
+    const t = setTimeout(load, 200);
     return () => clearTimeout(t);
-  }, [q, status, paymentStatus, page]);
+  }, [q, status, paymentStatus, page]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const quickUpdate = async (order, patch, label) => {
+    if (patch.status === 'CANCELLED' && !window.confirm(`Cancel ${order.orderNumber}? Stock will be returned to inventory.`)) return;
+    setBusyId(order.id);
+    try {
+      const updated = await api(`/api/admin/orders/${order.id}`, { method: 'PATCH', body: patch });
+      setData((prev) => prev && { ...prev, content: prev.content.map((o) => (o.id === order.id ? updated : o)) });
+      notify(`${order.orderNumber} ${label}. Customer & notification inbox emailed.`);
+    } catch (e) {
+      notify(e.message, 'error');
+    } finally {
+      setBusyId(null);
+    }
+  };
+
   return (
     <>
       <AdminTitle title="Orders">
         <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Order no., name, email…" className="field-box !w-56 !py-2 text-sm" />
         <Select value={status} onChange={(v) => set('status', v)} options={ORDER_STATUSES} all="All statuses" />
         <Select value={paymentStatus} onChange={(v) => set('paymentStatus', v)} options={PAYMENT_STATUSES} all="All payments" />
+        <button type="button" onClick={load} className="btn-outline !min-h-[38px] !px-3 text-xs">Refresh</button>
       </AdminTitle>
-      {!data ? <Spinner /> : (
+      <div className="mb-5 flex flex-wrap gap-2">
+        {[['', 'All'], ...ORDER_STATUSES.map((s) => [s, titleCase(s)])].map(([v, label]) => (
+          <button key={v || 'all'} type="button" onClick={() => set('status', v)}
+            className={`border px-3 py-1.5 text-xs uppercase tracking-wide2 transition ${status === v ? 'border-espresso bg-espresso text-ivory' : 'border-espresso/15 bg-ivory text-espresso-muted hover:border-espresso/40 hover:text-espresso'}`}>
+            {label}
+          </button>
+        ))}
+      </div>
+      {error && <div className="mb-5"><Notice tone="error">{error}</Notice></div>}
+      {!data && !error ? <Spinner /> : data && (
         <>
-          <Table head={['Order', 'Date', 'Customer', 'Status', 'Payment', 'Total']} empty={data.content.length === 0 && 'No orders match.'}>
-            {data.content.map((o) => (
-              <tr key={o.id} className="hover:bg-champagne/30">
-                <td className="px-4 py-3"><Link to={`/admin/orders/${o.id}`} className="font-medium hover:underline">{o.orderNumber}</Link></td>
-                <td className="px-4 py-3 text-espresso-muted">{date(o.createdAt)}</td>
-                <td className="px-4 py-3">{o.customerName}<p className="text-xs text-espresso-muted">{o.email}</p></td>
-                <td className="px-4 py-3"><StatusPill value={o.status} /></td>
-                <td className="px-4 py-3"><StatusPill value={o.paymentStatus} /></td>
-                <td className="px-4 py-3 tabular-nums">{money(o.total)}</td>
-              </tr>
-            ))}
+          <Table head={['Order', 'Date', 'Customer', 'Order status', 'Payment', 'Delivery / Tracking', 'Total']} empty={data.content.length === 0 && 'No orders match.'}>
+            {data.content.map((o) => {
+              const isBusy = busyId === o.id;
+              return (
+                <tr key={o.id} className="hover:bg-champagne/30">
+                  <td className="px-4 py-3"><Link to={`/admin/orders/${o.id}`} className="font-medium hover:underline">{o.orderNumber}</Link></td>
+                  <td className="px-4 py-3 text-espresso-muted">{date(o.createdAt)}</td>
+                  <td className="px-4 py-3">{o.customerName}<p className="text-xs text-espresso-muted">{o.email}</p></td>
+                  <td className="px-4 py-3">
+                    <select value={o.status} disabled={isBusy} aria-label={`Order status for ${o.orderNumber}`}
+                      onChange={(e) => quickUpdate(o, { status: e.target.value }, `status set to ${titleCase(e.target.value)}`)}
+                      className="field-box !w-auto !py-1.5 pr-8 text-xs">
+                      {ORDER_STATUSES.map((s) => <option key={s} value={s}>{titleCase(s)}</option>)}
+                    </select>
+                  </td>
+                  <td className="px-4 py-3">
+                    <select value={o.paymentStatus} disabled={isBusy} aria-label={`Payment status for ${o.orderNumber}`}
+                      onChange={(e) => quickUpdate(o, { paymentStatus: e.target.value }, `payment marked ${titleCase(e.target.value)}`)}
+                      className="field-box !w-auto !py-1.5 pr-8 text-xs">
+                      {PAYMENT_STATUSES.map((s) => <option key={s} value={s}>{titleCase(s)}</option>)}
+                    </select>
+                  </td>
+                  <td className="px-4 py-3 text-xs">
+                    <span className="block text-espresso-muted">{titleCase(o.shippingMethod)}</span>
+                    {o.trackingNumber ? <span className="font-mono text-[11px]">{o.carrier ? `${o.carrier}: ` : ''}{o.trackingNumber}</span> : <Link to="/admin/delivery" className="text-[11px] underline text-gold-deep">Add tracking</Link>}
+                  </td>
+                  <td className="px-4 py-3 tabular-nums">{money(o.total)}</td>
+                </tr>
+              );
+            })}
           </Table>
           <Pager page={data.page} totalPages={data.totalPages} onPage={(p) => set('page', p || '')} />
         </>
@@ -96,7 +147,7 @@ function OrderDetail() {
       const d = await api(`/api/admin/orders/${id}`, { method: 'PATCH', body: patch });
       setO(d);
       setForm({ status: d.status, paymentStatus: d.paymentStatus, carrier: d.carrier || '', trackingNumber: d.trackingNumber || '', adminNotes: d.adminNotes || '' });
-      notify('Order updated. The customer is emailed when the status changes.');
+      notify('Order updated. Customer & notification inbox are emailed when order or payment status changes.');
     } catch (e) { notify(e.message, 'error'); } finally { setBusy(false); }
   };
   const paypalCapture = o.payments.find((p) => p.provider === 'paypal' && p.captureReference);
@@ -109,12 +160,51 @@ function OrderDetail() {
       notify('Refund issued. The customer has been emailed.');
     } catch (e) { notify(e.message, 'error'); } finally { setBusy(false); }
   };
+  const applyQuick = async (patch, label) => {
+    if (patch.status === 'CANCELLED' && !window.confirm('Cancel this order? Stock will be returned to inventory.')) return;
+    setBusy(true);
+    try {
+      const d = await api(`/api/admin/orders/${id}`, { method: 'PATCH', body: { ...form, ...patch } });
+      setO(d);
+      setForm({ status: d.status, paymentStatus: d.paymentStatus, carrier: d.carrier || '', trackingNumber: d.trackingNumber || '', adminNotes: d.adminNotes || '' });
+      notify(`${label}. Customer & notification inbox emailed.`);
+    } catch (e) { notify(e.message, 'error'); } finally { setBusy(false); }
+  };
+  const flowSteps = ['PENDING', 'CONFIRMED', 'IN_PRODUCTION', 'SHIPPED', 'DELIVERED'];
+  const flowIndex = flowSteps.indexOf(o.status);
   const a = o.shippingAddress;
   return (
     <>
       <AdminTitle title={o.orderNumber}>
-        <Link to="/admin/orders" className="btn-outline !min-h-[40px]">Back</Link>
+        <div className="flex flex-wrap gap-2">
+          {o.paymentStatus !== 'PAID' && o.paymentStatus !== 'REFUNDED' && o.status !== 'CANCELLED' && (
+            <button type="button" onClick={() => applyQuick({ paymentStatus: 'PAID' }, 'Marked paid')} disabled={busy} className="btn-outline !min-h-[40px] !border-emerald-700/40 !text-emerald-900">Mark paid</button>
+          )}
+          {o.status === 'PENDING' && (
+            <button type="button" onClick={() => applyQuick({ status: 'CONFIRMED' }, 'Order confirmed')} disabled={busy} className="btn-dark !min-h-[40px]">Confirm order</button>
+          )}
+          {o.status === 'CONFIRMED' && (
+            <button type="button" onClick={() => applyQuick({ status: 'IN_PRODUCTION' }, 'Moved to production')} disabled={busy} className="btn-dark !min-h-[40px]">Start production</button>
+          )}
+          {(o.status === 'CONFIRMED' || o.status === 'IN_PRODUCTION') && (
+            <button type="button" onClick={() => applyQuick({ status: 'SHIPPED' }, 'Marked shipped')} disabled={busy} className="btn-dark !min-h-[40px]">Mark shipped</button>
+          )}
+          {o.status === 'SHIPPED' && (
+            <button type="button" onClick={() => applyQuick({ status: 'DELIVERED' }, 'Marked delivered')} disabled={busy} className="btn-dark !min-h-[40px]">Mark delivered</button>
+          )}
+          <Link to="/admin/orders" className="btn-outline !min-h-[40px]">Back</Link>
+        </div>
       </AdminTitle>
+      {o.status !== 'CANCELLED' && (
+        <div className="mb-6 grid grid-cols-5 gap-2 border border-espresso/10 bg-ivory p-4">
+          {flowSteps.map((step, idx) => (
+            <div key={step} className="text-center">
+              <div className={`h-1.5 w-full ${idx <= flowIndex ? 'bg-espresso' : 'bg-espresso/10'}`} />
+              <p className={`mt-2 text-[10px] uppercase tracking-wide2 ${idx <= flowIndex ? 'font-medium text-espresso' : 'text-espresso-muted'}`}>{titleCase(step)}</p>
+            </div>
+          ))}
+        </div>
+      )}
       <div className="grid gap-6 xl:grid-cols-[1.6fr_1fr]">
         <div className="space-y-6">
           <Panel title={`Items · placed ${date(o.createdAt)}`}>

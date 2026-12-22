@@ -30,9 +30,15 @@ function loadScript(src) {
   return scripts[src];
 }
 
-/** Loads the PayPal JS SDK for the shop's currency and resolves with window.paypal. */
+/** Loads the PayPal JS SDK (with PayPal + Debit/Credit Card buttons) and resolves with window.paypal. */
 export async function loadPayPal(clientId, currency) {
-  const q = new URLSearchParams({ 'client-id': clientId, currency, intent: 'capture', components: 'buttons' });
+  const q = new URLSearchParams({
+    'client-id': clientId,
+    currency,
+    intent: 'capture',
+    components: 'buttons',
+    'enable-funding': 'card',
+  });
   await loadScript(`https://www.paypal.com/sdk/js?${q}`);
   if (!window.paypal) throw new Error('PayPal did not load');
   return window.paypal;

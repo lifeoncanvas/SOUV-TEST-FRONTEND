@@ -48,7 +48,7 @@ function getDeliveryEstimate(address) {
 
   return { range, transitTime, destination };
 }
-const PAYPAL = ['PAYPAL', 'PayPal', 'Pay now with your PayPal account, or by card through PayPal. Your order is confirmed straight away.'];
+const PAYPAL = ['PAYPAL', 'PayPal / Debit or Credit Card', 'Pay now with your PayPal account or debit/credit card via PayPal. Your order is confirmed straight away.'];
 const MANUAL_PAYMENT = [
   ['PAY_ON_CONFIRMATION', 'Pay after proof approval', 'We email a proof and a secure payment link. Ideal for personalised orders.'],
   ['BANK_TRANSFER', 'Bank transfer', 'Transfer using your order number as reference. Details are emailed to you.'],
@@ -73,7 +73,12 @@ export default function Checkout() {
   const [captcha, setCaptcha] = useState(null);
   const [captchaReset, setCaptchaReset] = useState(0);
 
-  useEffect(() => { paymentConfig().then(setConfig); }, []);
+  useEffect(() => {
+    paymentConfig().then((cfg) => {
+      setConfig(cfg);
+      if (cfg?.paypalEnabled) setPaymentMethod('PAYPAL');
+    });
+  }, []);
   const PAYMENT = [PAYPAL, ...MANUAL_PAYMENT];
   const estimate = getDeliveryEstimate(address);
 
