@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.log
+
+# Local environment (copy .env.example to .env)
+.env
+.env.*
+!.env.example
+# Production build settings: public values only (the API address), so it is committed.
+!.env.production
+
+.DS_Store
+.idea/
+.vscode/

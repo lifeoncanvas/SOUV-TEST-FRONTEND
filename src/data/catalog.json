@@ -1,0 +1,2005 @@
+{
+ "note": "Offline copy of the public catalogue, used by src/lib/offline.js when the API cannot be reached. Regenerate after changing products in the admin (see README, \"Offline catalogue\").",
+ "savedAt": "2026-12-18T04:00:00Z",
+ "categories": [
+  {
+   "id": 1,
+   "name": "Audio",
+   "slug": "audio",
+   "description": "Portable speakers for home, travel and the outdoors.",
+   "imageUrl": null,
+   "sortOrder": 1,
+   "featured": true
+  },
+  {
+   "id": 2,
+   "name": "Home & Kitchen",
+   "slug": "home-kitchen",
+   "description": "Kettles, irons, diffusers and cleaners for everyday living.",
+   "imageUrl": null,
+   "sortOrder": 2,
+   "featured": true
+  },
+  {
+   "id": 3,
+   "name": "Phone & Car Accessories",
+   "slug": "phone-car",
+   "description": "Power banks, phone holders and in-car chargers.",
+   "imageUrl": null,
+   "sortOrder": 3,
+   "featured": true
+  },
+  {
+   "id": 4,
+   "name": "Gadgets & Lifestyle",
+   "slug": "gadgets-lifestyle",
+   "description": "Statement gadgets, bling accessories and cameras.",
+   "imageUrl": null,
+   "sortOrder": 4,
+   "featured": true
+  },
+  {
+   "id": 5,
+   "name": "Kids",
+   "slug": "kids",
+   "description": "Fun backpacks and accessories for children.",
+   "imageUrl": null,
+   "sortOrder": 5,
+   "featured": true
+  }
+ ],
+ "priceRange": {
+  "min": 2.4,
+  "max": 80.0
+ },
+ "products": [
+  {
+   "id": 1,
+   "name": "Portable Speaker 3-inch",
+   "slug": "portable-speaker-3-inch",
+   "shortDescription": "Compact portable speaker with a 3-inch driver and carry handle.",
+   "price": 11.7,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Portable Speaker 3-inch",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": true,
+   "newArrival": true,
+   "categorySlugs": [
+    "audio"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Mini Cylinder Speaker",
+   "slug": "mini-cylinder-speaker",
+   "shortDescription": "Small cylinder speaker with an RGB light strip.",
+   "price": 4.0,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Mini Cylinder Speaker",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "audio"
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Pocket Speaker with Strap",
+   "slug": "pocket-speaker-with-strap",
+   "shortDescription": "Palm-sized speaker with a carry strap.",
+   "price": 4.8,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Pocket Speaker with Strap",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "audio"
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Tube Speaker with Strap",
+   "slug": "tube-speaker-with-strap",
+   "shortDescription": "Tube-shaped speaker with a carry strap.",
+   "price": 9.5,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Tube Speaker with Strap",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "audio"
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Handheld Steam Iron Purple",
+   "slug": "handheld-steam-iron-purple",
+   "shortDescription": "Upright handheld steam iron with stand.",
+   "price": 14.2,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Handheld Steam Iron Purple",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": true,
+   "newArrival": true,
+   "categorySlugs": [
+    "home-kitchen"
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Handheld Steam Iron Cream",
+   "slug": "handheld-steam-iron-cream",
+   "shortDescription": "Compact handheld steam iron.",
+   "price": 12.1,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Handheld Steam Iron Cream",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": true,
+   "newArrival": true,
+   "categorySlugs": [
+    "home-kitchen"
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Volcano Aroma Diffuser Wood",
+   "slug": "volcano-aroma-diffuser-wood",
+   "shortDescription": "Volcano-style mist diffuser with flame light effect.",
+   "price": 3.9,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Volcano Aroma Diffuser Wood",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": true,
+   "newArrival": true,
+   "categorySlugs": [
+    "home-kitchen"
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Smart Aroma Diffuser White",
+   "slug": "smart-aroma-diffuser-white",
+   "shortDescription": "Large diffuser with digital display and colour light.",
+   "price": 28.5,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Smart Aroma Diffuser White",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "home-kitchen"
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Vacuum Flask Bottle",
+   "slug": "vacuum-flask-bottle",
+   "shortDescription": "Insulated flask bottle in assorted colours.",
+   "price": 3.2,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Vacuum Flask Bottle",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "home-kitchen"
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Folding Phone Holder Grey",
+   "slug": "folding-phone-holder-grey",
+   "shortDescription": "Foldable tripod-style phone stand.",
+   "price": 3.6,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Folding Phone Holder Grey",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "phone-car"
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Magnetic Power Bank Black",
+   "slug": "magnetic-power-bank-black",
+   "shortDescription": "Slim magnetic wireless power bank.",
+   "price": 12.8,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Magnetic Power Bank Black",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": true,
+   "newArrival": true,
+   "categorySlugs": [
+    "phone-car"
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Portable Spot Cleaner",
+   "slug": "portable-spot-cleaner",
+   "shortDescription": "Portable spot cleaner with hose and brush head.",
+   "price": 80.0,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Portable Spot Cleaner",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "home-kitchen"
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Electric Kettle 2.5 L Red",
+   "slug": "electric-kettle-2-5-l-red",
+   "shortDescription": "2.5-litre electric kettle in red.",
+   "price": 15.0,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Electric Kettle 2.5 L Red",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": true,
+   "newArrival": true,
+   "categorySlugs": [
+    "home-kitchen"
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Window Glass Cleaner Grey",
+   "slug": "window-glass-cleaner-grey",
+   "shortDescription": "Automatic window glass cleaner.",
+   "price": 77.8,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Window Glass Cleaner Grey",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "home-kitchen"
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Wireless Car Charger Holder",
+   "slug": "wireless-car-charger-holder",
+   "shortDescription": "Car phone mount with wireless charging.",
+   "price": 6.9,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Wireless Car Charger Holder",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "phone-car"
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Mini Magnetic Power Bank",
+   "slug": "mini-magnetic-power-bank",
+   "shortDescription": "Compact magnetic power bank.",
+   "price": 3.9,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Mini Magnetic Power Bank",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "phone-car"
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Lint Remover",
+   "slug": "lint-remover",
+   "shortDescription": "Rechargeable lint remover with digital display.",
+   "price": 2.5,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Lint Remover",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": true,
+   "newArrival": true,
+   "categorySlugs": [
+    "home-kitchen"
+   ]
+  },
+  {
+   "id": 18,
+   "name": "Diamond Bling Bottle",
+   "slug": "diamond-bling-bottle",
+   "shortDescription": "Rhinestone-covered bottle with pearl strap.",
+   "price": 5.9,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Diamond Bling Bottle",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "gadgets-lifestyle"
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Diamond Mini Fan",
+   "slug": "diamond-mini-fan",
+   "shortDescription": "Rhinestone handheld mini fan.",
+   "price": 4.9,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Diamond Mini Fan",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "gadgets-lifestyle"
+   ]
+  },
+  {
+   "id": 20,
+   "name": "Handheld Gimbal Pocket Camera",
+   "slug": "handheld-gimbal-pocket-camera",
+   "shortDescription": "Pocket camera on a handheld gimbal.",
+   "price": 50.0,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Handheld Gimbal Pocket Camera",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "gadgets-lifestyle"
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Kids Cartoon Backpack",
+   "slug": "kids-cartoon-backpack",
+   "shortDescription": "Children's backpack with cartoon badges.",
+   "price": 4.9,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Kids Cartoon Backpack",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "kids"
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Kids Sunglasses",
+   "slug": "kids-sunglasses",
+   "shortDescription": "Fun children's sunglasses with ears.",
+   "price": 2.4,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Kids Sunglasses",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "kids"
+   ]
+  }
+ ],
+ "details": {
+  "portable-speaker-3-inch": {
+   "id": 1,
+   "name": "Portable Speaker 3-inch",
+   "slug": "portable-speaker-3-inch",
+   "shortDescription": "Compact portable speaker with a 3-inch driver and carry handle.",
+   "description": "A compact portable speaker in a black fabric finish, fitted with a 3-inch driver and a built-in carry handle.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "3 inch"
+    },
+    {
+     "label": "Colour",
+     "value": "Black"
+    }
+   ],
+   "price": 11.7,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": true,
+   "bestseller": true,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 1,
+     "name": "Audio",
+     "slug": "audio",
+     "description": "Portable speakers for home, travel and the outdoors.",
+     "imageUrl": null,
+     "sortOrder": 1,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "mini-cylinder-speaker": {
+   "id": 2,
+   "name": "Mini Cylinder Speaker",
+   "slug": "mini-cylinder-speaker",
+   "shortDescription": "Small cylinder speaker with an RGB light strip.",
+   "description": "A small cylinder-shaped portable speaker with a fabric grille and side light strip.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "12 x 8.8 x 10.5 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Black"
+    }
+   ],
+   "price": 4.0,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 1,
+     "name": "Audio",
+     "slug": "audio",
+     "description": "Portable speakers for home, travel and the outdoors.",
+     "imageUrl": null,
+     "sortOrder": 1,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "pocket-speaker-with-strap": {
+   "id": 3,
+   "name": "Pocket Speaker with Strap",
+   "slug": "pocket-speaker-with-strap",
+   "shortDescription": "Palm-sized speaker with a carry strap.",
+   "description": "A palm-sized rectangular portable speaker with a fabric finish and a carry strap.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "9.5 x 4.3 x 7.5 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Black"
+    }
+   ],
+   "price": 4.8,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 1,
+     "name": "Audio",
+     "slug": "audio",
+     "description": "Portable speakers for home, travel and the outdoors.",
+     "imageUrl": null,
+     "sortOrder": 1,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "tube-speaker-with-strap": {
+   "id": 4,
+   "name": "Tube Speaker with Strap",
+   "slug": "tube-speaker-with-strap",
+   "shortDescription": "Tube-shaped speaker with a carry strap.",
+   "description": "A tube-shaped portable speaker with top controls and a carry strap.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "23 x 9.6 x 9.6 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Black"
+    }
+   ],
+   "price": 9.5,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": true,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 1,
+     "name": "Audio",
+     "slug": "audio",
+     "description": "Portable speakers for home, travel and the outdoors.",
+     "imageUrl": null,
+     "sortOrder": 1,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "handheld-steam-iron-purple": {
+   "id": 5,
+   "name": "Handheld Steam Iron Purple",
+   "slug": "handheld-steam-iron-purple",
+   "shortDescription": "Upright handheld steam iron with stand.",
+   "description": "A handheld garment steamer and iron with a charging stand, supplied with a heat-resistant glove.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "28 x 11 x 11.5 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Purple"
+    }
+   ],
+   "price": 14.2,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": true,
+   "bestseller": true,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 2,
+     "name": "Home & Kitchen",
+     "slug": "home-kitchen",
+     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
+     "imageUrl": null,
+     "sortOrder": 2,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "handheld-steam-iron-cream": {
+   "id": 6,
+   "name": "Handheld Steam Iron Cream",
+   "slug": "handheld-steam-iron-cream",
+   "shortDescription": "Compact handheld steam iron.",
+   "description": "A compact handheld steam iron in a cream finish, supplied boxed.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "28 x 11 x 11.5 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Cream"
+    }
+   ],
+   "price": 12.1,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": true,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 2,
+     "name": "Home & Kitchen",
+     "slug": "home-kitchen",
+     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
+     "imageUrl": null,
+     "sortOrder": 2,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "volcano-aroma-diffuser-wood": {
+   "id": 7,
+   "name": "Volcano Aroma Diffuser Wood",
+   "slug": "volcano-aroma-diffuser-wood",
+   "shortDescription": "Volcano-style mist diffuser with flame light effect.",
+   "description": "An aroma diffuser shaped like a volcano, with a flame-coloured light effect and a wood-grain base.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "11.6 x 11.6 x 10.2 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Wood"
+    }
+   ],
+   "price": 3.9,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": true,
+   "bestseller": true,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 2,
+     "name": "Home & Kitchen",
+     "slug": "home-kitchen",
+     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
+     "imageUrl": null,
+     "sortOrder": 2,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "smart-aroma-diffuser-white": {
+   "id": 8,
+   "name": "Smart Aroma Diffuser White",
+   "slug": "smart-aroma-diffuser-white",
+   "shortDescription": "Large diffuser with digital display and colour light.",
+   "description": "A large aroma diffuser with a digital display and colour-changing light panel.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "24.5 x 17.5 x 30 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "White"
+    }
+   ],
+   "price": 28.5,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 2,
+     "name": "Home & Kitchen",
+     "slug": "home-kitchen",
+     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
+     "imageUrl": null,
+     "sortOrder": 2,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "vacuum-flask-bottle": {
+   "id": 9,
+   "name": "Vacuum Flask Bottle",
+   "slug": "vacuum-flask-bottle",
+   "shortDescription": "Insulated flask bottle in assorted colours.",
+   "description": "An insulated stainless-steel flask bottle, available in assorted colours.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "22.2 x 6.5 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Assorted"
+    }
+   ],
+   "price": 3.2,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 2,
+     "name": "Home & Kitchen",
+     "slug": "home-kitchen",
+     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
+     "imageUrl": null,
+     "sortOrder": 2,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "folding-phone-holder-grey": {
+   "id": 10,
+   "name": "Folding Phone Holder Grey",
+   "slug": "folding-phone-holder-grey",
+   "shortDescription": "Foldable tripod-style phone stand.",
+   "description": "A foldable tripod-style phone holder that packs down small.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "19 x 6 x 2.5 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Grey"
+    }
+   ],
+   "price": 3.6,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 3,
+     "name": "Phone & Car Accessories",
+     "slug": "phone-car",
+     "description": "Power banks, phone holders and in-car chargers.",
+     "imageUrl": null,
+     "sortOrder": 3,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "magnetic-power-bank-black": {
+   "id": 11,
+   "name": "Magnetic Power Bank Black",
+   "slug": "magnetic-power-bank-black",
+   "shortDescription": "Slim magnetic wireless power bank.",
+   "description": "A slim magnetic power bank that attaches to the back of a compatible phone.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "6.7 x 10.5 x 1 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Black"
+    }
+   ],
+   "price": 12.8,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": true,
+   "bestseller": true,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 3,
+     "name": "Phone & Car Accessories",
+     "slug": "phone-car",
+     "description": "Power banks, phone holders and in-car chargers.",
+     "imageUrl": null,
+     "sortOrder": 3,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "portable-spot-cleaner": {
+   "id": 12,
+   "name": "Portable Spot Cleaner",
+   "slug": "portable-spot-cleaner",
+   "shortDescription": "Portable spot cleaner with hose and brush head.",
+   "description": "A portable spot cleaner with a hose and brush attachment for carpets, upholstery and car seats.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "Not specified"
+    },
+    {
+     "label": "Colour",
+     "value": "Black"
+    }
+   ],
+   "price": 80.0,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": true,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 2,
+     "name": "Home & Kitchen",
+     "slug": "home-kitchen",
+     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
+     "imageUrl": null,
+     "sortOrder": 2,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "electric-kettle-2-5-l-red": {
+   "id": 13,
+   "name": "Electric Kettle 2.5 L Red",
+   "slug": "electric-kettle-2-5-l-red",
+   "shortDescription": "2.5-litre electric kettle in red.",
+   "description": "A 2.5-litre electric kettle with a double-wall body in red.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "2.5 L"
+    },
+    {
+     "label": "Colour",
+     "value": "Red"
+    }
+   ],
+   "price": 15.0,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": true,
+   "bestseller": true,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 2,
+     "name": "Home & Kitchen",
+     "slug": "home-kitchen",
+     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
+     "imageUrl": null,
+     "sortOrder": 2,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "window-glass-cleaner-grey": {
+   "id": 14,
+   "name": "Window Glass Cleaner Grey",
+   "slug": "window-glass-cleaner-grey",
+   "shortDescription": "Automatic window glass cleaner.",
+   "description": "An automatic glass cleaner for windows and glass surfaces, supplied with power cable.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "23 x 23 x 10 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Grey"
+    }
+   ],
+   "price": 77.8,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 2,
+     "name": "Home & Kitchen",
+     "slug": "home-kitchen",
+     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
+     "imageUrl": null,
+     "sortOrder": 2,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "wireless-car-charger-holder": {
+   "id": 15,
+   "name": "Wireless Car Charger Holder",
+   "slug": "wireless-car-charger-holder",
+   "shortDescription": "Car phone mount with wireless charging.",
+   "description": "A car phone holder with wireless charging and light accents.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "9 x 7 x 4 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Black"
+    }
+   ],
+   "price": 6.9,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": true,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 3,
+     "name": "Phone & Car Accessories",
+     "slug": "phone-car",
+     "description": "Power banks, phone holders and in-car chargers.",
+     "imageUrl": null,
+     "sortOrder": 3,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "mini-magnetic-power-bank": {
+   "id": 16,
+   "name": "Mini Magnetic Power Bank",
+   "slug": "mini-magnetic-power-bank",
+   "shortDescription": "Compact magnetic power bank.",
+   "description": "A compact magnetic power bank in black.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "9.5 x 6.4 x 1.4 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Black"
+    }
+   ],
+   "price": 3.9,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 3,
+     "name": "Phone & Car Accessories",
+     "slug": "phone-car",
+     "description": "Power banks, phone holders and in-car chargers.",
+     "imageUrl": null,
+     "sortOrder": 3,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "lint-remover": {
+   "id": 17,
+   "name": "Lint Remover",
+   "slug": "lint-remover",
+   "shortDescription": "Rechargeable lint remover with digital display.",
+   "description": "A lint remover for clothes and fabrics, with a digital display.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "7 x 7 x 14.5 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Black"
+    }
+   ],
+   "price": 2.5,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": true,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 2,
+     "name": "Home & Kitchen",
+     "slug": "home-kitchen",
+     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
+     "imageUrl": null,
+     "sortOrder": 2,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "diamond-bling-bottle": {
+   "id": 18,
+   "name": "Diamond Bling Bottle",
+   "slug": "diamond-bling-bottle",
+   "shortDescription": "Rhinestone-covered bottle with pearl strap.",
+   "description": "A bottle covered in rhinestones, with a pearl carry strap.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "8 x 8 x 14.5 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Assorted"
+    }
+   ],
+   "price": 5.9,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": true,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 4,
+     "name": "Gadgets & Lifestyle",
+     "slug": "gadgets-lifestyle",
+     "description": "Statement gadgets, bling accessories and cameras.",
+     "imageUrl": null,
+     "sortOrder": 4,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "diamond-mini-fan": {
+   "id": 19,
+   "name": "Diamond Mini Fan",
+   "slug": "diamond-mini-fan",
+   "shortDescription": "Rhinestone handheld mini fan.",
+   "description": "A handheld mini fan with a rhinestone finish.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "3.8 x 4.4 x 9.8 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Assorted"
+    }
+   ],
+   "price": 4.9,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 4,
+     "name": "Gadgets & Lifestyle",
+     "slug": "gadgets-lifestyle",
+     "description": "Statement gadgets, bling accessories and cameras.",
+     "imageUrl": null,
+     "sortOrder": 4,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "handheld-gimbal-pocket-camera": {
+   "id": 20,
+   "name": "Handheld Gimbal Pocket Camera",
+   "slug": "handheld-gimbal-pocket-camera",
+   "shortDescription": "Pocket camera on a handheld gimbal.",
+   "description": "A pocket camera on a handheld stabilising gimbal, supplied with accessories.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "Not specified"
+    },
+    {
+     "label": "Colour",
+     "value": "Assorted"
+    }
+   ],
+   "price": 50.0,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": true,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 4,
+     "name": "Gadgets & Lifestyle",
+     "slug": "gadgets-lifestyle",
+     "description": "Statement gadgets, bling accessories and cameras.",
+     "imageUrl": null,
+     "sortOrder": 4,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "kids-cartoon-backpack": {
+   "id": 21,
+   "name": "Kids Cartoon Backpack",
+   "slug": "kids-cartoon-backpack",
+   "shortDescription": "Children's backpack with cartoon badges.",
+   "description": "A children's backpack decorated with cartoon badges.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "34 x 25 x 20 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Assorted"
+    }
+   ],
+   "price": 4.9,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 5,
+     "name": "Kids",
+     "slug": "kids",
+     "description": "Fun backpacks and accessories for children.",
+     "imageUrl": null,
+     "sortOrder": 5,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  },
+  "kids-sunglasses": {
+   "id": 22,
+   "name": "Kids Sunglasses",
+   "slug": "kids-sunglasses",
+   "shortDescription": "Fun children's sunglasses with ears.",
+   "description": "Playful children's sunglasses with round lenses and ear details.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "17 x 8 x 8 cm"
+    },
+    {
+     "label": "Colour",
+     "value": "Assorted"
+    }
+   ],
+   "price": 2.4,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 5,
+     "name": "Kids",
+     "slug": "kids",
+     "description": "Fun backpacks and accessories for children.",
+     "imageUrl": null,
+     "sortOrder": 5,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-18T04:00:00Z"
+  }
+ },
+ "related": {
+  "portable-speaker-3-inch": [
+   "mini-cylinder-speaker",
+   "pocket-speaker-with-strap",
+   "tube-speaker-with-strap"
+  ],
+  "mini-cylinder-speaker": [
+   "portable-speaker-3-inch",
+   "pocket-speaker-with-strap",
+   "tube-speaker-with-strap"
+  ],
+  "pocket-speaker-with-strap": [
+   "portable-speaker-3-inch",
+   "mini-cylinder-speaker",
+   "tube-speaker-with-strap"
+  ],
+  "tube-speaker-with-strap": [
+   "portable-speaker-3-inch",
+   "mini-cylinder-speaker",
+   "pocket-speaker-with-strap"
+  ],
+  "handheld-steam-iron-purple": [
+   "handheld-steam-iron-cream",
+   "volcano-aroma-diffuser-wood",
+   "smart-aroma-diffuser-white",
+   "vacuum-flask-bottle",
+   "portable-spot-cleaner",
+   "electric-kettle-2-5-l-red",
+   "window-glass-cleaner-grey",
+   "lint-remover"
+  ],
+  "handheld-steam-iron-cream": [
+   "handheld-steam-iron-purple",
+   "volcano-aroma-diffuser-wood",
+   "smart-aroma-diffuser-white",
+   "vacuum-flask-bottle",
+   "portable-spot-cleaner",
+   "electric-kettle-2-5-l-red",
+   "window-glass-cleaner-grey",
+   "lint-remover"
+  ],
+  "volcano-aroma-diffuser-wood": [
+   "handheld-steam-iron-purple",
+   "handheld-steam-iron-cream",
+   "smart-aroma-diffuser-white",
+   "vacuum-flask-bottle",
+   "portable-spot-cleaner",
+   "electric-kettle-2-5-l-red",
+   "window-glass-cleaner-grey",
+   "lint-remover"
+  ],
+  "smart-aroma-diffuser-white": [
+   "handheld-steam-iron-purple",
+   "handheld-steam-iron-cream",
+   "volcano-aroma-diffuser-wood",
+   "vacuum-flask-bottle",
+   "portable-spot-cleaner",
+   "electric-kettle-2-5-l-red",
+   "window-glass-cleaner-grey",
+   "lint-remover"
+  ],
+  "vacuum-flask-bottle": [
+   "handheld-steam-iron-purple",
+   "handheld-steam-iron-cream",
+   "volcano-aroma-diffuser-wood",
+   "smart-aroma-diffuser-white",
+   "portable-spot-cleaner",
+   "electric-kettle-2-5-l-red",
+   "window-glass-cleaner-grey",
+   "lint-remover"
+  ],
+  "folding-phone-holder-grey": [
+   "magnetic-power-bank-black",
+   "wireless-car-charger-holder",
+   "mini-magnetic-power-bank"
+  ],
+  "magnetic-power-bank-black": [
+   "folding-phone-holder-grey",
+   "wireless-car-charger-holder",
+   "mini-magnetic-power-bank"
+  ],
+  "portable-spot-cleaner": [
+   "handheld-steam-iron-purple",
+   "handheld-steam-iron-cream",
+   "volcano-aroma-diffuser-wood",
+   "smart-aroma-diffuser-white",
+   "vacuum-flask-bottle",
+   "electric-kettle-2-5-l-red",
+   "window-glass-cleaner-grey",
+   "lint-remover"
+  ],
+  "electric-kettle-2-5-l-red": [
+   "handheld-steam-iron-purple",
+   "handheld-steam-iron-cream",
+   "volcano-aroma-diffuser-wood",
+   "smart-aroma-diffuser-white",
+   "vacuum-flask-bottle",
+   "portable-spot-cleaner",
+   "window-glass-cleaner-grey",
+   "lint-remover"
+  ],
+  "window-glass-cleaner-grey": [
+   "handheld-steam-iron-purple",
+   "handheld-steam-iron-cream",
+   "volcano-aroma-diffuser-wood",
+   "smart-aroma-diffuser-white",
+   "vacuum-flask-bottle",
+   "portable-spot-cleaner",
+   "electric-kettle-2-5-l-red",
+   "lint-remover"
+  ],
+  "wireless-car-charger-holder": [
+   "folding-phone-holder-grey",
+   "magnetic-power-bank-black",
+   "mini-magnetic-power-bank"
+  ],
+  "mini-magnetic-power-bank": [
+   "folding-phone-holder-grey",
+   "magnetic-power-bank-black",
+   "wireless-car-charger-holder"
+  ],
+  "lint-remover": [
+   "handheld-steam-iron-purple",
+   "handheld-steam-iron-cream",
+   "volcano-aroma-diffuser-wood",
+   "smart-aroma-diffuser-white",
+   "vacuum-flask-bottle",
+   "portable-spot-cleaner",
+   "electric-kettle-2-5-l-red",
+   "window-glass-cleaner-grey"
+  ],
+  "diamond-bling-bottle": [
+   "diamond-mini-fan",
+   "handheld-gimbal-pocket-camera"
+  ],
+  "diamond-mini-fan": [
+   "diamond-bling-bottle",
+   "handheld-gimbal-pocket-camera"
+  ],
+  "handheld-gimbal-pocket-camera": [
+   "diamond-bling-bottle",
+   "diamond-mini-fan"
+  ],
+  "kids-cartoon-backpack": [
+   "kids-sunglasses"
+  ],
+  "kids-sunglasses": [
+   "kids-cartoon-backpack"
+  ]
+ },
+ "reviews": {
+  "portable-speaker-3-inch": [],
+  "mini-cylinder-speaker": [],
+  "pocket-speaker-with-strap": [],
+  "tube-speaker-with-strap": [],
+  "handheld-steam-iron-purple": [],
+  "handheld-steam-iron-cream": [],
+  "volcano-aroma-diffuser-wood": [],
+  "smart-aroma-diffuser-white": [],
+  "vacuum-flask-bottle": [],
+  "folding-phone-holder-grey": [],
+  "magnetic-power-bank-black": [],
+  "portable-spot-cleaner": [],
+  "electric-kettle-2-5-l-red": [],
+  "window-glass-cleaner-grey": [],
+  "wireless-car-charger-holder": [],
+  "mini-magnetic-power-bank": [],
+  "lint-remover": [],
+  "diamond-bling-bottle": [],
+  "diamond-mini-fan": [],
+  "handheld-gimbal-pocket-camera": [],
+  "kids-cartoon-backpack": [],
+  "kids-sunglasses": []
+ },
+ "sortOrder": {
+  "featured": [
+   "portable-speaker-3-inch",
+   "tube-speaker-with-strap",
+   "handheld-steam-iron-purple",
+   "volcano-aroma-diffuser-wood",
+   "magnetic-power-bank-black",
+   "portable-spot-cleaner",
+   "electric-kettle-2-5-l-red",
+   "wireless-car-charger-holder",
+   "diamond-bling-bottle",
+   "handheld-gimbal-pocket-camera",
+   "mini-cylinder-speaker",
+   "pocket-speaker-with-strap",
+   "handheld-steam-iron-cream",
+   "smart-aroma-diffuser-white",
+   "vacuum-flask-bottle",
+   "folding-phone-holder-grey",
+   "window-glass-cleaner-grey",
+   "mini-magnetic-power-bank",
+   "lint-remover",
+   "diamond-mini-fan",
+   "kids-cartoon-backpack",
+   "kids-sunglasses"
+  ],
+  "popular": [
+   "portable-speaker-3-inch",
+   "mini-cylinder-speaker",
+   "pocket-speaker-with-strap",
+   "tube-speaker-with-strap",
+   "handheld-steam-iron-purple",
+   "handheld-steam-iron-cream",
+   "volcano-aroma-diffuser-wood",
+   "smart-aroma-diffuser-white",
+   "vacuum-flask-bottle",
+   "folding-phone-holder-grey",
+   "magnetic-power-bank-black",
+   "portable-spot-cleaner",
+   "electric-kettle-2-5-l-red",
+   "window-glass-cleaner-grey",
+   "wireless-car-charger-holder",
+   "mini-magnetic-power-bank",
+   "lint-remover",
+   "diamond-bling-bottle",
+   "diamond-mini-fan",
+   "handheld-gimbal-pocket-camera",
+   "kids-cartoon-backpack",
+   "kids-sunglasses"
+  ],
+  "newest": [
+   "kids-sunglasses",
+   "kids-cartoon-backpack",
+   "handheld-gimbal-pocket-camera",
+   "diamond-mini-fan",
+   "diamond-bling-bottle",
+   "lint-remover",
+   "mini-magnetic-power-bank",
+   "wireless-car-charger-holder",
+   "window-glass-cleaner-grey",
+   "electric-kettle-2-5-l-red",
+   "portable-spot-cleaner",
+   "magnetic-power-bank-black",
+   "folding-phone-holder-grey",
+   "vacuum-flask-bottle",
+   "smart-aroma-diffuser-white",
+   "volcano-aroma-diffuser-wood",
+   "handheld-steam-iron-cream",
+   "handheld-steam-iron-purple",
+   "tube-speaker-with-strap",
+   "pocket-speaker-with-strap",
+   "mini-cylinder-speaker",
+   "portable-speaker-3-inch"
+  ],
+  "price-asc": [
+   "kids-sunglasses",
+   "lint-remover",
+   "vacuum-flask-bottle",
+   "folding-phone-holder-grey",
+   "volcano-aroma-diffuser-wood",
+   "mini-magnetic-power-bank",
+   "mini-cylinder-speaker",
+   "pocket-speaker-with-strap",
+   "diamond-mini-fan",
+   "kids-cartoon-backpack",
+   "diamond-bling-bottle",
+   "wireless-car-charger-holder",
+   "tube-speaker-with-strap",
+   "portable-speaker-3-inch",
+   "handheld-steam-iron-cream",
+   "magnetic-power-bank-black",
+   "handheld-steam-iron-purple",
+   "electric-kettle-2-5-l-red",
+   "smart-aroma-diffuser-white",
+   "handheld-gimbal-pocket-camera",
+   "window-glass-cleaner-grey",
+   "portable-spot-cleaner"
+  ],
+  "price-desc": [
+   "portable-spot-cleaner",
+   "window-glass-cleaner-grey",
+   "handheld-gimbal-pocket-camera",
+   "smart-aroma-diffuser-white",
+   "electric-kettle-2-5-l-red",
+   "handheld-steam-iron-purple",
+   "magnetic-power-bank-black",
+   "handheld-steam-iron-cream",
+   "portable-speaker-3-inch",
+   "tube-speaker-with-strap",
+   "wireless-car-charger-holder",
+   "diamond-bling-bottle",
+   "diamond-mini-fan",
+   "kids-cartoon-backpack",
+   "pocket-speaker-with-strap",
+   "mini-cylinder-speaker",
+   "volcano-aroma-diffuser-wood",
+   "mini-magnetic-power-bank",
+   "folding-phone-holder-grey",
+   "vacuum-flask-bottle",
+   "lint-remover",
+   "kids-sunglasses"
+  ],
+  "name": [
+   "diamond-bling-bottle",
+   "diamond-mini-fan",
+   "electric-kettle-2-5-l-red",
+   "folding-phone-holder-grey",
+   "handheld-gimbal-pocket-camera",
+   "handheld-steam-iron-cream",
+   "handheld-steam-iron-purple",
+   "kids-cartoon-backpack",
+   "kids-sunglasses",
+   "lint-remover",
+   "magnetic-power-bank-black",
+   "mini-cylinder-speaker",
+   "mini-magnetic-power-bank",
+   "pocket-speaker-with-strap",
+   "portable-speaker-3-inch",
+   "portable-spot-cleaner",
+   "smart-aroma-diffuser-white",
+   "tube-speaker-with-strap",
+   "vacuum-flask-bottle",
+   "volcano-aroma-diffuser-wood",
+   "window-glass-cleaner-grey",
+   "wireless-car-charger-holder"
+  ]
+ },
+ "content": {
+  "store": {
+   "locale": "en-GB",
+   "currency": "GBP",
+   "note": "Placeholder currency — change under Admin → Content → store."
+  },
+  "hero": {
+   "eyebrow": "Luxury souvenirs & personalised gifting",
+   "headline": "Memorable Moments. Beautifully Preserved.",
+   "subheadline": "From elegant event souvenirs to personalised gifts, LICHT SIGNATURE SOUVENIRS helps you celebrate life's special moments with gifts worth remembering.",
+   "image": null,
+   "imageAlt": "A dark gift box tied with natural twine",
+   "primaryCta": "Shop Now",
+   "secondaryCta": "Explore Our Collection"
+  },
+  "about": {
+   "heading": "More Than a Gift. It's a Memory.",
+   "body": "LICHT Signature Souvenirs was founded on a simple belief: the most meaningful gifts are the ones that hold a moment. We curate, personalise and present every piece with the care of a keepsake — so an ordinary gift becomes something that is kept, remembered and treasured.",
+   "body2": "Placeholder: add your founding story, studio and craft details here from the admin dashboard.",
+   "image": null,
+   "image2": null,
+   "image3": null
+  },
+  "occasions": {
+   "items": [
+    {
+     "title": "Weddings",
+     "slug": "weddings",
+     "image": null,
+     "category": "home-kitchen"
+    },
+    {
+     "title": "Birthdays",
+     "slug": "birthdays",
+     "image": null,
+     "category": "gadgets-lifestyle"
+    },
+    {
+     "title": "Anniversaries",
+     "slug": "anniversaries",
+     "image": null,
+     "category": "home-kitchen"
+    },
+    {
+     "title": "Baby Showers",
+     "slug": "baby-showers",
+     "image": null,
+     "category": "kids"
+    },
+    {
+     "title": "Christenings & Celebrations",
+     "slug": "christenings",
+     "image": null,
+     "category": "kids"
+    },
+    {
+     "title": "Graduations",
+     "slug": "graduations",
+     "image": null,
+     "category": "gadgets-lifestyle"
+    },
+    {
+     "title": "Corporate Events",
+     "slug": "corporate-events",
+     "image": null,
+     "category": "phone-car"
+    },
+    {
+     "title": "Special Celebrations",
+     "slug": "celebrations",
+     "image": null,
+     "category": "audio"
+    }
+   ]
+  },
+  "giftBoxes": {
+   "items": [
+    {
+     "title": "The Signature Box",
+     "description": "Our house collection of small treasures.",
+     "image": null,
+     "link": "/shop/gift-boxes"
+    },
+    {
+     "title": "The Celebration Box",
+     "description": "Joyful pieces for birthdays and milestones.",
+     "image": null,
+     "link": "/shop/gift-boxes"
+    },
+    {
+     "title": "The Wedding Box",
+     "description": "For the couple, the party and the guests.",
+     "image": null,
+     "link": "/shop/gift-boxes"
+    },
+    {
+     "title": "The Corporate Box",
+     "description": "Polished gifting for clients and teams.",
+     "image": null,
+     "link": "/shop/gift-boxes"
+    },
+    {
+     "title": "The Luxury Box",
+     "description": "Our most indulgent, fully personalised.",
+     "image": null,
+     "link": "/shop/gift-boxes"
+    }
+   ]
+  },
+  "instagram": {
+   "handle": "@lichtsignature",
+   "url": "https://instagram.com/",
+   "note": "Placeholder handle and link — update in Admin → Content.",
+   "images": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "contact": {
+   "email": "hello@licht-signature.example",
+   "phone": "+00 0000 000000",
+   "whatsapp": "+00 0000 000000",
+   "instagram": "@lichtsignature",
+   "location": "Studio address to be confirmed",
+   "hours": "Mon–Fri, 9:00–17:30",
+   "note": "Placeholder contact details — replace in Admin → Content → contact."
+  },
+  "corporate": {
+   "heading": "Corporate Gifting, With a Signature Touch.",
+   "body": "From welcome kits to client appreciation and milestone celebrations, we design branded gifts that feel personal — with logo personalisation, multi-address delivery and a dedicated studio contact.",
+   "image": null,
+   "points": [
+    "Logo embossing & foil stamping",
+    "Curated gift boxes in your brand palette",
+    "Delivery to one office or many recipients",
+    "Invoicing and dedicated account support"
+   ]
+  },
+  "personalised": {
+   "heading": "Make It Personal.",
+   "body": "Every piece can carry the details that make it yours — finished by hand in our studio.",
+   "image": null,
+   "options": [
+    "Names",
+    "Dates",
+    "Initials",
+    "Messages",
+    "Logos",
+    "Event details",
+    "Custom designs"
+   ]
+  },
+  "bulk": {
+   "heading": "Planning an Event? Let Us Help.",
+   "body": "Weddings, conferences, launches and celebrations — we produce beautifully consistent souvenirs at scale, with tiered pricing and a single point of contact.",
+   "tiers": [
+    "20",
+    "50",
+    "100",
+    "500+"
+   ],
+   "image": null
+  }
+ },
+ "testimonials": [
+  {
+   "id": 1,
+   "authorName": "Placeholder — Customer name",
+   "occasion": "Wedding favours",
+   "quote": "Replace this with a real customer review from the admin dashboard. Edit or deactivate placeholder testimonials before launch.",
+   "rating": 5,
+   "active": true,
+   "placeholder": true,
+   "sortOrder": 0
+  },
+  {
+   "id": 2,
+   "authorName": "Placeholder — Customer name",
+   "occasion": "Corporate gifting",
+   "quote": "This is sample text showing how a client quote will appear in the carousel. Add genuine reviews under Admin → Testimonials.",
+   "rating": 5,
+   "active": true,
+   "placeholder": true,
+   "sortOrder": 1
+  },
+  {
+   "id": 3,
+   "authorName": "Placeholder — Customer name",
+   "occasion": "Birthday gift",
+   "quote": "Sample testimonial. Real reviews, ratings and names should only be added with the customer's permission.",
+   "rating": 5,
+   "active": true,
+   "placeholder": true,
+   "sortOrder": 2
+  }
+ ],
+ "faqs": [
+  {
+   "id": 1,
+   "category": "Personalisation",
+   "question": "What can be personalised?",
+   "answer": "Most pieces can carry names, initials, dates or a short message. Selected products also accept logos and event details. Only the options a product supports are shown on its page.",
+   "sortOrder": 0,
+   "active": true
+  },
+  {
+   "id": 2,
+   "category": "Personalisation",
+   "question": "Will I see a proof before production?",
+   "answer": "For logo and custom-design orders we email a digital proof for approval before anything is made.",
+   "sortOrder": 1,
+   "active": true
+  },
+  {
+   "id": 3,
+   "category": "Bulk orders",
+   "question": "Do you offer bulk or event pricing?",
+   "answer": "Yes. For orders of 20 or more pieces, request a quote and we will prepare tiered pricing for your quantity.",
+   "sortOrder": 2,
+   "active": true
+  },
+  {
+   "id": 4,
+   "category": "Custom orders",
+   "question": "Can you create something completely bespoke?",
+   "answer": "We love bespoke commissions. Share your idea through the custom gift enquiry form and our studio will advise on materials, timing and cost.",
+   "sortOrder": 3,
+   "active": true
+  },
+  {
+   "id": 5,
+   "category": "Ordering timelines",
+   "question": "How far in advance should I order?",
+   "answer": "Allow 3–10 working days for personalised items and 3–6 weeks for large event orders. Lead times are listed on each product.",
+   "sortOrder": 4,
+   "active": true
+  },
+  {
+   "id": 6,
+   "category": "Delivery",
+   "question": "How is my order delivered?",
+   "answer": "Orders are packed in protective outer cartons and sent with tracked delivery. Standard, express and studio collection options are offered at checkout.",
+   "sortOrder": 5,
+   "active": true
+  },
+  {
+   "id": 7,
+   "category": "Corporate gifting",
+   "question": "Can you deliver to multiple recipients?",
+   "answer": "Yes — corporate orders can be shipped to a single office or to individual recipients from a spreadsheet you provide.",
+   "sortOrder": 6,
+   "active": true
+  },
+  {
+   "id": 8,
+   "category": "Quote requests",
+   "question": "How quickly will I receive a quote?",
+   "answer": "We reply to every enquiry within two working days.",
+   "sortOrder": 7,
+   "active": true
+  },
+  {
+   "id": 9,
+   "category": "Payments",
+   "question": "Which payment methods do you accept?",
+   "answer": "Payment options are shown at checkout. Card details are handled by our payment provider and never stored by us.",
+   "sortOrder": 8,
+   "active": true
+  },
+  {
+   "id": 10,
+   "category": "Returns and refunds",
+   "question": "Can I return a personalised item?",
+   "answer": "Personalised items are made for you and cannot be returned unless they arrive damaged or faulty. Non-personalised items may be returned within 14 days in original condition.",
+   "sortOrder": 9,
+   "active": true
+  }
+ ]
+}
