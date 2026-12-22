@@ -54,9 +54,6 @@ export default function Header() {
 
   return (
     <>
-      <div className="bg-ink px-4 py-1.5 text-center font-mono text-[10px] uppercase tracking-[0.2em] text-champagne/90">
-        BROUGHT TO YOU BY <span className="text-gold-soft">LOVEWORLD.</span>
-      </div>
       <header className={`sticky top-0 z-40 transition-all duration-500 ease-silk ${scrolled ? 'border-b border-espresso/10 bg-ivory/90 backdrop-blur' : 'bg-ivory'}`}>
         <div className="container-site">
           <div className="flex h-[68px] items-center justify-between gap-6 lg:h-[84px]">
