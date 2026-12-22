@@ -464,3 +464,135 @@ export function Delivery() {
     </>
   );
 }
+
+/* ---------------- Email logs & resend (/admin/emails) ---------------- */
+
+const EMAIL_FILTERS = [
+  ['', 'All'],
+  ['SENT', 'Sent'],
+  ['FAILED', 'Failed'],
+  ['LOGGED_DEV', 'Logged (No SMTP)'],
+];
+
+export function EmailLogs() {
+  const { notify } = useApp();
+  const [params, setParams] = useSearchParams();
+  const [q, setQ] = useState('');
+  const [data, setData] = useState(null);
+  const [error, setError] = useState('');
+  const [busyId, setBusyId] = useState(null);
+  const [expanded, setExpanded] = useState(null);
+  const status = params.get('status') || '';
+  const page = Number(params.get('page') || 0);
+
+  const setParam = (k, v) => {
+    const n = new URLSearchParams(params);
+    v ? n.set(k, v) : n.delete(k);
+    if (k !== 'page') n.delete('page');
+    setParams(n, { replace: true });
+  };
+
+  const load = useCallback(() => {
+    setError('');
+    api(`/api/admin/emails${qs({ q, status, page, size: 20 })}`)
+      .then(setData)
+      .catch((e) => setError(e.message));
+  }, [q, status, page]);
+
+  useEffect(() => {
+    const t = setTimeout(load, 200);
+    return () => clearTimeout(t);
+  }, [load]);
+
+  const resend = async (entry) => {
+    setBusyId(entry.id);
+    try {
+      const updated = await api(`/api/admin/emails/${entry.id}/resend`, { method: 'POST' });
+      setData((prev) => prev && {
+        ...prev,
+        content: prev.content.map((e) => (e.id === entry.id ? updated : e)),
+      });
+      notify(updated.status === 'SENT'
+        ? `Email resent to ${updated.recipient}.`
+        : `Retry logged as ${updated.status}${updated.errorMessage ? `: ${updated.errorMessage}` : ''}`);
+    } catch (e) {
+      notify(e.message, 'error');
+    } finally {
+      setBusyId(null);
+    }
+  };
+
+  return (
+    <>
+      <AdminTitle title="Email logs">
+        <input
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          placeholder="Recipient or subject…"
+          className="field-box !w-56 !py-2 text-sm"
+        />
+        <button type="button" onClick={load} className="btn-outline !min-h-[38px] !px-3" title="Refresh">
+          <RefreshCw size={14} /> Refresh
+        </button>
+      </AdminTitle>
+
+      <FilterPills value={status} onChange={(v) => setParam('status', v)} options={EMAIL_FILTERS} />
+
+      {error && <div className="mb-5"><Notice tone="error">{error}</Notice></div>}
+
+      {!data && !error ? (
+        <Spinner />
+      ) : data && (
+        <>
+          <Panel title={`Notification history (${data.totalElements})`}>
+            <Table
+              head={['Time', 'Recipient', 'Subject', 'Status', 'Attempts', 'Actions']}
+              empty={data.content.length === 0 && 'No email records match.'}
+            >
+              {data.content.map((e) => (
+                <tr key={e.id} className="hover:bg-champagne/30">
+                  <td className="whitespace-nowrap px-4 py-3 text-xs text-espresso-muted">{date(e.createdAt)}</td>
+                  <td className="px-4 py-3 text-xs font-medium">{e.recipient}</td>
+                  <td className="px-4 py-3 text-xs">
+                    <button type="button" onClick={() => setExpanded(expanded === e.id ? null : e.id)} className="text-left hover:underline">
+                      {e.subject}
+                    </button>
+                    {e.errorMessage && <p className="mt-1 text-[11px] text-red-900">{e.errorMessage}</p>}
+                    {expanded === e.id && (
+                      <pre className="mt-2 whitespace-pre-wrap border border-espresso/10 bg-linen/60 p-3 font-mono text-[11px] text-espresso">{e.body || '—'}</pre>
+                    )}
+                  </td>
+                  <td className="px-4 py-3">
+                    <StatusPill value={e.status === 'LOGGED_DEV' ? 'PENDING' : e.status} />
+                    {e.status === 'LOGGED_DEV' && <span className="mt-1 block text-[10px] text-espresso-muted">Logged (no SMTP)</span>}
+                  </td>
+                  <td className="px-4 py-3 text-xs tabular-nums">{e.attempts}</td>
+                  <td className="whitespace-nowrap px-4 py-3 text-xs">
+                    {!e.redacted ? (
+                      <button
+                        type="button"
+                        disabled={busyId === e.id}
+                        onClick={() => resend(e)}
+                        className="border border-espresso/20 bg-ivory px-2.5 py-1 hover:border-espresso"
+                      >
+                        {busyId === e.id ? 'Sending…' : 'Resend'}
+                      </button>
+                    ) : (
+                      <span className="text-[11px] text-espresso-muted">Protected link</span>
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </Table>
+          </Panel>
+          <Pager page={data.page} totalPages={data.totalPages} onPage={(p) => setParam('page', p || '')} />
+        </>
+      )}
+      <p className="mt-4 text-xs text-espresso-muted">
+        Security emails containing password-reset or verification tokens are redacted and cannot be replayed from the log.
+        Retrying order or payment emails never creates duplicate orders or charges.
+      </p>
+    </>
+  );
+}
+

@@ -7,7 +7,7 @@ import { date, money, titleCase } from '../../lib/format';
 import { PageLoader, Seo, Spinner } from '../../components/ui';
 import Products from './Products';
 import { Orders, Enquiries, Customers } from './Operations';
-import { Payments, Delivery } from './Fulfillment';
+import { Payments, Delivery, EmailLogs } from './Fulfillment';
 import { ContentEditor, Testimonials, Faqs, Coupons, Reviews, Newsletter, Categories } from './ContentAdmin';
 
 const NAV = [
@@ -17,7 +17,7 @@ const NAV = [
   ['categories', 'Categories', Folder], ['customers', 'Customers', Users],
   ['content', 'Site content', FileText], ['testimonials', 'Testimonials', Quote],
   ['faqs', 'FAQs', HelpCircle], ['coupons', 'Coupons', Tag],
-  ['reviews', 'Reviews', Star], ['newsletter', 'Newsletter', Mail],
+  ['reviews', 'Reviews', Star], ['emails', 'Email logs', Mail], ['newsletter', 'Newsletter', Mail],
 ];
 
 export default function Admin() {
@@ -79,6 +79,7 @@ export default function Admin() {
             <Route path="faqs" element={<Faqs />} />
             <Route path="coupons" element={<Coupons />} />
             <Route path="reviews" element={<Reviews />} />
+            <Route path="emails" element={<EmailLogs />} />
             <Route path="newsletter" element={<Newsletter />} />
           </Routes>
         </main>
