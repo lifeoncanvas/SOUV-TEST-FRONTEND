@@ -11,7 +11,12 @@ export default function Corporate() {
   const { content } = useApp();
   const d = content.corporate || {};
   const [products, setProducts] = useState([]);
-  useEffect(() => { api('/api/products?category=corporate-gifts&size=4&sort=popular').then((r) => setProducts(r.content)).catch(() => {}); }, []);
+  useEffect(() => {
+    api('/api/products?category=corporate-gifts&size=4&sort=popular')
+      .then((r) => (r.content?.length ? r.content : api('/api/products?category=all&sort=popular&size=4').then((all) => all.content)))
+      .then(setProducts)
+      .catch(() => {});
+  }, []);
   return (
     <>
       <Seo title="Corporate Gifts" description={d.body?.slice(0, 155)} image={siteImage('corporate')} />

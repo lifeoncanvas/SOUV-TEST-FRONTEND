@@ -10,7 +10,12 @@ export default function GiftBoxes() {
   const { content } = useApp();
   const boxes = content.giftBoxes?.items || [];
   const [products, setProducts] = useState(null);
-  useEffect(() => { api('/api/products?category=gift-boxes&size=12').then((r) => setProducts(r.content)).catch(() => setProducts([])); }, []);
+  useEffect(() => {
+    api('/api/products?category=gift-boxes&size=12')
+      .then((r) => (r.content?.length ? r.content : api('/api/products?category=all&sort=popular&size=8').then((all) => all.content)))
+      .then(setProducts)
+      .catch(() => setProducts([]));
+  }, []);
   return (
     <>
       <Seo title="Gift Boxes" description="Curated luxury gift boxes — The Signature, Celebration, Wedding, Corporate and Luxury Boxes." />

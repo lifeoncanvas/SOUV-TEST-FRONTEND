@@ -167,7 +167,10 @@ function CrudList({ title, endpoint, adminEndpoint = endpoint, blank, columns, f
                   <Field label={label} error={errors[k]}>
                     {type === 'textarea' ? <textarea rows={4} className="field-box" value={editing[k] ?? ''} onChange={(e) => setEditing({ ...editing, [k]: e.target.value })} />
                       : type === 'select' ? <select className="field-box" value={editing[k] ?? ''} onChange={(e) => setEditing({ ...editing, [k]: e.target.value })}>{opts.map((o) => <option key={o}>{o}</option>)}</select>
-                        : <input type={type} className="field-box" value={editing[k] ?? ''} onChange={(e) => setEditing({ ...editing, [k]: type === 'number' ? (e.target.value === '' ? null : Number(e.target.value)) : e.target.value })} />}
+                        : type === 'date' ? (
+                          <input type="date" className="field-box" value={editing[k] ? String(editing[k]).slice(0, 10) : ''}
+                            onChange={(e) => setEditing({ ...editing, [k]: e.target.value ? `${e.target.value}T23:59:59Z` : null })} />
+                        ) : <input type={type} className="field-box" value={editing[k] ?? ''} onChange={(e) => setEditing({ ...editing, [k]: type === 'number' ? (e.target.value === '' ? null : Number(e.target.value)) : e.target.value })} />}
                   </Field>
                 )}
               </div>
@@ -223,7 +226,7 @@ export function Coupons() {
       columns={[['Code', (c) => <span className="font-medium tracking-wide">{c.code}</span>], ['Discount', (c) => (c.type === 'PERCENT' ? `${c.amount}%` : money(c.amount))],
         ['Minimum', (c) => (c.minOrderTotal ? money(c.minOrderTotal) : '—')], ['Used', (c) => `${c.usedCount}${c.usageLimit ? ` / ${c.usageLimit}` : ''}`],
         ['Expires', (c) => (c.expiresAt ? date(c.expiresAt) : '—')], ['Status', (c) => (c.active ? 'Active' : 'Off')]]}
-      fields={[['code', 'Code'], ['type', 'Type', 'select', ['PERCENT', 'FIXED']], ['amount', 'Amount', 'number'], ['minOrderTotal', 'Minimum order', 'number'], ['usageLimit', 'Usage limit', 'number'], ['active', 'Active', 'checkbox']]} />
+      fields={[['code', 'Code'], ['type', 'Type', 'select', ['PERCENT', 'FIXED']], ['amount', 'Amount', 'number'], ['minOrderTotal', 'Minimum order', 'number'], ['usageLimit', 'Usage limit', 'number'], ['expiresAt', 'Expires (optional)', 'date'], ['active', 'Active', 'checkbox']]} />
   );
 }
 

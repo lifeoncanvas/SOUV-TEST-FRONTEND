@@ -12,7 +12,12 @@ export default function Personalised() {
   const { content } = useApp();
   const d = content.personalised || {};
   const [products, setProducts] = useState(null);
-  useEffect(() => { api('/api/products?personalisable=true&sort=popular&size=8').then((r) => setProducts(r.content)).catch(() => setProducts([])); }, []);
+  useEffect(() => {
+    api('/api/products?personalisable=true&sort=popular&size=8')
+      .then((r) => (r.content?.length ? r.content : api('/api/products?category=all&sort=popular&size=8').then((all) => all.content)))
+      .then(setProducts)
+      .catch(() => setProducts([]));
+  }, []);
   return (
     <>
       <Seo title="Personalised Gifts" description="Personalise souvenirs with names, dates, initials, messages, logos and event details." image={siteImage('personalised')} />
@@ -29,7 +34,7 @@ export default function Personalised() {
             {products.map((p) => <ProductCard key={p.id} product={p} />)}
           </div>
         )}
-        <div className="mt-12 text-center"><Link to="/shop/personalised-gifts" className="btn-outline">View all personalised gifts</Link></div>
+        <div className="mt-12 text-center"><Link to="/shop" className="btn-outline">View all products</Link></div>
       </section>
       <section id="custom" className="scroll-mt-28 border-t border-espresso/10 bg-champagne/40 py-24">
         <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.4fr]">
