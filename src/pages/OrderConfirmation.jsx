@@ -2,9 +2,9 @@ import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useApp } from '../context/AppContext';
 import { api } from '../lib/api';
-import { money, titleCase } from '../lib/format';
+import { espees, pounds, titleCase } from '../lib/format';
 import { PersonalisationList } from '../components/CartDrawer';
-import { Img, Ornament, PageLoader, Seo } from '../components/ui';
+import { Img, Ornament, PageLoader, Price, Seo } from '../components/ui';
 import { getProductFallback, resolveProductImage } from '../lib/images';
 
 export function OrderSummary({ order }) {
@@ -22,8 +22,8 @@ export function OrderSummary({ order }) {
           <li key={n} className="flex gap-4 py-5">
             <Img src={resolveProductImage(i.imageUrl, i.productSlug || i.slug || i.productName)} fallback={getProductFallback(i.productSlug || i.slug || i.productName)} alt={i.productName} className="h-20 w-16 shrink-0" />
             <div className="min-w-0 flex-1">
-              <div className="flex justify-between gap-3"><span className="font-display text-lg">{i.productName}</span><span className="tabular-nums">{money(i.lineTotal)}</span></div>
-              <p className="text-xs text-espresso-muted">{i.quantity} × {money(i.unitPrice)}</p>
+              <div className="flex items-start justify-between gap-3"><span className="font-display text-lg">{i.productName}</span><Price value={i.lineTotal} align="end" className="shrink-0" poundClassName="text-xs text-espresso-muted" /></div>
+              <p className="text-xs text-espresso-muted">{i.quantity} × {espees(i.unitPrice)} ({pounds(i.unitPrice)})</p>
               <PersonalisationList data={i.personalisation} />
             </div>
           </li>
@@ -36,10 +36,10 @@ export function OrderSummary({ order }) {
           {order.trackingNumber && <p className="mt-3"><span className="label">Tracking</span>{order.carrier} {order.trackingNumber}</p>}
         </div>
         <dl className="space-y-1.5">
-          <div className="flex justify-between"><dt>Subtotal</dt><dd>{money(order.subtotal)}</dd></div>
-          {Number(order.discount) > 0 && <div className="flex justify-between text-gold-deep"><dt>Discount {order.couponCode && `(${order.couponCode})`}</dt><dd>−{money(order.discount)}</dd></div>}
-          <div className="flex justify-between"><dt>Delivery</dt><dd>{money(order.shippingFee)}</dd></div>
-          <div className="flex justify-between border-t border-espresso/10 pt-2 font-display text-xl"><dt>Total</dt><dd>{money(order.total)}</dd></div>
+          <div className="flex items-start justify-between"><dt>Subtotal</dt><dd><Price value={order.subtotal} align="end" poundClassName="text-xs text-espresso-muted" /></dd></div>
+          {Number(order.discount) > 0 && <div className="flex items-start justify-between text-gold-deep"><dt>Discount {order.couponCode && `(${order.couponCode})`}</dt><dd><Price value={order.discount} prefix="−" align="end" poundClassName="text-xs opacity-75" /></dd></div>}
+          <div className="flex items-start justify-between"><dt>Delivery</dt><dd><Price value={order.shippingFee} align="end" poundClassName="text-xs text-espresso-muted" /></dd></div>
+          <div className="flex items-start justify-between border-t border-espresso/10 pt-2 font-display text-xl"><dt>Total</dt><dd><Price value={order.total} align="end" poundClassName="font-sans text-xs text-espresso-muted" /></dd></div>
         </dl>
       </div>
     </div>

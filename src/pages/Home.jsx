@@ -3,11 +3,11 @@ import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Plus } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { api } from '../lib/api';
-import { money } from '../lib/format';
+import { espees, pounds } from '../lib/format';
 import ProductCard from '../components/ProductCard';
 import { NewsletterForm } from '../components/Footer';
 import { getCategoryFallback, productImages, resolveCategoryImage } from '../lib/images';
-import { CountUp, Img, Reveal, Seo, Spinner, Stars, useInView, useParallax } from '../components/ui';
+import { CountUp, Img, Price, Reveal, Seo, Spinner, Stars, useInView, useParallax } from '../components/ui';
 import { occasionImage } from '../lib/siteImages';
 
 /* Products shown like a spec sheet on the homepage. Change the slugs to feature other products. */
@@ -19,7 +19,7 @@ export default function Home() {
   const catalogue = useCatalogue();
   return (
     <>
-      <Seo description="Souvenirs and gifts for every kind of moment — speakers, home and kitchen pieces, gadgets, accessories and kids' favourites."
+      <Seo description="Souvenirs, gifts and natural care for every kind of moment — speakers, home and kitchen pieces, gadgets, virgin coconut oil, skincare and haircare."
         jsonLd={{ '@context': 'https://schema.org', '@type': 'Store', name: 'LICHT Signature Souvenirs', slogan: 'Memorable Moments. Beautifully Preserved.' }} />
       <Hero hero={content.hero} catalogue={catalogue} />
       <FocusBand catalogue={catalogue} />
@@ -117,7 +117,7 @@ function Hero({ hero, catalogue }) {
           <div className="mt-auto flex flex-wrap gap-x-10 gap-y-4 border-t border-espresso/15 pt-6 max-lg:mt-14">
             <Meta value={catalogue.total || '—'} label="Products" />
             <Meta value={catalogue.categories?.length || '—'} label="Collections" />
-            <Meta value={catalogue.products.length ? money(Math.min(...catalogue.products.map((x) => Number(x.price)))) : '—'} label="Prices from" />
+            <Meta value={catalogue.products.length ? espees(Math.min(...catalogue.products.map((x) => Number(x.price)))) : '—'} sub={catalogue.products.length ? pounds(Math.min(...catalogue.products.map((x) => Number(x.price)))) : ''} label="Prices from" />
           </div>
         </div>
 
@@ -133,7 +133,7 @@ function Hero({ hero, catalogue }) {
                 <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/60">Featured / {p?.categories?.[0]?.name || 'Collection'}</p>
                 <p className="mt-1 font-display text-xl font-semibold uppercase tracking-tight">{p?.name || ''}</p>
               </div>
-              {p && <span className="font-display text-xl font-semibold tabular-nums">{money(p.price)}</span>}
+              {p && <Price value={p.price} align="end" espeeClassName="font-display text-xl font-semibold" poundClassName="font-mono text-xs text-white/75" />}
             </div>
           </InView>
           <div className="absolute -right-9 top-10 hidden flex-col items-center gap-3 2xl:flex" aria-hidden="true">
@@ -147,10 +147,11 @@ function Hero({ hero, catalogue }) {
   );
 }
 
-function Meta({ value, label }) {
+function Meta({ value, sub, label }) {
   return (
     <div>
       <p className="font-display text-2xl font-semibold tabular-nums tracking-tight"><CountUp value={value} /></p>
+      {sub && <p className="font-mono text-xs tabular-nums text-espresso-muted">{sub}</p>}
       <p className="index-label mt-1">{label}</p>
     </div>
   );
@@ -206,7 +207,7 @@ function Collections({ categories }) {
         <Reveal className="lg:col-span-4">
           <span className="eyebrow">03 &nbsp; Collections</span>
           <h2 className="display-lg mt-6">Souvenirs for every kind of moment</h2>
-          <p className="lede mt-6 max-w-sm">From a speaker for the road to a kettle for the new home — gifts people actually use, and keep.</p>
+          <p className="lede mt-6 max-w-sm">From a speaker for the road to natural skincare and haircare essentials — gifts people actually use, and keep.</p>
           <Link to="/shop" className="btn-outline mt-9">View all products <ArrowUpRight size={15} /></Link>
         </Reveal>
         <div className="lg:col-span-8">
@@ -294,7 +295,7 @@ function Spotlight() {
             </div>
             <div className="flex flex-col justify-end py-5 sm:items-end sm:pl-6">
               <p className="font-display text-2xl font-medium uppercase tracking-tight">Price</p>
-              <p className="font-display text-4xl font-bold tabular-nums tracking-[-0.03em] sm:text-6xl">{p ? money(p.price) : ''}</p>
+              {p ? <Price value={p.price} align="end" espeeClassName="font-display text-3xl font-bold tracking-[-0.03em] sm:text-5xl" poundClassName="font-mono text-base text-white/75 sm:text-xl" /> : null}
             </div>
           </div>
           <div className="grid gap-6 border-b border-white/30 py-6 text-[13px] uppercase leading-snug sm:grid-cols-2">

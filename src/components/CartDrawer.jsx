@@ -3,9 +3,9 @@ import { Link } from 'react-router-dom';
 import { Minus, Plus, X } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { api } from '../lib/api';
-import { money, PERSONALISATION_LABELS } from '../lib/format';
+import { espees, pounds, PERSONALISATION_LABELS } from '../lib/format';
 import { getProductFallback, normalizeImageUrl, resolveProductImage } from '../lib/images';
-import { Img, Ornament } from './ui';
+import { Img, Ornament, Price } from './ui';
 
 export function PersonalisationList({ data, className = '' }) {
   if (!data) return null;
@@ -71,7 +71,7 @@ export default function CartDrawer() {
 
         {items.length > 0 && remaining > 0 && (
           <p className="border-b border-espresso/10 bg-champagne/60 px-6 py-3 text-xs text-espresso-soft">
-            You're {money(remaining)} away from complimentary standard delivery.
+            You're {espees(remaining)} ({pounds(remaining)}) away from complimentary standard delivery.
           </p>
         )}
 
@@ -93,7 +93,7 @@ export default function CartDrawer() {
                   <div className="flex min-w-0 flex-1 flex-col">
                     <div className="flex justify-between gap-3">
                       <Link to={`/product/${item.slug}`} onClick={() => setCartOpen(false)} className="font-display text-lg leading-tight">{item.name}</Link>
-                      <span className="text-sm tabular-nums">{money(item.lineTotal)}</span>
+                      <Price value={item.lineTotal} align="end" className="shrink-0 text-sm" poundClassName="text-xs text-espresso-muted" />
                     </div>
                     <PersonalisationList data={item.personalisation} />
                     <div className="mt-auto flex items-center justify-between pt-3">
@@ -109,9 +109,9 @@ export default function CartDrawer() {
 
         {items.length > 0 && (
           <div className="border-t border-espresso/10 px-6 py-5">
-            <div className="flex justify-between text-sm"><span>Subtotal</span><span className="tabular-nums">{money(cart.subtotal)}</span></div>
+            <div className="flex items-start justify-between text-sm"><span>Subtotal</span><Price value={cart.subtotal} align="end" poundClassName="text-xs text-espresso-muted" /></div>
             {Number(cart.discount) > 0 && (
-              <div className="mt-1 flex justify-between text-sm text-gold-deep"><span>Discount ({cart.couponCode})</span><span>−{money(cart.discount)}</span></div>
+              <div className="mt-2 flex items-start justify-between text-sm text-gold-deep"><span>Discount ({cart.couponCode})</span><Price value={cart.discount} prefix="−" align="end" poundClassName="text-xs opacity-75" /></div>
             )}
             <p className="mt-1 text-xs text-espresso-muted">Delivery and discount codes are calculated at checkout.</p>
             <div className="mt-4 grid gap-2">

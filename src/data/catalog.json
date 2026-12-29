@@ -1,6 +1,6 @@
 {
  "note": "Offline copy of the public catalogue, used by src/lib/offline.js when the API cannot be reached. Regenerate after changing products in the admin (see README, \"Offline catalogue\").",
- "savedAt": "2026-12-18T04:00:00Z",
+ "savedAt": "2026-12-29T18:13:40Z",
  "categories": [
   {
    "id": 1,
@@ -39,18 +39,36 @@
    "featured": true
   },
   {
-   "id": 5,
-   "name": "Kids",
-   "slug": "kids",
-   "description": "Fun backpacks and accessories for children.",
+   "id": 6,
+   "name": "Virgin Coconut Oil",
+   "slug": "virgin-coconut-oil",
+   "description": "Pure coconut oil for body, skin and hair care.",
    "imageUrl": null,
-   "sortOrder": 5,
+   "sortOrder": 6,
+   "featured": true
+  },
+  {
+   "id": 7,
+   "name": "Skincare Essentials",
+   "slug": "skincare-essentials",
+   "description": "Natural body butters, unrefined shea butter and African black soap.",
+   "imageUrl": null,
+   "sortOrder": 7,
+   "featured": true
+  },
+  {
+   "id": 8,
+   "name": "Haircare Collection",
+   "slug": "haircare-collection",
+   "description": "Nourishing hair oil, Ayurvedic hair butter, shampoo and conditioner.",
+   "imageUrl": null,
+   "sortOrder": 8,
    "featured": true
   }
  ],
  "priceRange": {
-  "min": 2.4,
-  "max": 80.0
+  "min": 2.5,
+  "max": 77.8
  },
  "products": [
   {
@@ -77,7 +95,7 @@
    "name": "Mini Cylinder Speaker",
    "slug": "mini-cylinder-speaker",
    "shortDescription": "Small cylinder speaker with an RGB light strip.",
-   "price": 4.0,
+   "price": 4,
    "compareAtPrice": null,
    "imageUrl": null,
    "imageAlt": "Mini Cylinder Speaker",
@@ -149,25 +167,6 @@
    ]
   },
   {
-   "id": 6,
-   "name": "Handheld Steam Iron Cream",
-   "slug": "handheld-steam-iron-cream",
-   "shortDescription": "Compact handheld steam iron.",
-   "price": 12.1,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Handheld Steam Iron Cream",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": true,
-   "newArrival": true,
-   "categorySlugs": [
-    "home-kitchen"
-   ]
-  },
-  {
    "id": 7,
    "name": "Volcano Aroma Diffuser Wood",
    "slug": "volcano-aroma-diffuser-wood",
@@ -181,25 +180,6 @@
    "inStock": true,
    "stock": 100,
    "bestseller": true,
-   "newArrival": true,
-   "categorySlugs": [
-    "home-kitchen"
-   ]
-  },
-  {
-   "id": 8,
-   "name": "Smart Aroma Diffuser White",
-   "slug": "smart-aroma-diffuser-white",
-   "shortDescription": "Large diffuser with digital display and colour light.",
-   "price": 28.5,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Smart Aroma Diffuser White",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
    "newArrival": true,
    "categorySlugs": [
     "home-kitchen"
@@ -260,44 +240,6 @@
    "newArrival": true,
    "categorySlugs": [
     "phone-car"
-   ]
-  },
-  {
-   "id": 12,
-   "name": "Portable Spot Cleaner",
-   "slug": "portable-spot-cleaner",
-   "shortDescription": "Portable spot cleaner with hose and brush head.",
-   "price": 80.0,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Portable Spot Cleaner",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "home-kitchen"
-   ]
-  },
-  {
-   "id": 13,
-   "name": "Electric Kettle 2.5 L Red",
-   "slug": "electric-kettle-2-5-l-red",
-   "shortDescription": "2.5-litre electric kettle in red.",
-   "price": 15.0,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Electric Kettle 2.5 L Red",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": true,
-   "newArrival": true,
-   "categorySlugs": [
-    "home-kitchen"
    ]
   },
   {
@@ -419,7 +361,7 @@
    "name": "Handheld Gimbal Pocket Camera",
    "slug": "handheld-gimbal-pocket-camera",
    "shortDescription": "Pocket camera on a handheld gimbal.",
-   "price": 50.0,
+   "price": 50,
    "compareAtPrice": null,
    "imageUrl": null,
    "imageAlt": "Handheld Gimbal Pocket Camera",
@@ -434,14 +376,14 @@
    ]
   },
   {
-   "id": 21,
-   "name": "Kids Cartoon Backpack",
-   "slug": "kids-cartoon-backpack",
-   "shortDescription": "Children's backpack with cartoon badges.",
-   "price": 4.9,
+   "id": 23,
+   "name": "Coconut Oil 100ml",
+   "slug": "coconut-oil-100ml",
+   "shortDescription": "Pure coconut oil for body care.",
+   "price": 3.9,
    "compareAtPrice": null,
    "imageUrl": null,
-   "imageAlt": "Kids Cartoon Backpack",
+   "imageAlt": "Coconut Oil 100ml",
    "hoverImageUrl": null,
    "personalisable": false,
    "inStock": true,
@@ -449,18 +391,18 @@
    "bestseller": false,
    "newArrival": true,
    "categorySlugs": [
-    "kids"
+    "virgin-coconut-oil"
    ]
   },
   {
-   "id": 22,
-   "name": "Kids Sunglasses",
-   "slug": "kids-sunglasses",
-   "shortDescription": "Fun children's sunglasses with ears.",
-   "price": 2.4,
+   "id": 24,
+   "name": "Virgin Coconut Oil 250ml",
+   "slug": "virgin-coconut-oil-250ml",
+   "shortDescription": "Pure coconut body oil.",
+   "price": 7,
    "compareAtPrice": null,
    "imageUrl": null,
-   "imageAlt": "Kids Sunglasses",
+   "imageAlt": "Virgin Coconut Oil 250ml",
    "hoverImageUrl": null,
    "personalisable": false,
    "inStock": true,
@@ -468,7 +410,197 @@
    "bestseller": false,
    "newArrival": true,
    "categorySlugs": [
-    "kids"
+    "virgin-coconut-oil"
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Virgin Coconut Oil 300ml",
+   "slug": "virgin-coconut-oil-300ml",
+   "shortDescription": "Pure coconut body oil.",
+   "price": 9,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Virgin Coconut Oil 300ml",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "virgin-coconut-oil"
+   ]
+  },
+  {
+   "id": 26,
+   "name": "Virgin Coconut Oil 350ml",
+   "slug": "virgin-coconut-oil-350ml",
+   "shortDescription": "Pure coconut body oil.",
+   "price": 10,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Virgin Coconut Oil 350ml",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "virgin-coconut-oil"
+   ]
+  },
+  {
+   "id": 27,
+   "name": "Body Butter 300ml",
+   "slug": "body-butter-300ml",
+   "shortDescription": "Natural butters and oils.",
+   "price": 8,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Body Butter 300ml",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "skincare-essentials"
+   ]
+  },
+  {
+   "id": 28,
+   "name": "Shea Butter 350ml",
+   "slug": "shea-butter-350ml",
+   "shortDescription": "Pure unrefined shea butter.",
+   "price": 10,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Shea Butter 350ml",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "skincare-essentials"
+   ]
+  },
+  {
+   "id": 29,
+   "name": "Black Liquid Soap 500ml",
+   "slug": "black-liquid-soap-500ml",
+   "shortDescription": "Liquid cleansing soap.",
+   "price": 8,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Black Liquid Soap 500ml",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "skincare-essentials"
+   ]
+  },
+  {
+   "id": 30,
+   "name": "Black Soap 300g",
+   "slug": "black-soap-300g",
+   "shortDescription": "Botanical oil cleansing bar.",
+   "price": 8,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Black Soap 300g",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "skincare-essentials"
+   ]
+  },
+  {
+   "id": 31,
+   "name": "Hair Oil",
+   "slug": "hair-oil",
+   "shortDescription": "Hair care oil.",
+   "price": 8,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Hair Oil",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "haircare-collection"
+   ]
+  },
+  {
+   "id": 32,
+   "name": "Hair Butter",
+   "slug": "hair-butter",
+   "shortDescription": "Hair conditioning butter.",
+   "price": 6,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Hair Butter",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "haircare-collection"
+   ]
+  },
+  {
+   "id": 33,
+   "name": "Nourishing Shampoo 250ml",
+   "slug": "nourishing-shampoo-250ml",
+   "shortDescription": "Hair cleansing product.",
+   "price": 5.85,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Nourishing Shampoo 250ml",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "haircare-collection"
+   ]
+  },
+  {
+   "id": 34,
+   "name": "Nourishing Conditioner 250ml",
+   "slug": "nourishing-conditioner-250ml",
+   "shortDescription": "Hair conditioning product.",
+   "price": 5.85,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Nourishing Conditioner 250ml",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "haircare-collection"
    ]
   }
  ],
@@ -531,7 +663,7 @@
      "value": "Black"
     }
    ],
-   "price": 4.0,
+   "price": 4,
    "compareAtPrice": null,
    "stock": 100,
    "inStock": true,
@@ -683,48 +815,6 @@
    "reviewCount": 0,
    "createdAt": "2026-12-18T04:00:00Z"
   },
-  "handheld-steam-iron-cream": {
-   "id": 6,
-   "name": "Handheld Steam Iron Cream",
-   "slug": "handheld-steam-iron-cream",
-   "shortDescription": "Compact handheld steam iron.",
-   "description": "A compact handheld steam iron in a cream finish, supplied boxed.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "28 x 11 x 11.5 cm"
-    },
-    {
-     "label": "Colour",
-     "value": "Cream"
-    }
-   ],
-   "price": 12.1,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": false,
-   "bestseller": true,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 2,
-     "name": "Home & Kitchen",
-     "slug": "home-kitchen",
-     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
-     "imageUrl": null,
-     "sortOrder": 2,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
-  },
   "volcano-aroma-diffuser-wood": {
    "id": 7,
    "name": "Volcano Aroma Diffuser Wood",
@@ -748,48 +838,6 @@
    "active": true,
    "featured": true,
    "bestseller": true,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 2,
-     "name": "Home & Kitchen",
-     "slug": "home-kitchen",
-     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
-     "imageUrl": null,
-     "sortOrder": 2,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
-  },
-  "smart-aroma-diffuser-white": {
-   "id": 8,
-   "name": "Smart Aroma Diffuser White",
-   "slug": "smart-aroma-diffuser-white",
-   "shortDescription": "Large diffuser with digital display and colour light.",
-   "description": "A large aroma diffuser with a digital display and colour-changing light panel.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "24.5 x 17.5 x 30 cm"
-    },
-    {
-     "label": "Colour",
-     "value": "White"
-    }
-   ],
-   "price": 28.5,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": false,
-   "bestseller": false,
    "newArrival": true,
    "soldCount": 0,
    "images": [],
@@ -927,90 +975,6 @@
      "description": "Power banks, phone holders and in-car chargers.",
      "imageUrl": null,
      "sortOrder": 3,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
-  },
-  "portable-spot-cleaner": {
-   "id": 12,
-   "name": "Portable Spot Cleaner",
-   "slug": "portable-spot-cleaner",
-   "shortDescription": "Portable spot cleaner with hose and brush head.",
-   "description": "A portable spot cleaner with a hose and brush attachment for carpets, upholstery and car seats.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "Not specified"
-    },
-    {
-     "label": "Colour",
-     "value": "Black"
-    }
-   ],
-   "price": 80.0,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": true,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 2,
-     "name": "Home & Kitchen",
-     "slug": "home-kitchen",
-     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
-     "imageUrl": null,
-     "sortOrder": 2,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
-  },
-  "electric-kettle-2-5-l-red": {
-   "id": 13,
-   "name": "Electric Kettle 2.5 L Red",
-   "slug": "electric-kettle-2-5-l-red",
-   "shortDescription": "2.5-litre electric kettle in red.",
-   "description": "A 2.5-litre electric kettle with a double-wall body in red.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "2.5 L"
-    },
-    {
-     "label": "Colour",
-     "value": "Red"
-    }
-   ],
-   "price": 15.0,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": true,
-   "bestseller": true,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 2,
-     "name": "Home & Kitchen",
-     "slug": "home-kitchen",
-     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
-     "imageUrl": null,
-     "sortOrder": 2,
      "featured": true
     }
    ],
@@ -1287,7 +1251,7 @@
      "value": "Assorted"
     }
    ],
-   "price": 50.0,
+   "price": 50,
    "compareAtPrice": null,
    "stock": 100,
    "inStock": true,
@@ -1313,23 +1277,23 @@
    "reviewCount": 0,
    "createdAt": "2026-12-18T04:00:00Z"
   },
-  "kids-cartoon-backpack": {
-   "id": 21,
-   "name": "Kids Cartoon Backpack",
-   "slug": "kids-cartoon-backpack",
-   "shortDescription": "Children's backpack with cartoon badges.",
-   "description": "A children's backpack decorated with cartoon badges.",
+  "coconut-oil-100ml": {
+   "id": 23,
+   "name": "Coconut Oil 100ml",
+   "slug": "coconut-oil-100ml",
+   "shortDescription": "Pure coconut oil for body care.",
+   "description": "LICHT Luxe Naturals hot-pressed pure coconut oil for hair, skin and body care in a compact 100ml bottle.",
    "specifications": [
     {
      "label": "Size",
-     "value": "34 x 25 x 20 cm"
+     "value": "100ml"
     },
     {
-     "label": "Colour",
-     "value": "Assorted"
+     "label": "Collection",
+     "value": "LICHT Luxe Naturals"
     }
    ],
-   "price": 4.9,
+   "price": 3.9,
    "compareAtPrice": null,
    "stock": 100,
    "inStock": true,
@@ -1341,37 +1305,79 @@
    "images": [],
    "categories": [
     {
-     "id": 5,
-     "name": "Kids",
-     "slug": "kids",
-     "description": "Fun backpacks and accessories for children.",
+     "id": 6,
+     "name": "Virgin Coconut Oil",
+     "slug": "virgin-coconut-oil",
+     "description": "Pure coconut oil for body, skin and hair care.",
      "imageUrl": null,
-     "sortOrder": 5,
+     "sortOrder": 6,
      "featured": true
     }
    ],
    "personalisation": null,
    "averageRating": null,
    "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
+   "createdAt": "2026-12-29T18:00:00Z"
   },
-  "kids-sunglasses": {
-   "id": 22,
-   "name": "Kids Sunglasses",
-   "slug": "kids-sunglasses",
-   "shortDescription": "Fun children's sunglasses with ears.",
-   "description": "Playful children's sunglasses with round lenses and ear details.",
+  "virgin-coconut-oil-250ml": {
+   "id": 24,
+   "name": "Virgin Coconut Oil 250ml",
+   "slug": "virgin-coconut-oil-250ml",
+   "shortDescription": "Pure coconut body oil.",
+   "description": "LICHT Luxe Naturals cold-pressed 100% natural virgin coconut oil to nourish skin and moisturise hair.",
    "specifications": [
     {
      "label": "Size",
-     "value": "17 x 8 x 8 cm"
+     "value": "250ml"
     },
     {
-     "label": "Colour",
-     "value": "Assorted"
+     "label": "Collection",
+     "value": "LICHT Luxe Naturals"
     }
    ],
-   "price": 2.4,
+   "price": 7,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": true,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 6,
+     "name": "Virgin Coconut Oil",
+     "slug": "virgin-coconut-oil",
+     "description": "Pure coconut oil for body, skin and hair care.",
+     "imageUrl": null,
+     "sortOrder": 6,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-29T18:00:00Z"
+  },
+  "virgin-coconut-oil-300ml": {
+   "id": 25,
+   "name": "Virgin Coconut Oil 300ml",
+   "slug": "virgin-coconut-oil-300ml",
+   "shortDescription": "Pure coconut body oil.",
+   "description": "LICHT Luxe Naturals cold-pressed 100% natural virgin coconut oil to nourish skin and moisturise hair.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "300ml"
+    },
+    {
+     "label": "Collection",
+     "value": "LICHT Luxe Naturals"
+    }
+   ],
+   "price": 9,
    "compareAtPrice": null,
    "stock": 100,
    "inStock": true,
@@ -1383,19 +1389,397 @@
    "images": [],
    "categories": [
     {
-     "id": 5,
-     "name": "Kids",
-     "slug": "kids",
-     "description": "Fun backpacks and accessories for children.",
+     "id": 6,
+     "name": "Virgin Coconut Oil",
+     "slug": "virgin-coconut-oil",
+     "description": "Pure coconut oil for body, skin and hair care.",
      "imageUrl": null,
-     "sortOrder": 5,
+     "sortOrder": 6,
      "featured": true
     }
    ],
    "personalisation": null,
    "averageRating": null,
    "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
+   "createdAt": "2026-12-29T18:00:00Z"
+  },
+  "virgin-coconut-oil-350ml": {
+   "id": 26,
+   "name": "Virgin Coconut Oil 350ml",
+   "slug": "virgin-coconut-oil-350ml",
+   "shortDescription": "Pure coconut body oil.",
+   "description": "LICHT Luxe Naturals cold-pressed 100% natural virgin coconut oil in a generous 350ml bottle for everyday body and hair care.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "350ml"
+    },
+    {
+     "label": "Collection",
+     "value": "LICHT Luxe Naturals"
+    }
+   ],
+   "price": 10,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 6,
+     "name": "Virgin Coconut Oil",
+     "slug": "virgin-coconut-oil",
+     "description": "Pure coconut oil for body, skin and hair care.",
+     "imageUrl": null,
+     "sortOrder": 6,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-29T18:00:00Z"
+  },
+  "body-butter-300ml": {
+   "id": 27,
+   "name": "Body Butter 300ml",
+   "slug": "body-butter-300ml",
+   "shortDescription": "Natural butters and oils.",
+   "description": "LICHT Luxe Naturals whipped body butter blended with natural butters and oils for soft, deeply moisturised skin.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "300ml"
+    },
+    {
+     "label": "Collection",
+     "value": "LICHT Luxe Naturals"
+    }
+   ],
+   "price": 8,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": true,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 7,
+     "name": "Skincare Essentials",
+     "slug": "skincare-essentials",
+     "description": "Natural body butters, unrefined shea butter and African black soap.",
+     "imageUrl": null,
+     "sortOrder": 7,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-29T18:00:00Z"
+  },
+  "shea-butter-350ml": {
+   "id": 28,
+   "name": "Shea Butter 350ml",
+   "slug": "shea-butter-350ml",
+   "shortDescription": "Pure unrefined shea butter.",
+   "description": "LICHT Luxe Naturals pure unrefined African shea butter for rich, everyday skin hydration and nourishment.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "350ml"
+    },
+    {
+     "label": "Collection",
+     "value": "LICHT Luxe Naturals"
+    }
+   ],
+   "price": 10,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 7,
+     "name": "Skincare Essentials",
+     "slug": "skincare-essentials",
+     "description": "Natural body butters, unrefined shea butter and African black soap.",
+     "imageUrl": null,
+     "sortOrder": 7,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-29T18:00:00Z"
+  },
+  "black-liquid-soap-500ml": {
+   "id": 29,
+   "name": "Black Liquid Soap 500ml",
+   "slug": "black-liquid-soap-500ml",
+   "shortDescription": "Liquid cleansing soap.",
+   "description": "LICHT Luxe Naturals African black liquid cleansing soap in an easy-pump 500ml bottle.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "500ml"
+    },
+    {
+     "label": "Collection",
+     "value": "LICHT Luxe Naturals"
+    }
+   ],
+   "price": 8,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 7,
+     "name": "Skincare Essentials",
+     "slug": "skincare-essentials",
+     "description": "Natural body butters, unrefined shea butter and African black soap.",
+     "imageUrl": null,
+     "sortOrder": 7,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-29T18:00:00Z"
+  },
+  "black-soap-300g": {
+   "id": 30,
+   "name": "Black Soap 300g",
+   "slug": "black-soap-300g",
+   "shortDescription": "Botanical oil cleansing bar.",
+   "description": "LICHT Luxe Naturals African black soap bar crafted with botanical oils for gentle, thorough cleansing.",
+   "specifications": [
+    {
+     "label": "Weight",
+     "value": "300g"
+    },
+    {
+     "label": "Collection",
+     "value": "LICHT Luxe Naturals"
+    }
+   ],
+   "price": 8,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 7,
+     "name": "Skincare Essentials",
+     "slug": "skincare-essentials",
+     "description": "Natural body butters, unrefined shea butter and African black soap.",
+     "imageUrl": null,
+     "sortOrder": 7,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-29T18:00:00Z"
+  },
+  "hair-oil": {
+   "id": 31,
+   "name": "Hair Oil",
+   "slug": "hair-oil",
+   "shortDescription": "Hair care oil.",
+   "description": "LICHT Luxe Naturals Hair Growth Oil — a potent blend of natural oils and botanical extracts that nourishes the scalp, reduces breakage and promotes healthier, longer and thicker hair.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "100ml"
+    },
+    {
+     "label": "Collection",
+     "value": "LICHT Luxe Naturals"
+    }
+   ],
+   "price": 8,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 8,
+     "name": "Haircare Collection",
+     "slug": "haircare-collection",
+     "description": "Nourishing hair oil, Ayurvedic hair butter, shampoo and conditioner.",
+     "imageUrl": null,
+     "sortOrder": 8,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-29T18:00:00Z"
+  },
+  "hair-butter": {
+   "id": 32,
+   "name": "Hair Butter",
+   "slug": "hair-butter",
+   "shortDescription": "Hair conditioning butter.",
+   "description": "LICHT Luxe Naturals Ayurvedic Hair Butter — a rich, creamy conditioning butter infused with traditional Ayurvedic herbs to nourish the scalp, strengthen hair and reduce breakage.",
+   "specifications": [
+    {
+     "label": "Weight",
+     "value": "300g"
+    },
+    {
+     "label": "Collection",
+     "value": "LICHT Luxe Naturals"
+    }
+   ],
+   "price": 6,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": true,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 8,
+     "name": "Haircare Collection",
+     "slug": "haircare-collection",
+     "description": "Nourishing hair oil, Ayurvedic hair butter, shampoo and conditioner.",
+     "imageUrl": null,
+     "sortOrder": 8,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-29T18:00:00Z"
+  },
+  "nourishing-shampoo-250ml": {
+   "id": 33,
+   "name": "Nourishing Shampoo 250ml",
+   "slug": "nourishing-shampoo-250ml",
+   "shortDescription": "Hair cleansing product.",
+   "description": "LICHT Luxe Naturals Nourishing Shampoo formulated with natural extracts, aloe vera, shea butter and coconut oil to gently cleanse the scalp and leave hair soft and manageable.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "250ml"
+    },
+    {
+     "label": "Collection",
+     "value": "LICHT Luxe Naturals"
+    }
+   ],
+   "price": 5.85,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 8,
+     "name": "Haircare Collection",
+     "slug": "haircare-collection",
+     "description": "Nourishing hair oil, Ayurvedic hair butter, shampoo and conditioner.",
+     "imageUrl": null,
+     "sortOrder": 8,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-29T18:00:00Z"
+  },
+  "nourishing-conditioner-250ml": {
+   "id": 34,
+   "name": "Nourishing Conditioner 250ml",
+   "slug": "nourishing-conditioner-250ml",
+   "shortDescription": "Hair conditioning product.",
+   "description": "LICHT Luxe Naturals Nourishing Conditioner enriched with shea butter, coconut oil, aloe vera and botanical extracts to deeply moisturise, soften and detangle hair.",
+   "specifications": [
+    {
+     "label": "Size",
+     "value": "250ml"
+    },
+    {
+     "label": "Collection",
+     "value": "LICHT Luxe Naturals"
+    }
+   ],
+   "price": 5.85,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 8,
+     "name": "Haircare Collection",
+     "slug": "haircare-collection",
+     "description": "Nourishing hair oil, Ayurvedic hair butter, shampoo and conditioner.",
+     "imageUrl": null,
+     "sortOrder": 8,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-29T18:00:00Z"
   }
  },
  "related": {
@@ -1420,52 +1804,20 @@
    "pocket-speaker-with-strap"
   ],
   "handheld-steam-iron-purple": [
-   "handheld-steam-iron-cream",
    "volcano-aroma-diffuser-wood",
-   "smart-aroma-diffuser-white",
    "vacuum-flask-bottle",
-   "portable-spot-cleaner",
-   "electric-kettle-2-5-l-red",
-   "window-glass-cleaner-grey",
-   "lint-remover"
-  ],
-  "handheld-steam-iron-cream": [
-   "handheld-steam-iron-purple",
-   "volcano-aroma-diffuser-wood",
-   "smart-aroma-diffuser-white",
-   "vacuum-flask-bottle",
-   "portable-spot-cleaner",
-   "electric-kettle-2-5-l-red",
    "window-glass-cleaner-grey",
    "lint-remover"
   ],
   "volcano-aroma-diffuser-wood": [
    "handheld-steam-iron-purple",
-   "handheld-steam-iron-cream",
-   "smart-aroma-diffuser-white",
    "vacuum-flask-bottle",
-   "portable-spot-cleaner",
-   "electric-kettle-2-5-l-red",
-   "window-glass-cleaner-grey",
-   "lint-remover"
-  ],
-  "smart-aroma-diffuser-white": [
-   "handheld-steam-iron-purple",
-   "handheld-steam-iron-cream",
-   "volcano-aroma-diffuser-wood",
-   "vacuum-flask-bottle",
-   "portable-spot-cleaner",
-   "electric-kettle-2-5-l-red",
    "window-glass-cleaner-grey",
    "lint-remover"
   ],
   "vacuum-flask-bottle": [
    "handheld-steam-iron-purple",
-   "handheld-steam-iron-cream",
    "volcano-aroma-diffuser-wood",
-   "smart-aroma-diffuser-white",
-   "portable-spot-cleaner",
-   "electric-kettle-2-5-l-red",
    "window-glass-cleaner-grey",
    "lint-remover"
   ],
@@ -1479,34 +1831,10 @@
    "wireless-car-charger-holder",
    "mini-magnetic-power-bank"
   ],
-  "portable-spot-cleaner": [
-   "handheld-steam-iron-purple",
-   "handheld-steam-iron-cream",
-   "volcano-aroma-diffuser-wood",
-   "smart-aroma-diffuser-white",
-   "vacuum-flask-bottle",
-   "electric-kettle-2-5-l-red",
-   "window-glass-cleaner-grey",
-   "lint-remover"
-  ],
-  "electric-kettle-2-5-l-red": [
-   "handheld-steam-iron-purple",
-   "handheld-steam-iron-cream",
-   "volcano-aroma-diffuser-wood",
-   "smart-aroma-diffuser-white",
-   "vacuum-flask-bottle",
-   "portable-spot-cleaner",
-   "window-glass-cleaner-grey",
-   "lint-remover"
-  ],
   "window-glass-cleaner-grey": [
    "handheld-steam-iron-purple",
-   "handheld-steam-iron-cream",
    "volcano-aroma-diffuser-wood",
-   "smart-aroma-diffuser-white",
    "vacuum-flask-bottle",
-   "portable-spot-cleaner",
-   "electric-kettle-2-5-l-red",
    "lint-remover"
   ],
   "wireless-car-charger-holder": [
@@ -1521,12 +1849,8 @@
   ],
   "lint-remover": [
    "handheld-steam-iron-purple",
-   "handheld-steam-iron-cream",
    "volcano-aroma-diffuser-wood",
-   "smart-aroma-diffuser-white",
    "vacuum-flask-bottle",
-   "portable-spot-cleaner",
-   "electric-kettle-2-5-l-red",
    "window-glass-cleaner-grey"
   ],
   "diamond-bling-bottle": [
@@ -1541,11 +1865,65 @@
    "diamond-bling-bottle",
    "diamond-mini-fan"
   ],
-  "kids-cartoon-backpack": [
-   "kids-sunglasses"
+  "coconut-oil-100ml": [
+   "virgin-coconut-oil-250ml",
+   "virgin-coconut-oil-300ml",
+   "virgin-coconut-oil-350ml"
   ],
-  "kids-sunglasses": [
-   "kids-cartoon-backpack"
+  "virgin-coconut-oil-250ml": [
+   "coconut-oil-100ml",
+   "virgin-coconut-oil-300ml",
+   "virgin-coconut-oil-350ml"
+  ],
+  "virgin-coconut-oil-300ml": [
+   "coconut-oil-100ml",
+   "virgin-coconut-oil-250ml",
+   "virgin-coconut-oil-350ml"
+  ],
+  "virgin-coconut-oil-350ml": [
+   "coconut-oil-100ml",
+   "virgin-coconut-oil-250ml",
+   "virgin-coconut-oil-300ml"
+  ],
+  "body-butter-300ml": [
+   "shea-butter-350ml",
+   "black-liquid-soap-500ml",
+   "black-soap-300g"
+  ],
+  "shea-butter-350ml": [
+   "body-butter-300ml",
+   "black-liquid-soap-500ml",
+   "black-soap-300g"
+  ],
+  "black-liquid-soap-500ml": [
+   "body-butter-300ml",
+   "shea-butter-350ml",
+   "black-soap-300g"
+  ],
+  "black-soap-300g": [
+   "body-butter-300ml",
+   "shea-butter-350ml",
+   "black-liquid-soap-500ml"
+  ],
+  "hair-oil": [
+   "hair-butter",
+   "nourishing-shampoo-250ml",
+   "nourishing-conditioner-250ml"
+  ],
+  "hair-butter": [
+   "hair-oil",
+   "nourishing-shampoo-250ml",
+   "nourishing-conditioner-250ml"
+  ],
+  "nourishing-shampoo-250ml": [
+   "hair-oil",
+   "hair-butter",
+   "nourishing-conditioner-250ml"
+  ],
+  "nourishing-conditioner-250ml": [
+   "hair-oil",
+   "hair-butter",
+   "nourishing-shampoo-250ml"
   ]
  },
  "reviews": {
@@ -1554,14 +1932,10 @@
   "pocket-speaker-with-strap": [],
   "tube-speaker-with-strap": [],
   "handheld-steam-iron-purple": [],
-  "handheld-steam-iron-cream": [],
   "volcano-aroma-diffuser-wood": [],
-  "smart-aroma-diffuser-white": [],
   "vacuum-flask-bottle": [],
   "folding-phone-holder-grey": [],
   "magnetic-power-bank-black": [],
-  "portable-spot-cleaner": [],
-  "electric-kettle-2-5-l-red": [],
   "window-glass-cleaner-grey": [],
   "wireless-car-charger-holder": [],
   "mini-magnetic-power-bank": [],
@@ -1569,8 +1943,18 @@
   "diamond-bling-bottle": [],
   "diamond-mini-fan": [],
   "handheld-gimbal-pocket-camera": [],
-  "kids-cartoon-backpack": [],
-  "kids-sunglasses": []
+  "coconut-oil-100ml": [],
+  "virgin-coconut-oil-250ml": [],
+  "virgin-coconut-oil-300ml": [],
+  "virgin-coconut-oil-350ml": [],
+  "body-butter-300ml": [],
+  "shea-butter-350ml": [],
+  "black-liquid-soap-500ml": [],
+  "black-soap-300g": [],
+  "hair-oil": [],
+  "hair-butter": [],
+  "nourishing-shampoo-250ml": [],
+  "nourishing-conditioner-250ml": []
  },
  "sortOrder": {
   "featured": [
@@ -1579,23 +1963,29 @@
    "handheld-steam-iron-purple",
    "volcano-aroma-diffuser-wood",
    "magnetic-power-bank-black",
-   "portable-spot-cleaner",
-   "electric-kettle-2-5-l-red",
    "wireless-car-charger-holder",
    "diamond-bling-bottle",
    "handheld-gimbal-pocket-camera",
+   "virgin-coconut-oil-250ml",
+   "body-butter-300ml",
+   "hair-butter",
    "mini-cylinder-speaker",
    "pocket-speaker-with-strap",
-   "handheld-steam-iron-cream",
-   "smart-aroma-diffuser-white",
    "vacuum-flask-bottle",
    "folding-phone-holder-grey",
    "window-glass-cleaner-grey",
    "mini-magnetic-power-bank",
    "lint-remover",
    "diamond-mini-fan",
-   "kids-cartoon-backpack",
-   "kids-sunglasses"
+   "coconut-oil-100ml",
+   "virgin-coconut-oil-300ml",
+   "virgin-coconut-oil-350ml",
+   "shea-butter-350ml",
+   "black-liquid-soap-500ml",
+   "black-soap-300g",
+   "hair-oil",
+   "nourishing-shampoo-250ml",
+   "nourishing-conditioner-250ml"
   ],
   "popular": [
    "portable-speaker-3-inch",
@@ -1603,14 +1993,10 @@
    "pocket-speaker-with-strap",
    "tube-speaker-with-strap",
    "handheld-steam-iron-purple",
-   "handheld-steam-iron-cream",
    "volcano-aroma-diffuser-wood",
-   "smart-aroma-diffuser-white",
    "vacuum-flask-bottle",
    "folding-phone-holder-grey",
    "magnetic-power-bank-black",
-   "portable-spot-cleaner",
-   "electric-kettle-2-5-l-red",
    "window-glass-cleaner-grey",
    "wireless-car-charger-holder",
    "mini-magnetic-power-bank",
@@ -1618,12 +2004,32 @@
    "diamond-bling-bottle",
    "diamond-mini-fan",
    "handheld-gimbal-pocket-camera",
-   "kids-cartoon-backpack",
-   "kids-sunglasses"
+   "coconut-oil-100ml",
+   "virgin-coconut-oil-250ml",
+   "virgin-coconut-oil-300ml",
+   "virgin-coconut-oil-350ml",
+   "body-butter-300ml",
+   "shea-butter-350ml",
+   "black-liquid-soap-500ml",
+   "black-soap-300g",
+   "hair-oil",
+   "hair-butter",
+   "nourishing-shampoo-250ml",
+   "nourishing-conditioner-250ml"
   ],
   "newest": [
-   "kids-sunglasses",
-   "kids-cartoon-backpack",
+   "nourishing-conditioner-250ml",
+   "nourishing-shampoo-250ml",
+   "hair-butter",
+   "hair-oil",
+   "black-soap-300g",
+   "black-liquid-soap-500ml",
+   "shea-butter-350ml",
+   "body-butter-300ml",
+   "virgin-coconut-oil-350ml",
+   "virgin-coconut-oil-300ml",
+   "virgin-coconut-oil-250ml",
+   "coconut-oil-100ml",
    "handheld-gimbal-pocket-camera",
    "diamond-mini-fan",
    "diamond-bling-bottle",
@@ -1631,14 +2037,10 @@
    "mini-magnetic-power-bank",
    "wireless-car-charger-holder",
    "window-glass-cleaner-grey",
-   "electric-kettle-2-5-l-red",
-   "portable-spot-cleaner",
    "magnetic-power-bank-black",
    "folding-phone-holder-grey",
    "vacuum-flask-bottle",
-   "smart-aroma-diffuser-white",
    "volcano-aroma-diffuser-wood",
-   "handheld-steam-iron-cream",
    "handheld-steam-iron-purple",
    "tube-speaker-with-strap",
    "pocket-speaker-with-strap",
@@ -1646,73 +2048,91 @@
    "portable-speaker-3-inch"
   ],
   "price-asc": [
-   "kids-sunglasses",
    "lint-remover",
    "vacuum-flask-bottle",
    "folding-phone-holder-grey",
    "volcano-aroma-diffuser-wood",
    "mini-magnetic-power-bank",
+   "coconut-oil-100ml",
    "mini-cylinder-speaker",
    "pocket-speaker-with-strap",
    "diamond-mini-fan",
-   "kids-cartoon-backpack",
+   "nourishing-shampoo-250ml",
+   "nourishing-conditioner-250ml",
    "diamond-bling-bottle",
+   "hair-butter",
    "wireless-car-charger-holder",
+   "virgin-coconut-oil-250ml",
+   "body-butter-300ml",
+   "black-liquid-soap-500ml",
+   "black-soap-300g",
+   "hair-oil",
+   "virgin-coconut-oil-300ml",
    "tube-speaker-with-strap",
+   "virgin-coconut-oil-350ml",
+   "shea-butter-350ml",
    "portable-speaker-3-inch",
-   "handheld-steam-iron-cream",
    "magnetic-power-bank-black",
    "handheld-steam-iron-purple",
-   "electric-kettle-2-5-l-red",
-   "smart-aroma-diffuser-white",
    "handheld-gimbal-pocket-camera",
-   "window-glass-cleaner-grey",
-   "portable-spot-cleaner"
+   "window-glass-cleaner-grey"
   ],
   "price-desc": [
-   "portable-spot-cleaner",
    "window-glass-cleaner-grey",
    "handheld-gimbal-pocket-camera",
-   "smart-aroma-diffuser-white",
-   "electric-kettle-2-5-l-red",
    "handheld-steam-iron-purple",
    "magnetic-power-bank-black",
-   "handheld-steam-iron-cream",
    "portable-speaker-3-inch",
+   "virgin-coconut-oil-350ml",
+   "shea-butter-350ml",
    "tube-speaker-with-strap",
+   "virgin-coconut-oil-300ml",
+   "body-butter-300ml",
+   "black-liquid-soap-500ml",
+   "black-soap-300g",
+   "hair-oil",
+   "virgin-coconut-oil-250ml",
    "wireless-car-charger-holder",
+   "hair-butter",
    "diamond-bling-bottle",
+   "nourishing-shampoo-250ml",
+   "nourishing-conditioner-250ml",
    "diamond-mini-fan",
-   "kids-cartoon-backpack",
    "pocket-speaker-with-strap",
    "mini-cylinder-speaker",
    "volcano-aroma-diffuser-wood",
    "mini-magnetic-power-bank",
+   "coconut-oil-100ml",
    "folding-phone-holder-grey",
    "vacuum-flask-bottle",
-   "lint-remover",
-   "kids-sunglasses"
+   "lint-remover"
   ],
   "name": [
+   "black-liquid-soap-500ml",
+   "black-soap-300g",
+   "body-butter-300ml",
+   "coconut-oil-100ml",
    "diamond-bling-bottle",
    "diamond-mini-fan",
-   "electric-kettle-2-5-l-red",
    "folding-phone-holder-grey",
+   "hair-butter",
+   "hair-oil",
    "handheld-gimbal-pocket-camera",
-   "handheld-steam-iron-cream",
    "handheld-steam-iron-purple",
-   "kids-cartoon-backpack",
-   "kids-sunglasses",
    "lint-remover",
    "magnetic-power-bank-black",
    "mini-cylinder-speaker",
    "mini-magnetic-power-bank",
+   "nourishing-conditioner-250ml",
+   "nourishing-shampoo-250ml",
    "pocket-speaker-with-strap",
    "portable-speaker-3-inch",
-   "portable-spot-cleaner",
-   "smart-aroma-diffuser-white",
+   "shea-butter-350ml",
    "tube-speaker-with-strap",
    "vacuum-flask-bottle",
+   "virgin-coconut-oil-250ml",
+   "virgin-coconut-oil-300ml",
+   "virgin-coconut-oil-350ml",
    "volcano-aroma-diffuser-wood",
    "window-glass-cleaner-grey",
    "wireless-car-charger-holder"
@@ -1722,7 +2142,8 @@
   "store": {
    "locale": "en-GB",
    "currency": "GBP",
-   "note": "Placeholder currency — change under Admin → Content → store."
+   "gbpPerEspee": 1,
+   "note": "Prices show in Espees (ESP) first with pounds (GBP) underneath. Update gbpPerEspee under Admin → Content → store if 1 ESP differs from £1.00."
   },
   "hero": {
    "eyebrow": "Luxury souvenirs & personalised gifting",
@@ -1765,13 +2186,13 @@
      "title": "Baby Showers",
      "slug": "baby-showers",
      "image": null,
-     "category": "kids"
+     "category": "skincare-essentials"
     },
     {
      "title": "Christenings & Celebrations",
      "slug": "christenings",
      "image": null,
-     "category": "kids"
+     "category": "virgin-coconut-oil"
     },
     {
      "title": "Graduations",

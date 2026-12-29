@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, Navigate, NavLink, Route, Routes } from 'react-router-dom';
-import { LayoutDashboard, Package, ShoppingCart, CreditCard, Truck, Inbox, Users, FileText, Quote, HelpCircle, Tag, Star, Mail, Folder, LogOut, Menu, X, ExternalLink } from 'lucide-react';
+import { LayoutDashboard, Package, ShoppingCart, CreditCard, Truck, Inbox, Users, ShieldCheck, FileText, Quote, HelpCircle, Tag, Star, Mail, Folder, LogOut, Menu, X, ExternalLink } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { api } from '../../lib/api';
 import { date, money, titleCase } from '../../lib/format';
@@ -8,6 +8,7 @@ import { PageLoader, Seo, Spinner } from '../../components/ui';
 import Products from './Products';
 import { Orders, Enquiries, Customers } from './Operations';
 import { Payments, Delivery, EmailLogs } from './Fulfillment';
+import Admins from './Admins';
 import { ContentEditor, Testimonials, Faqs, Coupons, Reviews, Newsletter, Categories } from './ContentAdmin';
 
 const NAV = [
@@ -15,6 +16,7 @@ const NAV = [
   ['payments', 'Payments', CreditCard], ['delivery', 'Delivery', Truck],
   ['enquiries', 'Enquiries', Inbox], ['products', 'Products', Package],
   ['categories', 'Categories', Folder], ['customers', 'Customers', Users],
+  ['admins', 'Admin access', ShieldCheck],
   ['content', 'Site content', FileText], ['testimonials', 'Testimonials', Quote],
   ['faqs', 'FAQs', HelpCircle], ['coupons', 'Coupons', Tag],
   ['reviews', 'Reviews', Star], ['emails', 'Email logs', Mail], ['newsletter', 'Newsletter', Mail],
@@ -74,6 +76,7 @@ export default function Admin() {
             <Route path="products/*" element={<Products />} />
             <Route path="categories" element={<Categories />} />
             <Route path="customers/*" element={<Customers />} />
+            <Route path="admins" element={<Admins />} />
             <Route path="content" element={<ContentEditor />} />
             <Route path="testimonials" element={<Testimonials />} />
             <Route path="faqs" element={<Faqs />} />

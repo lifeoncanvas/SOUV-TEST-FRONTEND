@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useLocation } from 'react-router-dom';
 import { DEFAULT_IMAGE } from '../lib/images';
+import { espees, pounds } from '../lib/format';
 
 const SITE = 'LICHT Signature Souvenirs';
 
@@ -233,4 +234,15 @@ export function CountUp({ value, duration = 1200, format = (n) => n.toLocaleStri
   }, [inView, numeric, target, duration]);
   if (!numeric) return <span ref={ref}>{value}</span>;
   return <span ref={ref} className="tabular-nums">{format(Number.isInteger(target) ? Math.round(n) : n)}</span>;
+}
+
+/** Shows price in Espees (ESP) first with pounds (GBP) underneath. */
+export function Price({ value, prefix = '', className = '', espeeClassName = '', poundClassName = 'text-[0.82em] opacity-75', strike = false, align = 'start' }) {
+  const alignCls = align === 'end' ? 'items-end text-right' : align === 'center' ? 'items-center text-center' : 'items-start text-left';
+  return (
+    <span className={`inline-flex flex-col leading-tight tabular-nums ${alignCls} ${strike ? 'line-through' : ''} ${className}`}>
+      <span className={espeeClassName}>{prefix}{espees(value)}</span>
+      <span className={`mt-0.5 ${poundClassName}`}>{prefix}{pounds(value)}</span>
+    </span>
+  );
 }

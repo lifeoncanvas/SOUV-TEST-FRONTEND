@@ -150,11 +150,11 @@ function SearchOverlay({ onClose }) {
         <span className="eyebrow">Search the collection</span>
         <div className="mt-4 flex items-center gap-4 border-b border-espresso/30 pb-3">
           <Search size={22} strokeWidth={1.3} className="text-gold-deep" />
-          <input ref={input} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Speaker, kettle, power bank…"
+          <input ref={input} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Speaker, coconut oil, power bank…"
             className="w-full border-0 bg-transparent p-0 font-display text-3xl placeholder:text-espresso-muted/50 focus:outline-none focus:ring-0 sm:text-5xl" />
         </div>
         <div className="mt-8 flex flex-wrap gap-2">
-          {['Speaker', 'Kettle', 'Power bank', 'Diffuser', 'Backpack'].map((s) => (
+          {['Speaker', 'Coconut oil', 'Shea butter', 'Hair oil', 'Diffuser'].map((s) => (
             <button type="button" key={s} onClick={() => { navigate(`/shop?q=${encodeURIComponent(s.split(' ')[0])}`); onClose(); }}
               className="border border-espresso/15 px-4 py-2 text-xs tracking-wide text-espresso-soft hover:border-espresso">{s}</button>
           ))}

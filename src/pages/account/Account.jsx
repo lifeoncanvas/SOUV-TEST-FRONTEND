@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, Navigate, NavLink, Route, Routes, useParams } from 'react-router-dom';
 import { useApp } from '../../context/AppContext';
 import { api } from '../../lib/api';
-import { date, money, titleCase } from '../../lib/format';
+import { date, espees, pounds, titleCase } from '../../lib/format';
 import ProductCard from '../../components/ProductCard';
 import { OrderSummary } from '../OrderConfirmation';
 import { OrderProgress } from '../TrackOrder';
@@ -84,7 +84,7 @@ function Overview() {
             <div className="mt-3 flex items-start justify-between gap-4">
               <div>
                 <p className="font-display text-2xl">{latest.orderNumber}</p>
-                <p className="mt-1 text-sm text-espresso-muted">{date(latest.createdAt)} · {money(latest.total)} · {titleCase(latest.status)}</p>
+                <p className="mt-1 text-sm text-espresso-muted">{date(latest.createdAt)} · {espees(latest.total)} ({pounds(latest.total)}) · {titleCase(latest.status)}</p>
               </div>
               {latest.items?.[0] && (
                 <div className="h-16 w-14 shrink-0 overflow-hidden border border-espresso/10 bg-ivory">
@@ -138,7 +138,7 @@ function Orders() {
             <span className="font-display text-lg">{o.orderNumber}</span>
             <span className="text-espresso-muted">{date(o.createdAt)}</span>
             <span>{titleCase(o.status)}</span>
-            <span className="tabular-nums">{money(o.total)}</span>
+            <span className="inline-flex flex-col sm:items-end tabular-nums"><span>{espees(o.total)}</span><span className="text-xs text-espresso-muted">{pounds(o.total)}</span></span>
           </Link>
         </li>
       ))}

@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Plus, Trash2 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { api } from '../../lib/api';
-import { date, money } from '../../lib/format';
+import { configureStore, date, money } from '../../lib/format';
 import { Field, Img, Notice, Spinner } from '../../components/ui';
 import { getCategoryFallback, normalizeImageUrl, resolveCategoryImage } from '../../lib/images';
 import { AdminTitle, Panel, StatusPill, Table } from './Admin';
@@ -98,6 +98,7 @@ export function ContentEditor() {
     try {
       const saved = await api(`/api/admin/content/${key}`, { method: 'PUT', body: value });
       setContent({ ...content, [key]: saved });
+      if (key === 'store') configureStore(saved);
       notify('Content published.');
     } catch (e) { setError(e.message); } finally { setBusy(false); }
   };
@@ -117,7 +118,7 @@ export function ContentEditor() {
         <Panel title={BLOCKS.find(([k]) => k === key)?.[1]}>
           <div className="space-y-5 p-5">
             {error && <Notice tone="error">{error}</Notice>}
-            {key === 'store' && <Notice>Currency uses ISO codes (e.g. GBP, EUR, USD, INR) and locale such as en-GB.</Notice>}
+            {key === 'store' && <Notice>Prices display in Espees (ESP) first with pounds (GBP) underneath. Set <code>gbpPerEspee</code> (for example <code>0.80</code>) to convert ESP to GBP; default is <code>1</code>. Currency uses ISO codes (e.g. GBP) and locale such as en-GB.</Notice>}
             {raw || !draft
               ? <textarea rows={24} className="field-box font-mono text-xs" value={rawText} onChange={(e) => setRawText(e.target.value)} />
               : Object.entries(draft).map(([k, v]) => <ValueEditor key={k} name={k} value={v} onChange={(nv) => setDraft({ ...draft, [k]: nv })} />)}

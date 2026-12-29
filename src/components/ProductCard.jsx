@@ -3,9 +3,8 @@ import { Link } from 'react-router-dom';
 import { Eye, Heart, X } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { api } from '../lib/api';
-import { money } from '../lib/format';
 import { getProductFallback, isCustomImageUrl, resolveProductImage } from '../lib/images';
-import { Img, Spinner } from './ui';
+import { Img, Price, Spinner } from './ui';
 
 export default function ProductCard({ product, eager }) {
   const { addToCart, toggleWishlist, wishlist, notify } = useApp();
@@ -52,12 +51,12 @@ export default function ProductCard({ product, eager }) {
       <div className="mt-4 flex flex-1 flex-col border-t border-espresso/15 pt-3">
         <Link to={`/product/${product.slug}`} className="font-display text-[1.05rem] font-semibold uppercase leading-tight tracking-tight transition-colors hover:text-gold">{product.name}</Link>
         {product.shortDescription && <p className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-espresso-muted">{product.shortDescription}</p>}
-        <div className="mt-2 flex items-center gap-3 text-sm">
-          <span className="font-mono tabular-nums">{money(product.price)}</span>
+        <div className="mt-2 flex items-start gap-3 text-sm">
+          <Price value={product.price} espeeClassName="font-mono font-medium" poundClassName="font-mono text-[12px] text-espresso-muted" />
           {product.compareAtPrice && Number(product.compareAtPrice) > Number(product.price) && (
-            <span className="text-espresso-muted line-through">{money(product.compareAtPrice)}</span>
+            <Price value={product.compareAtPrice} strike className="text-espresso-muted" espeeClassName="font-mono" poundClassName="font-mono text-[12px]" />
           )}
-          {product.personalisable && <span className="text-[10px] uppercase tracking-wide2 text-gold-deep">· Personalisable</span>}
+          {product.personalisable && <span className="mt-0.5 text-[10px] uppercase tracking-wide2 text-gold-deep">· Personalisable</span>}
         </div>
       </div>
       {quick && <QuickView slug={product.slug} onClose={() => setQuick(false)} />}
@@ -96,7 +95,7 @@ function QuickView({ slug, onClose }) {
               <div className="flex flex-col gap-4 p-7 sm:p-10">
                 <span className="eyebrow">{p.categories?.[0]?.name}</span>
                 <h3 className="display-md">{p.name}</h3>
-                <p className="text-lg tabular-nums">{money(p.price)}</p>
+                <Price value={p.price} espeeClassName="text-lg font-medium" poundClassName="text-sm text-espresso-muted" />
                 <p className="lede">{p.shortDescription}</p>
                 <p className={`text-xs uppercase tracking-wide2 ${p.inStock ? 'text-emerald-900' : 'text-red-900'}`}>{p.inStock ? 'In stock' : 'Currently sold out'}</p>
                 <div className="mt-auto grid gap-2 pt-4">

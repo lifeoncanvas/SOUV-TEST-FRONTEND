@@ -3,10 +3,10 @@ import { Link } from 'react-router-dom';
 import { X } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { api } from '../lib/api';
-import { money } from '../lib/format';
+import { espees, pounds } from '../lib/format';
 import { getProductFallback, resolveProductImage } from '../lib/images';
 import { PersonalisationList, QtyStepper } from '../components/CartDrawer';
-import { EmptyState, Img, PageLoader, Seo, Spinner } from '../components/ui';
+import { EmptyState, Img, PageLoader, Price, Seo, Spinner } from '../components/ui';
 
 export function CouponBox() {
   const { cart, setCart } = useApp();
@@ -42,10 +42,10 @@ export function CouponBox() {
 export function Totals({ cart, shippingLabel }) {
   return (
     <dl className="space-y-2.5 text-sm">
-      <div className="flex justify-between"><dt>Subtotal</dt><dd className="tabular-nums">{money(cart.subtotal)}</dd></div>
-      {Number(cart.discount) > 0 && <div className="flex justify-between text-gold-deep"><dt>Discount</dt><dd className="tabular-nums">−{money(cart.discount)}</dd></div>}
-      <div className="flex justify-between"><dt>Delivery {shippingLabel && <span className="text-espresso-muted">({shippingLabel})</span>}</dt><dd className="tabular-nums">{Number(cart.shippingFee) === 0 ? 'Complimentary' : money(cart.shippingFee)}</dd></div>
-      <div className="flex justify-between border-t border-espresso/10 pt-4 font-display text-2xl"><dt>Total</dt><dd className="tabular-nums">{money(cart.total)}</dd></div>
+      <div className="flex items-start justify-between"><dt>Subtotal</dt><dd><Price value={cart.subtotal} align="end" poundClassName="text-xs text-espresso-muted" /></dd></div>
+      {Number(cart.discount) > 0 && <div className="flex items-start justify-between text-gold-deep"><dt>Discount</dt><dd><Price value={cart.discount} prefix="−" align="end" poundClassName="text-xs opacity-75" /></dd></div>}
+      <div className="flex items-start justify-between"><dt>Delivery {shippingLabel && <span className="text-espresso-muted">({shippingLabel})</span>}</dt><dd>{Number(cart.shippingFee) === 0 ? 'Complimentary' : <Price value={cart.shippingFee} align="end" poundClassName="text-xs text-espresso-muted" />}</dd></div>
+      <div className="flex items-start justify-between border-t border-espresso/10 pt-4 font-display text-2xl"><dt>Total</dt><dd><Price value={cart.total} align="end" poundClassName="font-sans text-sm text-espresso-muted" /></dd></div>
     </dl>
   );
 }
@@ -77,14 +77,14 @@ export default function Cart() {
                   <Link to={`/product/${item.slug}`}><Img src={resolveProductImage(item.imageUrl, item.slug)} fallback={getProductFallback(item.slug)} alt={item.name} className="aspect-[4/5]" /></Link>
                   <div className="min-w-0">
                     <Link to={`/product/${item.slug}`} className="font-display text-xl">{item.name}</Link>
-                    <p className="mt-1 text-sm text-espresso-muted tabular-nums">{money(item.unitPrice)} each</p>
+                    <p className="mt-1 text-sm text-espresso-muted tabular-nums">{espees(item.unitPrice)} ({pounds(item.unitPrice)}) each</p>
                     <PersonalisationList data={item.personalisation} />
                     <div className="mt-4 flex items-center gap-4">
                       <QtyStepper value={item.quantity} max={item.stock} disabled={busy === item.id} onChange={(q) => update(item, q)} />
                       <button onClick={() => update(item, 0)} className="flex items-center gap-1 text-xs uppercase tracking-wide2 text-espresso-muted hover:text-espresso"><X size={13} /> Remove</button>
                     </div>
                   </div>
-                  <p className="col-start-2 text-right tabular-nums sm:col-start-3">{money(item.lineTotal)}</p>
+                  <div className="col-start-2 flex justify-end sm:col-start-3"><Price value={item.lineTotal} align="end" poundClassName="text-xs text-espresso-muted" /></div>
                 </li>
               ))}
             </ul>

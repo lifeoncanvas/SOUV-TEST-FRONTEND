@@ -3,11 +3,11 @@ import { Link, useParams } from 'react-router-dom';
 import { Heart, Truck, Gift, Upload, ShieldCheck } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { api } from '../lib/api';
-import { money, date as fmtDate, currencyCode } from '../lib/format';
+import { date as fmtDate, currencyCode, espees, pounds } from '../lib/format';
 import { getProductFallback, isCustomImageUrl, normalizeImageUrl, productImage, productImages } from '../lib/images';
 import ProductCard from '../components/ProductCard';
 import { QtyStepper } from '../components/CartDrawer';
-import { ErrorState, Field, Img, Notice, PageLoader, Seo, Spinner, Stars } from '../components/ui';
+import { ErrorState, Field, Img, Notice, PageLoader, Price, Seo, Spinner, Stars } from '../components/ui';
 
 export default function Product() {
   const { slug } = useParams();
@@ -162,11 +162,13 @@ function Purchase({ p }) {
       {p.reviewCount > 0 && (
         <a href="#reviews" className="mt-3 flex items-center gap-2 text-sm text-espresso-muted"><Stars value={p.averageRating} /> {p.reviewCount} review{p.reviewCount > 1 ? 's' : ''}</a>
       )}
-      <div className="mt-5 flex items-baseline gap-3">
-        <span className="text-2xl tabular-nums">{money(unit)}</span>
-        {p.compareAtPrice && Number(p.compareAtPrice) > Number(p.price) && <span className="text-espresso-muted line-through">{money(p.compareAtPrice)}</span>}
+      <div className="mt-5 flex items-start gap-4">
+        <Price value={unit} espeeClassName="text-2xl font-medium" poundClassName="text-base text-espresso-muted" />
+        {p.compareAtPrice && Number(p.compareAtPrice) > Number(p.price) && (
+          <Price value={p.compareAtPrice} strike className="text-espresso-muted" espeeClassName="text-lg" poundClassName="text-sm" />
+        )}
       </div>
-      {pz && Number(pz.extraCost) > 0 && <p className="mt-1 text-xs text-espresso-muted">Personalisation adds {money(pz.extraCost)} per piece.</p>}
+      {pz && Number(pz.extraCost) > 0 && <p className="mt-1 text-xs text-espresso-muted">Personalisation adds {espees(pz.extraCost)} ({pounds(pz.extraCost)}) per piece.</p>}
       <p className="lede mt-6">{p.shortDescription}</p>
       <p className={`mt-5 text-[11px] uppercase tracking-wide2 ${p.inStock ? 'text-emerald-900' : 'text-red-900'}`}>
         {p.inStock ? (p.stock <= 10 ? `Only ${p.stock} left` : 'In stock — ready to personalise') : 'Currently sold out'}

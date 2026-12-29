@@ -392,11 +392,18 @@ function CustomerList() {
       </AdminTitle>
       {!data ? <Spinner /> : (
         <>
-          <Table head={['Name', 'Email', 'Orders', 'Joined', 'Status']} empty={data.content.length === 0 && 'No customers yet.'}>
+          <Table head={['Name', 'Email', 'Role', 'Orders', 'Joined', 'Status']} empty={data.content.length === 0 && 'No customers yet.'}>
             {data.content.map((c) => (
               <tr key={c.id} className="hover:bg-champagne/30">
                 <td className="px-4 py-3"><Link to={`/admin/customers/${c.id}`} className="font-medium hover:underline">{c.firstName} {c.lastName}</Link></td>
                 <td className="px-4 py-3">{c.email} {c.emailVerified && <span className="text-xs text-emerald-800">✓</span>}</td>
+                <td className="px-4 py-3">
+                  {c.admin ? (
+                    <span className="inline-block rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-medium text-emerald-900">Admin</span>
+                  ) : (
+                    <span className="inline-block rounded-full bg-stone-100 px-2.5 py-0.5 text-[11px] font-medium text-stone-700">Customer</span>
+                  )}
+                </td>
                 <td className="px-4 py-3 tabular-nums">{c.orderCount}</td>
                 <td className="px-4 py-3 text-espresso-muted">{date(c.createdAt)}</td>
                 <td className="px-4 py-3">{c.enabled ? 'Active' : <span className="text-red-800">Disabled</span>}</td>
@@ -412,28 +419,56 @@ function CustomerList() {
 
 function CustomerDetail() {
   const { id } = useParams();
-  const { notify } = useApp();
+  const { user, notify } = useApp();
   const [d, setD] = useState(null);
+  const [roleBusy, setRoleBusy] = useState(false);
   useEffect(() => { api(`/api/admin/customers/${id}`).then(setD).catch((e) => notify(e.message, 'error')); }, [id, notify]);
   if (!d) return <Spinner />;
   const c = d.customer;
+  const isSelf = user?.id === c.id;
   const toggle = async () => {
     try {
       const u = await api(`/api/admin/customers/${id}`, { method: 'PATCH', body: { enabled: !c.enabled } });
       setD({ ...d, customer: u }); notify(u.enabled ? 'Account enabled.' : 'Account disabled.');
     } catch (e) { notify(e.message, 'error'); }
   };
+  const toggleAdmin = async () => {
+    const next = !c.admin;
+    if (!next && !window.confirm(`Remove administrator access from ${c.email}? Their active sessions will be signed out.`)) return;
+    setRoleBusy(true);
+    try {
+      const u = await api(`/api/admin/customers/${id}/admin`, { method: 'PATCH', body: { admin: next } });
+      setD({ ...d, customer: u });
+      notify(next ? `${u.email} is now an administrator.` : `Administrator access removed from ${u.email}.`);
+    } catch (e) {
+      notify(e.message, 'error');
+    } finally {
+      setRoleBusy(false);
+    }
+  };
   return (
     <>
       <AdminTitle title={`${c.firstName} ${c.lastName || ''}`}>
         <Link to="/admin/customers" className="btn-outline !min-h-[40px]">Back</Link>
-        <button onClick={toggle} className="btn-outline !min-h-[40px]">{c.enabled ? 'Disable account' : 'Enable account'}</button>
+        <button
+          type="button"
+          onClick={toggleAdmin}
+          disabled={roleBusy || (c.admin && isSelf) || (!c.admin && !c.enabled)}
+          title={c.admin && isSelf ? 'You cannot remove your own admin access.' : undefined}
+          className="btn-outline !min-h-[40px] disabled:cursor-not-allowed disabled:opacity-40"
+        >
+          {roleBusy ? 'Saving…' : c.admin ? 'Remove admin' : 'Make admin'}
+        </button>
+        {!c.admin && (
+          <button onClick={toggle} className="btn-outline !min-h-[40px]">{c.enabled ? 'Disable account' : 'Enable account'}</button>
+        )}
       </AdminTitle>
       <div className="grid gap-6 xl:grid-cols-[1fr_1.6fr]">
         <div className="space-y-6">
           <Panel title="Details">
             <dl className="space-y-2 p-5 text-sm">
               <div><dt className="label">Email</dt><dd>{c.email} {c.emailVerified ? '(verified)' : '(unverified)'}</dd></div>
+              <div><dt className="label">Role</dt><dd>{c.admin ? 'Administrator' : 'Customer'}{isSelf ? ' (you)' : ''}</dd></div>
               <div><dt className="label">Phone</dt><dd>{c.phone || '—'}</dd></div>
               <div><dt className="label">Joined</dt><dd>{date(c.createdAt)}</dd></div>
             </dl>

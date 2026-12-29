@@ -7,7 +7,7 @@ import { Logo } from './Header';
 import { Ornament, Spinner } from './ui';
 
 const COLUMNS = [
-  { title: 'Shop', links: [['All Products', '/shop'], ['Audio', '/shop/audio'], ['Home & Kitchen', '/shop/home-kitchen'], ['Phone & Car', '/shop/phone-car'], ['Gadgets & Lifestyle', '/shop/gadgets-lifestyle'], ['Kids', '/shop/kids'], ['New Arrivals', '/shop/new-arrivals']] },
+  { title: 'Shop', links: [['All Products', '/shop'], ['Audio', '/shop/audio'], ['Home & Kitchen', '/shop/home-kitchen'], ['Phone & Car', '/shop/phone-car'], ['Gadgets & Lifestyle', '/shop/gadgets-lifestyle'], ['Virgin Coconut Oil', '/shop/virgin-coconut-oil'], ['Skincare Essentials', '/shop/skincare-essentials'], ['Haircare Collection', '/shop/haircare-collection'], ['New Arrivals', '/shop/new-arrivals']] },
   { title: 'Information', links: [['About Us', '/about'], ['Events & Occasions', '/occasions'], ['FAQ', '/faq'], ['Track an Order', '/track-order'], ['Contact Us', '/contact']] },
   { title: 'Business', links: [['Corporate Gifts', '/corporate'], ['Bulk & Event Orders', '/bulk-orders'], ['Request a Quote', '/bulk-orders#quote'], ['Custom Commissions', '/personalised#custom']] },
 ];

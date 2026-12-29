@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { SlidersHorizontal, X } from 'lucide-react';
 import { api, qs } from '../lib/api';
-import { money } from '../lib/format';
+import { espees, pounds } from '../lib/format';
 import ProductCard from '../components/ProductCard';
 import { EmptyState, ErrorState, Seo, Spinner } from '../components/ui';
 
@@ -12,7 +12,9 @@ const COLLECTIONS = [
   ['home-kitchen', 'Home & Kitchen'],
   ['phone-car', 'Phone & Car Accessories'],
   ['gadgets-lifestyle', 'Gadgets & Lifestyle'],
-  ['kids', 'Kids'],
+  ['virgin-coconut-oil', 'Virgin Coconut Oil'],
+  ['skincare-essentials', 'Skincare Essentials'],
+  ['haircare-collection', 'Haircare Collection'],
   ['new-arrivals', 'New Arrivals'],
   ['bestsellers', 'Bestsellers'],
 ];
@@ -72,7 +74,7 @@ export default function Shop() {
     setParams(next, { replace: true });
   };
 
-  const activeFilters = [minPrice && `From ${money(minPrice)}`, maxPrice && `Up to ${money(maxPrice)}`, inStock && 'In stock', personalisable && 'Personalisable'].filter(Boolean);
+  const activeFilters = [minPrice && `From ${espees(minPrice)} (${pounds(minPrice)})`, maxPrice && `Up to ${espees(maxPrice)} (${pounds(maxPrice)})`, inStock && 'In stock', personalisable && 'Personalisable'].filter(Boolean);
 
   const filters = (
     <div className="space-y-10">
@@ -88,7 +90,7 @@ export default function Shop() {
         </ul>
       </div>
       <div>
-        <h3 className="label mb-4">Price {range && <span className="normal-case tracking-normal text-espresso-muted">({money(range.min)} – {money(range.max)})</span>}</h3>
+        <h3 className="label mb-4">Price {range && <span className="block mt-1 normal-case tracking-normal text-espresso-muted">{espees(range.min)} – {espees(range.max)}<br />({pounds(range.min)} – {pounds(range.max)})</span>}</h3>
         <div className="flex items-center gap-3">
           <input type="number" min="0" inputMode="decimal" placeholder="Min" defaultValue={minPrice} key={`min-${minPrice}`}
             onBlur={(e) => set({ min: e.target.value })} className="field-box !py-2" aria-label="Minimum price" />

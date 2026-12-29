@@ -1,9 +1,31 @@
 let currency = 'GBP';
 let locale = 'en-GB';
+let gbpPerEspee = 1;
 
 export function configureStore(store) {
   if (store?.currency) currency = store.currency;
   if (store?.locale) locale = store.locale;
+  const rate = Number(store?.gbpPerEspee);
+  if (Number.isFinite(rate) && rate > 0) gbpPerEspee = rate;
+}
+
+export function espees(value) {
+  const n = Number(value ?? 0);
+  return `${n.toLocaleString(locale, { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ESP`;
+}
+
+export function pounds(value) {
+  const n = Number(value ?? 0) * gbpPerEspee;
+  try {
+    return new Intl.NumberFormat(locale, {
+      style: 'currency',
+      currency: 'GBP',
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2,
+    }).format(n);
+  } catch {
+    return `£${n.toFixed(2)}`;
+  }
 }
 
 export function money(value) {
@@ -28,3 +50,4 @@ export const PERSONALISATION_LABELS = {
 };
 
 export const currencyCode = () => currency;
+export const espeeRate = () => gbpPerEspee;

@@ -3,12 +3,12 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Lock, MapPin, Truck } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { api, ApiError } from '../lib/api';
-import { money } from '../lib/format';
+import { espees, pounds } from '../lib/format';
 import { loadPayPal, paymentConfig } from '../lib/payments';
 import Captcha, { captchaEnabled } from '../components/Captcha';
 import { PersonalisationList } from '../components/CartDrawer';
 import { CouponBox, Totals } from './Cart';
-import { EmptyState, Field, Img, Notice, PageLoader, Seo, Spinner } from '../components/ui';
+import { EmptyState, Field, Img, Notice, PageLoader, Price, Seo, Spinner } from '../components/ui';
 import { getProductFallback, resolveProductImage } from '../lib/images';
 
 const SHIPPING = [
@@ -233,9 +233,9 @@ export default function Checkout() {
                             </p>
                           </div>
                         </div>
-                        <span className="text-sm font-medium">
-                          {Number(cart?.shippingFee) === 0 ? 'Free' : money(cart?.shippingFee || 0)}
-                        </span>
+                        <div className="text-sm font-medium">
+                          {Number(cart?.shippingFee) === 0 ? 'Free' : <Price value={cart?.shippingFee || 0} align="end" poundClassName="text-xs text-espresso-muted" />}
+                        </div>
                       </div>
 
                       <div className="mt-4 flex flex-col gap-2 rounded border border-espresso/10 bg-ivory/95 px-4 py-3 sm:flex-row sm:items-center sm:justify-between text-xs">
@@ -308,7 +308,7 @@ export default function Checkout() {
                 ) : (
                   <div className="flex flex-col gap-3 sm:flex-row">
                     <button className="btn-outline" onClick={() => setStep(2)} disabled={busy}>Back</button>
-                    <button className="btn-dark sm:min-w-[260px]" onClick={placeOrder} disabled={busy}>{busy ? <Spinner /> : `Place order · ${money(cart.total)}`}</button>
+                    <button className="btn-dark sm:min-w-[260px]" onClick={placeOrder} disabled={busy}>{busy ? <Spinner /> : `Place order · ${espees(cart.total)} (${pounds(cart.total)})`}</button>
                   </div>
                 )}
               </div>
@@ -325,7 +325,7 @@ export default function Checkout() {
                     <span className="absolute -right-2 -top-2 flex h-5 min-w-5 items-center justify-center rounded-full bg-espresso px-1 text-[10px] text-ivory">{i.quantity}</span>
                   </div>
                   <div className="min-w-0 flex-1">
-                    <div className="flex justify-between gap-2 text-sm"><span className="font-display text-base">{i.name}</span><span className="tabular-nums">{money(i.lineTotal)}</span></div>
+                    <div className="flex items-start justify-between gap-2 text-sm"><span className="font-display text-base">{i.name}</span><Price value={i.lineTotal} align="end" className="shrink-0" poundClassName="text-xs text-espresso-muted" /></div>
                     <PersonalisationList data={i.personalisation} />
                   </div>
                 </li>
