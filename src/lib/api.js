@@ -1,6 +1,6 @@
 // Thin fetch wrapper: attaches the JWT and guest cart token, and normalises errors. Public catalogue reads fall back
 // to the offline copy in src/data/catalog.json when the server can't answer (see lib/offline.js).
-import { isCatalogRequest, looksLikeShopData, offlineAnswer } from './offline';
+import { isCatalogRequest, looksLikeShopData, offlineAnswer, reconcileCatalogData } from './offline';
 
 const BASE = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '');
 const TOKEN_KEY = 'licht.token';
@@ -42,19 +42,21 @@ export async function api(path, options = {}) {
   const onAbort = () => timeout.abort();
   signal?.addEventListener('abort', onAbort);
   if (signal?.aborted) timeout.abort();
+  let live;
   try {
     const data = await request(path, { ...options, signal: timeout.signal });
-    if (looksLikeShopData(path, data)) return data;
+    if (looksLikeShopData(path, data)) live = { data };
   } catch (e) {
     if (signal?.aborted) throw e;
-    // A real answer from this API (404, 429...) is final; only fall back when the server is unreachable or broken.
-    if (e.status >= 400 && e.status < 500) throw e;
+    // A real non-404 error from this API (400, 429...) is final; 404s fall through so new frontend
+    // products still load and removed products still return 404.
+    if (e.status >= 400 && e.status < 500 && e.status !== 404) throw e;
   } finally {
     clearTimeout(timer);
     signal?.removeEventListener('abort', onAbort);
   }
   try {
-    return offlineAnswer(path);
+    return live ? reconcileCatalogData(path, live.data) : offlineAnswer(path);
   } catch (e) {
     throw new ApiError(e.message, e.status || 404);
   }

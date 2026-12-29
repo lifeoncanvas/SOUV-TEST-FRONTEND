@@ -110,6 +110,76 @@ export function isCatalogRequest(path) {
   }
 }
 
+const ALLOWED_PRODUCTS = new Set(catalog.products.map((p) => p.slug));
+const ALLOWED_CATEGORIES = new Set(catalog.categories.map((c) => c.slug));
+
+/**
+ * Keeps public catalogue responses aligned with src/data/catalog.json so removed products (and
+ * placeholder cards missing bundled images) never appear while the backend is out of sync, and
+ * newly added frontend products still show up in browsing, search, and categories.
+ */
+export function reconcileCatalogData(path, data) {
+  const url = new URL(path, 'http://offline.local');
+  const p = url.pathname;
+
+  if (p === '/api/categories') {
+    const bySlug = new Map(
+      (data || []).filter((c) => c && ALLOWED_CATEGORIES.has(c.slug)).map((c) => [c.slug, c]),
+    );
+    return catalog.categories.map((c) => bySlug.get(c.slug) || c);
+  }
+
+  if (p === '/api/products/price-range') {
+    if (data && data.min === catalog.priceRange.min && data.max === catalog.priceRange.max) return data;
+    return catalog.priceRange;
+  }
+
+  if (p === '/api/products') {
+    const expected = search(url.searchParams);
+    const items = data?.content || [];
+    const allAllowed = items.every((item) => item && ALLOWED_PRODUCTS.has(item.slug));
+    if (allAllowed && data?.totalElements === expected.totalElements) return data;
+    return expected;
+  }
+
+  if (p === '/api/content') {
+    if (!data || typeof data !== 'object') return catalog.content;
+    const next = { ...data };
+    if (next.occasions?.items) {
+      next.occasions = {
+        ...next.occasions,
+        items: next.occasions.items.map((item) => {
+          if (item.category === 'kids') {
+            return { ...item, category: item.slug === 'baby-showers' ? 'skincare-essentials' : 'virgin-coconut-oil' };
+          }
+          return item;
+        }),
+      };
+    }
+    if (next.store || catalog.content?.store) {
+      next.store = { ...catalog.content?.store, ...next.store };
+    }
+    return next;
+  }
+
+  let m = p.match(/^\/api\/products\/([^/]+)\/related$/);
+  if (m) {
+    const slug = decodeURIComponent(m[1]);
+    if (!ALLOWED_PRODUCTS.has(slug)) return [];
+    const filtered = (data || []).filter((item) => item && ALLOWED_PRODUCTS.has(item.slug));
+    return filtered.length ? filtered : offlineAnswer(path);
+  }
+
+  m = p.match(/^\/api\/products\/([^/]+)$/);
+  if (m) {
+    const slug = decodeURIComponent(m[1]);
+    if (!ALLOWED_PRODUCTS.has(slug)) throw notFound('Product');
+    return data;
+  }
+
+  return data;
+}
+
 /**
  * True when a response from the server is this shop's data for that request. Guards against another application
  * answering at /api (for example a misconfigured server), which would otherwise show the wrong categories.
