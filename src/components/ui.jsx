@@ -237,12 +237,15 @@ export function CountUp({ value, duration = 1200, format = (n) => n.toLocaleStri
 }
 
 /** Shows price in Espees (ESP) first with pounds (GBP) underneath. */
-export function Price({ value, prefix = '', className = '', espeeClassName = '', poundClassName = 'text-[0.82em] opacity-75', strike = false, align = 'start' }) {
+export function Price({ value, gbp, prefix = '', className = '', espeeClassName = '', poundClassName = 'text-[0.82em] opacity-75', strike = false, align = 'start' }) {
   const alignCls = align === 'end' ? 'items-end text-right' : align === 'center' ? 'items-center text-center' : 'items-start text-left';
+  const gbpDisplay = gbp != null
+    ? new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP', minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(Number(gbp))
+    : pounds(value);
   return (
     <span className={`inline-flex flex-col leading-tight tabular-nums ${alignCls} ${strike ? 'line-through' : ''} ${className}`}>
       <span className={espeeClassName}>{prefix}{espees(value)}</span>
-      <span className={`mt-0.5 ${poundClassName}`}>{prefix}{pounds(value)}</span>
+      <span className={`mt-0.5 ${poundClassName}`}>{prefix}{gbpDisplay}</span>
     </span>
   );
 }

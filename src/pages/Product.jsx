@@ -163,7 +163,7 @@ function Purchase({ p }) {
         <a href="#reviews" className="mt-3 flex items-center gap-2 text-sm text-espresso-muted"><Stars value={p.averageRating} /> {p.reviewCount} review{p.reviewCount > 1 ? 's' : ''}</a>
       )}
       <div className="mt-5 flex items-start gap-4">
-        <Price value={unit} espeeClassName="text-2xl font-medium" poundClassName="text-base text-espresso-muted" />
+        <Price value={unit} gbp={hasPersonalisation ? undefined : p.priceGbp} espeeClassName="text-2xl font-medium" poundClassName="text-base text-espresso-muted" />
         {p.compareAtPrice && Number(p.compareAtPrice) > Number(p.price) && (
           <Price value={p.compareAtPrice} strike className="text-espresso-muted" espeeClassName="text-lg" poundClassName="text-sm" />
         )}

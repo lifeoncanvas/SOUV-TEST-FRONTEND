@@ -1,6 +1,6 @@
 let currency = 'GBP';
 let locale = 'en-GB';
-let gbpPerEspee = 1;
+let gbpPerEspee = 1 / 0.9;
 
 export function configureStore(store) {
   if (store?.currency) currency = store.currency;

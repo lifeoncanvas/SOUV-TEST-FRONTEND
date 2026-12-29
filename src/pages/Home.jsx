@@ -11,8 +11,8 @@ import { CountUp, Img, Price, Reveal, Seo, Spinner, Stars, useInView, useParalla
 import { occasionImage } from '../lib/siteImages';
 
 /* Products shown like a spec sheet on the homepage. Change the slugs to feature other products. */
-const HERO_PRODUCT = 'volcano-aroma-diffuser-wood';
-const SPOTLIGHT_PRODUCT = 'portable-speaker-3-inch';
+const HERO_PRODUCT = 'aroma-diffuser';
+const SPOTLIGHT_PRODUCT = 'portable-bluetooth-speaker';
 
 export default function Home() {
   const { content } = useApp();
@@ -133,7 +133,7 @@ function Hero({ hero, catalogue }) {
                 <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/60">Featured / {p?.categories?.[0]?.name || 'Collection'}</p>
                 <p className="mt-1 font-display text-xl font-semibold uppercase tracking-tight">{p?.name || ''}</p>
               </div>
-              {p && <Price value={p.price} align="end" espeeClassName="font-display text-xl font-semibold" poundClassName="font-mono text-xs text-white/75" />}
+              {p && <Price value={p.price} gbp={p.priceGbp} align="end" espeeClassName="font-display text-xl font-semibold" poundClassName="font-mono text-xs text-white/75" />}
             </div>
           </InView>
           <div className="absolute -right-9 top-10 hidden flex-col items-center gap-3 2xl:flex" aria-hidden="true">
@@ -161,7 +161,7 @@ function Meta({ value, sub, label }) {
 function FocusBand({ catalogue }) {
   const units = catalogue.products.reduce((n, p) => n + (Number(p.stock) || 0), 0);
   const ready = catalogue.products.filter((p) => p.inStock).length;
-  const img = productImages('tube-speaker-with-strap')[1] || productImages('tube-speaker-with-strap')[0];
+  const img = productImages('steam-iron')[0];
   const stats = [
     [catalogue.total || '—', 'Products in the range'],
     [catalogue.categories?.length || '—', 'Collections'],
@@ -183,7 +183,7 @@ function FocusBand({ catalogue }) {
           <ParallaxImg src={img} alt="" aria-hidden="true" loading="lazy" speed={0.1} className="absolute inset-0 h-full w-full object-cover opacity-80 grayscale-[35%]" />
           <div className="tech-grid-dark absolute inset-0 bg-gradient-to-r from-ink/40 to-transparent" />
           <SpecFrame className="left-[18%] top-[20%] h-[55%] w-[58%]" />
-          <span className="absolute bottom-5 left-5 font-mono text-[10px] uppercase tracking-[0.14em] text-white/60">Tube speaker / 23 × 9.6 × 9.6 cm</span>
+          <span className="absolute bottom-5 left-5 font-mono text-[10px] uppercase tracking-[0.14em] text-white/60">LICHT Signature / Steam Iron</span>
         </InView>
         <div className="grid grid-cols-2 border-white/10 lg:col-span-3 lg:grid-cols-1 lg:border-l">
           {stats.map(([v, l], i) => (
@@ -295,7 +295,7 @@ function Spotlight() {
             </div>
             <div className="flex flex-col justify-end py-5 sm:items-end sm:pl-6">
               <p className="font-display text-2xl font-medium uppercase tracking-tight">Price</p>
-              {p ? <Price value={p.price} align="end" espeeClassName="font-display text-3xl font-bold tracking-[-0.03em] sm:text-5xl" poundClassName="font-mono text-base text-white/75 sm:text-xl" /> : null}
+              {p ? <Price value={p.price} gbp={p.priceGbp} align="end" espeeClassName="font-display text-3xl font-bold tracking-[-0.03em] sm:text-5xl" poundClassName="font-mono text-base text-white/75 sm:text-xl" /> : null}
             </div>
           </div>
           <div className="grid gap-6 border-b border-white/30 py-6 text-[13px] uppercase leading-snug sm:grid-cols-2">

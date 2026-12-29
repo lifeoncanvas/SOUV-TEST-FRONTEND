@@ -52,7 +52,7 @@ export default function ProductCard({ product, eager }) {
         <Link to={`/product/${product.slug}`} className="font-display text-[1.05rem] font-semibold uppercase leading-tight tracking-tight transition-colors hover:text-gold">{product.name}</Link>
         {product.shortDescription && <p className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-espresso-muted">{product.shortDescription}</p>}
         <div className="mt-2 flex items-start gap-3 text-sm">
-          <Price value={product.price} espeeClassName="font-mono font-medium" poundClassName="font-mono text-[12px] text-espresso-muted" />
+          <Price value={product.price} gbp={product.priceGbp} espeeClassName="font-mono font-medium" poundClassName="font-mono text-[12px] text-espresso-muted" />
           {product.compareAtPrice && Number(product.compareAtPrice) > Number(product.price) && (
             <Price value={product.compareAtPrice} strike className="text-espresso-muted" espeeClassName="font-mono" poundClassName="font-mono text-[12px]" />
           )}
@@ -95,7 +95,7 @@ function QuickView({ slug, onClose }) {
               <div className="flex flex-col gap-4 p-7 sm:p-10">
                 <span className="eyebrow">{p.categories?.[0]?.name}</span>
                 <h3 className="display-md">{p.name}</h3>
-                <Price value={p.price} espeeClassName="text-lg font-medium" poundClassName="text-sm text-espresso-muted" />
+                <Price value={p.price} gbp={p.priceGbp} espeeClassName="text-lg font-medium" poundClassName="text-sm text-espresso-muted" />
                 <p className="lede">{p.shortDescription}</p>
                 <p className={`text-xs uppercase tracking-wide2 ${p.inStock ? 'text-emerald-900' : 'text-red-900'}`}>{p.inStock ? 'In stock' : 'Currently sold out'}</p>
                 <div className="mt-auto grid gap-2 pt-4">

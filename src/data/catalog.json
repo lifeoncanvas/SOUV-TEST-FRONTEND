@@ -1,12 +1,12 @@
 {
- "note": "Offline copy of the public catalogue, used by src/lib/offline.js when the API cannot be reached. Regenerate after changing products in the admin (see README, \"Offline catalogue\").",
- "savedAt": "2026-12-29T18:13:40Z",
+ "note": "Offline copy of the public catalogue containing the 14 Signature Collection products and 12 LICHT Luxe Naturals products.",
+ "savedAt": "2026-12-30T00:00:00Z",
  "categories": [
   {
    "id": 1,
    "name": "Audio",
    "slug": "audio",
-   "description": "Portable speakers for home, travel and the outdoors.",
+   "description": "Portable Bluetooth speakers for home, travel and gifting.",
    "imageUrl": null,
    "sortOrder": 1,
    "featured": true
@@ -15,7 +15,7 @@
    "id": 2,
    "name": "Home & Kitchen",
    "slug": "home-kitchen",
-   "description": "Kettles, irons, diffusers and cleaners for everyday living.",
+   "description": "Steam irons, aroma diffusers, lint removers and portable cleaners.",
    "imageUrl": null,
    "sortOrder": 2,
    "featured": true
@@ -24,7 +24,7 @@
    "id": 3,
    "name": "Phone & Car Accessories",
    "slug": "phone-car",
-   "description": "Power banks, phone holders and in-car chargers.",
+   "description": "Magnetic power banks, folding phone holders and wireless car chargers.",
    "imageUrl": null,
    "sortOrder": 3,
    "featured": true
@@ -33,7 +33,7 @@
    "id": 4,
    "name": "Gadgets & Lifestyle",
    "slug": "gadgets-lifestyle",
-   "description": "Statement gadgets, bling accessories and cameras.",
+   "description": "Digital cameras, sparkling hand fans and rhinestone bottles.",
    "imageUrl": null,
    "sortOrder": 4,
    "featured": true
@@ -44,7 +44,7 @@
    "slug": "virgin-coconut-oil",
    "description": "Pure coconut oil for body, skin and hair care.",
    "imageUrl": null,
-   "sortOrder": 6,
+   "sortOrder": 5,
    "featured": true
   },
   {
@@ -53,7 +53,7 @@
    "slug": "skincare-essentials",
    "description": "Natural body butters, unrefined shea butter and African black soap.",
    "imageUrl": null,
-   "sortOrder": 7,
+   "sortOrder": 6,
    "featured": true
   },
   {
@@ -62,24 +62,45 @@
    "slug": "haircare-collection",
    "description": "Nourishing hair oil, Ayurvedic hair butter, shampoo and conditioner.",
    "imageUrl": null,
-   "sortOrder": 8,
+   "sortOrder": 7,
    "featured": true
   }
  ],
  "priceRange": {
-  "min": 2.5,
-  "max": 77.8
+  "min": 3.9,
+  "max": 60.28
  },
  "products": [
   {
    "id": 1,
-   "name": "Portable Speaker 3-inch",
-   "slug": "portable-speaker-3-inch",
-   "shortDescription": "Compact portable speaker with a 3-inch driver and carry handle.",
-   "price": 11.7,
+   "name": "Kids' Digital Camera",
+   "slug": "kids-digital-camera",
+   "shortDescription": "Compact digital mini camera designed for kids.",
+   "price": 17.04,
+   "priceGbp": 18.93,
    "compareAtPrice": null,
    "imageUrl": null,
-   "imageAlt": "Portable Speaker 3-inch",
+   "imageAlt": "Kids' Digital Camera",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "gadgets-lifestyle"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Portable Bluetooth Speaker",
+   "slug": "portable-bluetooth-speaker",
+   "shortDescription": "Compact Bluetooth speaker with carry strap and bold sound.",
+   "price": 14.4,
+   "priceGbp": 16,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Portable Bluetooth Speaker",
    "hoverImageUrl": null,
    "personalisable": false,
    "inStock": true,
@@ -91,71 +112,15 @@
    ]
   },
   {
-   "id": 2,
-   "name": "Mini Cylinder Speaker",
-   "slug": "mini-cylinder-speaker",
-   "shortDescription": "Small cylinder speaker with an RGB light strip.",
-   "price": 4,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Mini Cylinder Speaker",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "audio"
-   ]
-  },
-  {
    "id": 3,
-   "name": "Pocket Speaker with Strap",
-   "slug": "pocket-speaker-with-strap",
-   "shortDescription": "Palm-sized speaker with a carry strap.",
-   "price": 4.8,
+   "name": "Steam Iron",
+   "slug": "steam-iron",
+   "shortDescription": "Aspirating white garment steamer with clear water tank.",
+   "price": 23.59,
+   "priceGbp": 26.21,
    "compareAtPrice": null,
    "imageUrl": null,
-   "imageAlt": "Pocket Speaker with Strap",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "audio"
-   ]
-  },
-  {
-   "id": 4,
-   "name": "Tube Speaker with Strap",
-   "slug": "tube-speaker-with-strap",
-   "shortDescription": "Tube-shaped speaker with a carry strap.",
-   "price": 9.5,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Tube Speaker with Strap",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "audio"
-   ]
-  },
-  {
-   "id": 5,
-   "name": "Handheld Steam Iron Purple",
-   "slug": "handheld-steam-iron-purple",
-   "shortDescription": "Upright handheld steam iron with stand.",
-   "price": 14.2,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Handheld Steam Iron Purple",
+   "imageAlt": "Steam Iron",
    "hoverImageUrl": null,
    "personalisable": false,
    "inStock": true,
@@ -167,14 +132,95 @@
    ]
   },
   {
-   "id": 7,
-   "name": "Volcano Aroma Diffuser Wood",
-   "slug": "volcano-aroma-diffuser-wood",
-   "shortDescription": "Volcano-style mist diffuser with flame light effect.",
-   "price": 3.9,
+   "id": 4,
+   "name": "Aroma Diffuser",
+   "slug": "aroma-diffuser",
+   "shortDescription": "Volcano-style wood-grain mist diffuser with ambient glow.",
+   "price": 13.1,
+   "priceGbp": 14.56,
    "compareAtPrice": null,
    "imageUrl": null,
-   "imageAlt": "Volcano Aroma Diffuser Wood",
+   "imageAlt": "Aroma Diffuser",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": true,
+   "newArrival": true,
+   "categorySlugs": [
+    "home-kitchen"
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Phone Holder",
+   "slug": "phone-holder",
+   "shortDescription": "Adjustable black folding desk stand for smartphones.",
+   "price": 14.78,
+   "priceGbp": 16.42,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Phone Holder",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "phone-car"
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Stick-On Power Bank",
+   "slug": "stick-on-power-bank",
+   "shortDescription": "Slim magnetic wireless power bank with LED indicators.",
+   "price": 22.24,
+   "priceGbp": 24.71,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Stick-On Power Bank",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": true,
+   "newArrival": true,
+   "categorySlugs": [
+    "phone-car"
+   ]
+  },
+  {
+   "id": 7,
+   "name": "USB Car Charger",
+   "slug": "usb-car-charger",
+   "shortDescription": "15W wireless quick-charge car phone mount and bracket.",
+   "price": 22.24,
+   "priceGbp": 24.71,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "USB Car Charger",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "phone-car"
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Electric Lint Remover",
+   "slug": "electric-lint-remover",
+   "shortDescription": "Rechargeable fabric shaver with white and gold finish.",
+   "price": 9.83,
+   "priceGbp": 10.92,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Electric Lint Remover",
    "hoverImageUrl": null,
    "personalisable": false,
    "inStock": true,
@@ -187,13 +233,14 @@
   },
   {
    "id": 9,
-   "name": "Vacuum Flask Bottle",
-   "slug": "vacuum-flask-bottle",
-   "shortDescription": "Insulated flask bottle in assorted colours.",
-   "price": 3.2,
+   "name": "Sparkling Hand Fan",
+   "slug": "sparkling-hand-fan",
+   "shortDescription": "Rhinestone high-speed handheld fan with digital display.",
+   "price": 11.79,
+   "priceGbp": 13.1,
    "compareAtPrice": null,
    "imageUrl": null,
-   "imageAlt": "Vacuum Flask Bottle",
+   "imageAlt": "Sparkling Hand Fan",
    "hoverImageUrl": null,
    "personalisable": false,
    "inStock": true,
@@ -201,18 +248,19 @@
    "bestseller": false,
    "newArrival": true,
    "categorySlugs": [
-    "home-kitchen"
+    "gadgets-lifestyle"
    ]
   },
   {
    "id": 10,
-   "name": "Folding Phone Holder Grey",
-   "slug": "folding-phone-holder-grey",
-   "shortDescription": "Foldable tripod-style phone stand.",
-   "price": 3.6,
+   "name": "Pocket Digital Camera",
+   "slug": "pocket-digital-camera",
+   "shortDescription": "4K handheld gimbal pocket camera with colour screen.",
+   "price": 60.28,
+   "priceGbp": 66.98,
    "compareAtPrice": null,
    "imageUrl": null,
-   "imageAlt": "Folding Phone Holder Grey",
+   "imageAlt": "Pocket Digital Camera",
    "hoverImageUrl": null,
    "personalisable": false,
    "inStock": true,
@@ -220,18 +268,59 @@
    "bestseller": false,
    "newArrival": true,
    "categorySlugs": [
-    "phone-car"
+    "gadgets-lifestyle"
    ]
   },
   {
    "id": 11,
-   "name": "Magnetic Power Bank Black",
-   "slug": "magnetic-power-bank-black",
-   "shortDescription": "Slim magnetic wireless power bank.",
-   "price": 12.8,
+   "name": "Portable Steam Cleaner",
+   "slug": "portable-steam-cleaner",
+   "shortDescription": "Compact portable steam cleaner for quick everyday care.",
+   "price": 26.21,
+   "priceGbp": 29.12,
    "compareAtPrice": null,
    "imageUrl": null,
-   "imageAlt": "Magnetic Power Bank Black",
+   "imageAlt": "Portable Steam Cleaner",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "home-kitchen"
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Handheld Steam Iron",
+   "slug": "handheld-steam-iron",
+   "shortDescription": "Compact purple and white handheld steam iron with stand.",
+   "price": 23.59,
+   "priceGbp": 26.21,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Handheld Steam Iron",
+   "hoverImageUrl": null,
+   "personalisable": false,
+   "inStock": true,
+   "stock": 100,
+   "bestseller": false,
+   "newArrival": true,
+   "categorySlugs": [
+    "home-kitchen"
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Sparkling Water Bottle",
+   "slug": "sparkling-water-bottle",
+   "shortDescription": "Insulated rhinestone bottle with stainless carry handle.",
+   "price": 12.24,
+   "priceGbp": 13.6,
+   "compareAtPrice": null,
+   "imageUrl": null,
+   "imageAlt": "Sparkling Water Bottle",
    "hoverImageUrl": null,
    "personalisable": false,
    "inStock": true,
@@ -239,137 +328,24 @@
    "bestseller": true,
    "newArrival": true,
    "categorySlugs": [
-    "phone-car"
+    "gadgets-lifestyle"
    ]
   },
   {
    "id": 14,
-   "name": "Window Glass Cleaner Grey",
-   "slug": "window-glass-cleaner-grey",
-   "shortDescription": "Automatic window glass cleaner.",
-   "price": 77.8,
+   "name": "Water Bottle with Pearls",
+   "slug": "water-bottle-with-pearls",
+   "shortDescription": "Compact rhinestone vacuum bottle with pearl strap.",
+   "price": 12.2,
+   "priceGbp": 13.56,
    "compareAtPrice": null,
    "imageUrl": null,
-   "imageAlt": "Window Glass Cleaner Grey",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "home-kitchen"
-   ]
-  },
-  {
-   "id": 15,
-   "name": "Wireless Car Charger Holder",
-   "slug": "wireless-car-charger-holder",
-   "shortDescription": "Car phone mount with wireless charging.",
-   "price": 6.9,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Wireless Car Charger Holder",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "phone-car"
-   ]
-  },
-  {
-   "id": 16,
-   "name": "Mini Magnetic Power Bank",
-   "slug": "mini-magnetic-power-bank",
-   "shortDescription": "Compact magnetic power bank.",
-   "price": 3.9,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Mini Magnetic Power Bank",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "phone-car"
-   ]
-  },
-  {
-   "id": 17,
-   "name": "Lint Remover",
-   "slug": "lint-remover",
-   "shortDescription": "Rechargeable lint remover with digital display.",
-   "price": 2.5,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Lint Remover",
+   "imageAlt": "Water Bottle with Pearls",
    "hoverImageUrl": null,
    "personalisable": false,
    "inStock": true,
    "stock": 100,
    "bestseller": true,
-   "newArrival": true,
-   "categorySlugs": [
-    "home-kitchen"
-   ]
-  },
-  {
-   "id": 18,
-   "name": "Diamond Bling Bottle",
-   "slug": "diamond-bling-bottle",
-   "shortDescription": "Rhinestone-covered bottle with pearl strap.",
-   "price": 5.9,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Diamond Bling Bottle",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "gadgets-lifestyle"
-   ]
-  },
-  {
-   "id": 19,
-   "name": "Diamond Mini Fan",
-   "slug": "diamond-mini-fan",
-   "shortDescription": "Rhinestone handheld mini fan.",
-   "price": 4.9,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Diamond Mini Fan",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "gadgets-lifestyle"
-   ]
-  },
-  {
-   "id": 20,
-   "name": "Handheld Gimbal Pocket Camera",
-   "slug": "handheld-gimbal-pocket-camera",
-   "shortDescription": "Pocket camera on a handheld gimbal.",
-   "price": 50,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Handheld Gimbal Pocket Camera",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
    "newArrival": true,
    "categorySlugs": [
     "gadgets-lifestyle"
@@ -605,71 +581,73 @@
   }
  ],
  "details": {
-  "portable-speaker-3-inch": {
+  "kids-digital-camera": {
    "id": 1,
-   "name": "Portable Speaker 3-inch",
-   "slug": "portable-speaker-3-inch",
-   "shortDescription": "Compact portable speaker with a 3-inch driver and carry handle.",
-   "description": "A compact portable speaker in a black fabric finish, fitted with a 3-inch driver and a built-in carry handle.",
+   "name": "Kids' Digital Camera",
+   "slug": "kids-digital-camera",
+   "shortDescription": "Compact digital mini camera designed for kids.",
+   "description": "A fun, easy-to-hold LICHT digital mini camera for children, supplied boxed in a gift-ready package.",
    "specifications": [
     {
-     "label": "Size",
-     "value": "3 inch"
+     "label": "Collection",
+     "value": "The Signature Collection"
     },
     {
-     "label": "Colour",
-     "value": "Black"
+     "label": "Type",
+     "value": "Digital Mini Camera"
     }
    ],
-   "price": 11.7,
+   "price": 17.04,
+   "priceGbp": 18.93,
    "compareAtPrice": null,
    "stock": 100,
    "inStock": true,
    "active": true,
-   "featured": true,
-   "bestseller": true,
+   "featured": false,
+   "bestseller": false,
    "newArrival": true,
    "soldCount": 0,
    "images": [],
    "categories": [
     {
-     "id": 1,
-     "name": "Audio",
-     "slug": "audio",
-     "description": "Portable speakers for home, travel and the outdoors.",
+     "id": 4,
+     "name": "Gadgets & Lifestyle",
+     "slug": "gadgets-lifestyle",
+     "description": "Digital cameras, sparkling hand fans and rhinestone bottles.",
      "imageUrl": null,
-     "sortOrder": 1,
+     "sortOrder": 4,
      "featured": true
     }
    ],
    "personalisation": null,
    "averageRating": null,
    "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
+   "createdAt": "2026-12-30T00:00:00Z"
   },
-  "mini-cylinder-speaker": {
+  "portable-bluetooth-speaker": {
    "id": 2,
-   "name": "Mini Cylinder Speaker",
-   "slug": "mini-cylinder-speaker",
-   "shortDescription": "Small cylinder speaker with an RGB light strip.",
-   "description": "A small cylinder-shaped portable speaker with a fabric grille and side light strip.",
+   "name": "Portable Bluetooth Speaker",
+   "slug": "portable-bluetooth-speaker",
+   "shortDescription": "Compact Bluetooth speaker with carry strap and bold sound.",
+   "description": "LICHT Signature portable Bluetooth speaker with a woven grille, carry loop and gift-ready presentation box.",
    "specifications": [
     {
-     "label": "Size",
-     "value": "12 x 8.8 x 10.5 cm"
+     "label": "Collection",
+     "value": "The Signature Collection"
     },
     {
-     "label": "Colour",
-     "value": "Black"
+     "label": "Connectivity",
+     "value": "Bluetooth"
     }
    ],
-   "price": 4,
+   "price": 14.4,
+   "priceGbp": 16,
    "compareAtPrice": null,
    "stock": 100,
    "inStock": true,
    "active": true,
-   "featured": false,
-   "bestseller": false,
+   "featured": true,
+   "bestseller": true,
    "newArrival": true,
    "soldCount": 0,
    "images": [],
@@ -678,7 +656,7 @@
      "id": 1,
      "name": "Audio",
      "slug": "audio",
-     "description": "Portable speakers for home, travel and the outdoors.",
+     "description": "Portable Bluetooth speakers for home, travel and gifting.",
      "imageUrl": null,
      "sortOrder": 1,
      "featured": true
@@ -687,109 +665,155 @@
    "personalisation": null,
    "averageRating": null,
    "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
+   "createdAt": "2026-12-30T00:00:00Z"
   },
-  "pocket-speaker-with-strap": {
+  "steam-iron": {
    "id": 3,
-   "name": "Pocket Speaker with Strap",
-   "slug": "pocket-speaker-with-strap",
-   "shortDescription": "Palm-sized speaker with a carry strap.",
-   "description": "A palm-sized rectangular portable speaker with a fabric finish and a carry strap.",
+   "name": "Steam Iron",
+   "slug": "steam-iron",
+   "shortDescription": "Aspirating white garment steamer with clear water tank.",
+   "description": "LICHT Signature aspirating garment steamer in a sleek white finish with a detachable tank, UK plug and gift box.",
    "specifications": [
     {
-     "label": "Size",
-     "value": "9.5 x 4.3 x 7.5 cm"
+     "label": "Collection",
+     "value": "The Signature Collection"
     },
     {
-     "label": "Colour",
-     "value": "Black"
+     "label": "Finish",
+     "value": "White"
     }
    ],
-   "price": 4.8,
+   "price": 23.59,
+   "priceGbp": 26.21,
    "compareAtPrice": null,
    "stock": 100,
    "inStock": true,
    "active": true,
-   "featured": false,
-   "bestseller": false,
+   "featured": true,
+   "bestseller": true,
    "newArrival": true,
    "soldCount": 0,
    "images": [],
    "categories": [
     {
-     "id": 1,
-     "name": "Audio",
-     "slug": "audio",
-     "description": "Portable speakers for home, travel and the outdoors.",
+     "id": 2,
+     "name": "Home & Kitchen",
+     "slug": "home-kitchen",
+     "description": "Steam irons, aroma diffusers, lint removers and portable cleaners.",
      "imageUrl": null,
-     "sortOrder": 1,
+     "sortOrder": 2,
      "featured": true
     }
    ],
    "personalisation": null,
    "averageRating": null,
    "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
+   "createdAt": "2026-12-30T00:00:00Z"
   },
-  "tube-speaker-with-strap": {
+  "aroma-diffuser": {
    "id": 4,
-   "name": "Tube Speaker with Strap",
-   "slug": "tube-speaker-with-strap",
-   "shortDescription": "Tube-shaped speaker with a carry strap.",
-   "description": "A tube-shaped portable speaker with top controls and a carry strap.",
+   "name": "Aroma Diffuser",
+   "slug": "aroma-diffuser",
+   "shortDescription": "Volcano-style wood-grain mist diffuser with ambient glow.",
+   "description": "LICHT Signature 300ml volcano-style aroma diffuser with wood-grain finish and soothing flame-light mist effect.",
    "specifications": [
     {
-     "label": "Size",
-     "value": "23 x 9.6 x 9.6 cm"
+     "label": "Collection",
+     "value": "The Signature Collection"
     },
     {
-     "label": "Colour",
-     "value": "Black"
+     "label": "Capacity",
+     "value": "300ml"
     }
    ],
-   "price": 9.5,
+   "price": 13.1,
+   "priceGbp": 14.56,
    "compareAtPrice": null,
    "stock": 100,
    "inStock": true,
    "active": true,
    "featured": true,
-   "bestseller": false,
+   "bestseller": true,
    "newArrival": true,
    "soldCount": 0,
    "images": [],
    "categories": [
     {
-     "id": 1,
-     "name": "Audio",
-     "slug": "audio",
-     "description": "Portable speakers for home, travel and the outdoors.",
+     "id": 2,
+     "name": "Home & Kitchen",
+     "slug": "home-kitchen",
+     "description": "Steam irons, aroma diffusers, lint removers and portable cleaners.",
      "imageUrl": null,
-     "sortOrder": 1,
+     "sortOrder": 2,
      "featured": true
     }
    ],
    "personalisation": null,
    "averageRating": null,
    "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
+   "createdAt": "2026-12-30T00:00:00Z"
   },
-  "handheld-steam-iron-purple": {
+  "phone-holder": {
    "id": 5,
-   "name": "Handheld Steam Iron Purple",
-   "slug": "handheld-steam-iron-purple",
-   "shortDescription": "Upright handheld steam iron with stand.",
-   "description": "A handheld garment steamer and iron with a charging stand, supplied with a heat-resistant glove.",
+   "name": "Phone Holder",
+   "slug": "phone-holder",
+   "shortDescription": "Adjustable black folding desk stand for smartphones.",
+   "description": "Foldable LICHT Signature smartphone stand in a matte black finish with gold emblem branding.",
    "specifications": [
     {
-     "label": "Size",
-     "value": "28 x 11 x 11.5 cm"
+     "label": "Collection",
+     "value": "The Signature Collection"
     },
     {
-     "label": "Colour",
-     "value": "Purple"
+     "label": "Finish",
+     "value": "Black"
     }
    ],
-   "price": 14.2,
+   "price": 14.78,
+   "priceGbp": 16.42,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 3,
+     "name": "Phone & Car Accessories",
+     "slug": "phone-car",
+     "description": "Magnetic power banks, folding phone holders and wireless car chargers.",
+     "imageUrl": null,
+     "sortOrder": 3,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-30T00:00:00Z"
+  },
+  "stick-on-power-bank": {
+   "id": 6,
+   "name": "Stick-On Power Bank",
+   "slug": "stick-on-power-bank",
+   "shortDescription": "Slim magnetic wireless power bank with LED indicators.",
+   "description": "Slim black magnetic stick-on wireless power bank finished with the LICHT Signature gold mark.",
+   "specifications": [
+    {
+     "label": "Collection",
+     "value": "The Signature Collection"
+    },
+    {
+     "label": "Finish",
+     "value": "Black"
+    }
+   ],
+   "price": 22.24,
+   "priceGbp": 24.71,
    "compareAtPrice": null,
    "stock": 100,
    "inStock": true,
@@ -801,42 +825,86 @@
    "images": [],
    "categories": [
     {
-     "id": 2,
-     "name": "Home & Kitchen",
-     "slug": "home-kitchen",
-     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
+     "id": 3,
+     "name": "Phone & Car Accessories",
+     "slug": "phone-car",
+     "description": "Magnetic power banks, folding phone holders and wireless car chargers.",
      "imageUrl": null,
-     "sortOrder": 2,
+     "sortOrder": 3,
      "featured": true
     }
    ],
    "personalisation": null,
    "averageRating": null,
    "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
+   "createdAt": "2026-12-30T00:00:00Z"
   },
-  "volcano-aroma-diffuser-wood": {
+  "usb-car-charger": {
    "id": 7,
-   "name": "Volcano Aroma Diffuser Wood",
-   "slug": "volcano-aroma-diffuser-wood",
-   "shortDescription": "Volcano-style mist diffuser with flame light effect.",
-   "description": "An aroma diffuser shaped like a volcano, with a flame-coloured light effect and a wood-grain base.",
+   "name": "USB Car Charger",
+   "slug": "usb-car-charger",
+   "shortDescription": "15W wireless quick-charge car phone mount and bracket.",
+   "description": "LICHT Signature 15W wireless quick-charge vehicle bracket and phone holder, supplied boxed.",
    "specifications": [
     {
-     "label": "Size",
-     "value": "11.6 x 11.6 x 10.2 cm"
+     "label": "Collection",
+     "value": "The Signature Collection"
     },
     {
-     "label": "Colour",
-     "value": "Wood"
+     "label": "Output",
+     "value": "15W Wireless"
     }
    ],
-   "price": 3.9,
+   "price": 22.24,
+   "priceGbp": 24.71,
    "compareAtPrice": null,
    "stock": 100,
    "inStock": true,
    "active": true,
-   "featured": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 3,
+     "name": "Phone & Car Accessories",
+     "slug": "phone-car",
+     "description": "Magnetic power banks, folding phone holders and wireless car chargers.",
+     "imageUrl": null,
+     "sortOrder": 3,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-30T00:00:00Z"
+  },
+  "electric-lint-remover": {
+   "id": 8,
+   "name": "Electric Lint Remover",
+   "slug": "electric-lint-remover",
+   "shortDescription": "Rechargeable fabric shaver with white and gold finish.",
+   "description": "LICHT Signature rechargeable electric lint remover with stainless grille and clear collection chamber.",
+   "specifications": [
+    {
+     "label": "Collection",
+     "value": "The Signature Collection"
+    },
+    {
+     "label": "Finish",
+     "value": "White & Gold"
+    }
+   ],
+   "price": 9.83,
+   "priceGbp": 10.92,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
    "bestseller": true,
    "newArrival": true,
    "soldCount": 0,
@@ -846,7 +914,7 @@
      "id": 2,
      "name": "Home & Kitchen",
      "slug": "home-kitchen",
-     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
+     "description": "Steam irons, aroma diffusers, lint removers and portable cleaners.",
      "imageUrl": null,
      "sortOrder": 2,
      "featured": true
@@ -855,25 +923,26 @@
    "personalisation": null,
    "averageRating": null,
    "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
+   "createdAt": "2026-12-30T00:00:00Z"
   },
-  "vacuum-flask-bottle": {
+  "sparkling-hand-fan": {
    "id": 9,
-   "name": "Vacuum Flask Bottle",
-   "slug": "vacuum-flask-bottle",
-   "shortDescription": "Insulated flask bottle in assorted colours.",
-   "description": "An insulated stainless-steel flask bottle, available in assorted colours.",
+   "name": "Sparkling Hand Fan",
+   "slug": "sparkling-hand-fan",
+   "shortDescription": "Rhinestone high-speed handheld fan with digital display.",
+   "description": "LICHT Signature S5 high-speed brushless mini fan encrusted in sparkling rhinestones, supplied boxed.",
    "specifications": [
     {
-     "label": "Size",
-     "value": "22.2 x 6.5 cm"
+     "label": "Collection",
+     "value": "The Signature Collection"
     },
     {
-     "label": "Colour",
-     "value": "Assorted"
+     "label": "Finish",
+     "value": "Silver Rhinestone"
     }
    ],
-   "price": 3.2,
+   "price": 11.79,
+   "priceGbp": 13.1,
    "compareAtPrice": null,
    "stock": 100,
    "inStock": true,
@@ -885,247 +954,210 @@
    "images": [],
    "categories": [
     {
-     "id": 2,
-     "name": "Home & Kitchen",
-     "slug": "home-kitchen",
-     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
+     "id": 4,
+     "name": "Gadgets & Lifestyle",
+     "slug": "gadgets-lifestyle",
+     "description": "Digital cameras, sparkling hand fans and rhinestone bottles.",
      "imageUrl": null,
-     "sortOrder": 2,
+     "sortOrder": 4,
      "featured": true
     }
    ],
    "personalisation": null,
    "averageRating": null,
    "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
+   "createdAt": "2026-12-30T00:00:00Z"
   },
-  "folding-phone-holder-grey": {
+  "pocket-digital-camera": {
    "id": 10,
-   "name": "Folding Phone Holder Grey",
-   "slug": "folding-phone-holder-grey",
-   "shortDescription": "Foldable tripod-style phone stand.",
-   "description": "A foldable tripod-style phone holder that packs down small.",
+   "name": "Pocket Digital Camera",
+   "slug": "pocket-digital-camera",
+   "shortDescription": "4K handheld gimbal pocket camera with colour screen.",
+   "description": "LICHT Signature 4K pocket digital camera on a handheld gimbal with integrated viewing screen.",
    "specifications": [
     {
-     "label": "Size",
-     "value": "19 x 6 x 2.5 cm"
+     "label": "Collection",
+     "value": "The Signature Collection"
     },
     {
-     "label": "Colour",
-     "value": "Grey"
+     "label": "Resolution",
+     "value": "4K"
     }
    ],
-   "price": 3.6,
+   "price": 60.28,
+   "priceGbp": 66.98,
    "compareAtPrice": null,
    "stock": 100,
    "inStock": true,
    "active": true,
-   "featured": false,
+   "featured": true,
    "bestseller": false,
    "newArrival": true,
    "soldCount": 0,
    "images": [],
    "categories": [
     {
-     "id": 3,
-     "name": "Phone & Car Accessories",
-     "slug": "phone-car",
-     "description": "Power banks, phone holders and in-car chargers.",
+     "id": 4,
+     "name": "Gadgets & Lifestyle",
+     "slug": "gadgets-lifestyle",
+     "description": "Digital cameras, sparkling hand fans and rhinestone bottles.",
      "imageUrl": null,
-     "sortOrder": 3,
+     "sortOrder": 4,
      "featured": true
     }
    ],
    "personalisation": null,
    "averageRating": null,
    "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
+   "createdAt": "2026-12-30T00:00:00Z"
   },
-  "magnetic-power-bank-black": {
+  "portable-steam-cleaner": {
    "id": 11,
-   "name": "Magnetic Power Bank Black",
-   "slug": "magnetic-power-bank-black",
-   "shortDescription": "Slim magnetic wireless power bank.",
-   "description": "A slim magnetic power bank that attaches to the back of a compatible phone.",
+   "name": "Portable Steam Cleaner",
+   "slug": "portable-steam-cleaner",
+   "shortDescription": "Compact portable steam cleaner for quick everyday care.",
+   "description": "LICHT Signature compact portable steam cleaner, supplied boxed for convenient home and travel use.",
    "specifications": [
     {
-     "label": "Size",
-     "value": "6.7 x 10.5 x 1 cm"
+     "label": "Collection",
+     "value": "The Signature Collection"
     },
     {
-     "label": "Colour",
-     "value": "Black"
+     "label": "Type",
+     "value": "Portable Steam Cleaner"
     }
    ],
-   "price": 12.8,
+   "price": 26.21,
+   "priceGbp": 29.12,
    "compareAtPrice": null,
    "stock": 100,
    "inStock": true,
    "active": true,
-   "featured": true,
-   "bestseller": true,
+   "featured": false,
+   "bestseller": false,
    "newArrival": true,
    "soldCount": 0,
    "images": [],
    "categories": [
     {
-     "id": 3,
-     "name": "Phone & Car Accessories",
-     "slug": "phone-car",
-     "description": "Power banks, phone holders and in-car chargers.",
+     "id": 2,
+     "name": "Home & Kitchen",
+     "slug": "home-kitchen",
+     "description": "Steam irons, aroma diffusers, lint removers and portable cleaners.",
      "imageUrl": null,
-     "sortOrder": 3,
+     "sortOrder": 2,
      "featured": true
     }
    ],
    "personalisation": null,
    "averageRating": null,
    "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
+   "createdAt": "2026-12-30T00:00:00Z"
   },
-  "window-glass-cleaner-grey": {
+  "handheld-steam-iron": {
+   "id": 12,
+   "name": "Handheld Steam Iron",
+   "slug": "handheld-steam-iron",
+   "shortDescription": "Compact purple and white handheld steam iron with stand.",
+   "description": "LICHT Signature handheld steam iron in a refined purple and white finish with stand and gift box.",
+   "specifications": [
+    {
+     "label": "Collection",
+     "value": "The Signature Collection"
+    },
+    {
+     "label": "Finish",
+     "value": "Purple & White"
+    }
+   ],
+   "price": 23.59,
+   "priceGbp": 26.21,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": false,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 2,
+     "name": "Home & Kitchen",
+     "slug": "home-kitchen",
+     "description": "Steam irons, aroma diffusers, lint removers and portable cleaners.",
+     "imageUrl": null,
+     "sortOrder": 2,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-30T00:00:00Z"
+  },
+  "sparkling-water-bottle": {
+   "id": 13,
+   "name": "Sparkling Water Bottle",
+   "slug": "sparkling-water-bottle",
+   "shortDescription": "Insulated rhinestone bottle with stainless carry handle.",
+   "description": "LICHT Signature sparkling crystal-studded insulated water bottle in rose mauve with carry loop.",
+   "specifications": [
+    {
+     "label": "Collection",
+     "value": "The Signature Collection"
+    },
+    {
+     "label": "Finish",
+     "value": "Mauve Rhinestone"
+    }
+   ],
+   "price": 12.24,
+   "priceGbp": 13.6,
+   "compareAtPrice": null,
+   "stock": 100,
+   "inStock": true,
+   "active": true,
+   "featured": false,
+   "bestseller": true,
+   "newArrival": true,
+   "soldCount": 0,
+   "images": [],
+   "categories": [
+    {
+     "id": 4,
+     "name": "Gadgets & Lifestyle",
+     "slug": "gadgets-lifestyle",
+     "description": "Digital cameras, sparkling hand fans and rhinestone bottles.",
+     "imageUrl": null,
+     "sortOrder": 4,
+     "featured": true
+    }
+   ],
+   "personalisation": null,
+   "averageRating": null,
+   "reviewCount": 0,
+   "createdAt": "2026-12-30T00:00:00Z"
+  },
+  "water-bottle-with-pearls": {
    "id": 14,
-   "name": "Window Glass Cleaner Grey",
-   "slug": "window-glass-cleaner-grey",
-   "shortDescription": "Automatic window glass cleaner.",
-   "description": "An automatic glass cleaner for windows and glass surfaces, supplied with power cable.",
+   "name": "Water Bottle with Pearls",
+   "slug": "water-bottle-with-pearls",
+   "shortDescription": "Compact rhinestone vacuum bottle with pearl strap.",
+   "description": "LICHT Signature gold rhinestone vacuum bottle finished with a detachable pearl wrist strap and gift box.",
    "specifications": [
     {
-     "label": "Size",
-     "value": "23 x 23 x 10 cm"
+     "label": "Collection",
+     "value": "The Signature Collection"
     },
     {
-     "label": "Colour",
-     "value": "Grey"
+     "label": "Finish",
+     "value": "Gold Rhinestone & Pearls"
     }
    ],
-   "price": 77.8,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": false,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 2,
-     "name": "Home & Kitchen",
-     "slug": "home-kitchen",
-     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
-     "imageUrl": null,
-     "sortOrder": 2,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
-  },
-  "wireless-car-charger-holder": {
-   "id": 15,
-   "name": "Wireless Car Charger Holder",
-   "slug": "wireless-car-charger-holder",
-   "shortDescription": "Car phone mount with wireless charging.",
-   "description": "A car phone holder with wireless charging and light accents.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "9 x 7 x 4 cm"
-    },
-    {
-     "label": "Colour",
-     "value": "Black"
-    }
-   ],
-   "price": 6.9,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": true,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 3,
-     "name": "Phone & Car Accessories",
-     "slug": "phone-car",
-     "description": "Power banks, phone holders and in-car chargers.",
-     "imageUrl": null,
-     "sortOrder": 3,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
-  },
-  "mini-magnetic-power-bank": {
-   "id": 16,
-   "name": "Mini Magnetic Power Bank",
-   "slug": "mini-magnetic-power-bank",
-   "shortDescription": "Compact magnetic power bank.",
-   "description": "A compact magnetic power bank in black.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "9.5 x 6.4 x 1.4 cm"
-    },
-    {
-     "label": "Colour",
-     "value": "Black"
-    }
-   ],
-   "price": 3.9,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": false,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 3,
-     "name": "Phone & Car Accessories",
-     "slug": "phone-car",
-     "description": "Power banks, phone holders and in-car chargers.",
-     "imageUrl": null,
-     "sortOrder": 3,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
-  },
-  "lint-remover": {
-   "id": 17,
-   "name": "Lint Remover",
-   "slug": "lint-remover",
-   "shortDescription": "Rechargeable lint remover with digital display.",
-   "description": "A lint remover for clothes and fabrics, with a digital display.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "7 x 7 x 14.5 cm"
-    },
-    {
-     "label": "Colour",
-     "value": "Black"
-    }
-   ],
-   "price": 2.5,
+   "price": 12.2,
+   "priceGbp": 13.56,
    "compareAtPrice": null,
    "stock": 100,
    "inStock": true,
@@ -1137,52 +1169,10 @@
    "images": [],
    "categories": [
     {
-     "id": 2,
-     "name": "Home & Kitchen",
-     "slug": "home-kitchen",
-     "description": "Kettles, irons, diffusers and cleaners for everyday living.",
-     "imageUrl": null,
-     "sortOrder": 2,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
-  },
-  "diamond-bling-bottle": {
-   "id": 18,
-   "name": "Diamond Bling Bottle",
-   "slug": "diamond-bling-bottle",
-   "shortDescription": "Rhinestone-covered bottle with pearl strap.",
-   "description": "A bottle covered in rhinestones, with a pearl carry strap.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "8 x 8 x 14.5 cm"
-    },
-    {
-     "label": "Colour",
-     "value": "Assorted"
-    }
-   ],
-   "price": 5.9,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": true,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
      "id": 4,
      "name": "Gadgets & Lifestyle",
      "slug": "gadgets-lifestyle",
-     "description": "Statement gadgets, bling accessories and cameras.",
+     "description": "Digital cameras, sparkling hand fans and rhinestone bottles.",
      "imageUrl": null,
      "sortOrder": 4,
      "featured": true
@@ -1191,91 +1181,7 @@
    "personalisation": null,
    "averageRating": null,
    "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
-  },
-  "diamond-mini-fan": {
-   "id": 19,
-   "name": "Diamond Mini Fan",
-   "slug": "diamond-mini-fan",
-   "shortDescription": "Rhinestone handheld mini fan.",
-   "description": "A handheld mini fan with a rhinestone finish.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "3.8 x 4.4 x 9.8 cm"
-    },
-    {
-     "label": "Colour",
-     "value": "Assorted"
-    }
-   ],
-   "price": 4.9,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": false,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 4,
-     "name": "Gadgets & Lifestyle",
-     "slug": "gadgets-lifestyle",
-     "description": "Statement gadgets, bling accessories and cameras.",
-     "imageUrl": null,
-     "sortOrder": 4,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
-  },
-  "handheld-gimbal-pocket-camera": {
-   "id": 20,
-   "name": "Handheld Gimbal Pocket Camera",
-   "slug": "handheld-gimbal-pocket-camera",
-   "shortDescription": "Pocket camera on a handheld gimbal.",
-   "description": "A pocket camera on a handheld stabilising gimbal, supplied with accessories.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "Not specified"
-    },
-    {
-     "label": "Colour",
-     "value": "Assorted"
-    }
-   ],
-   "price": 50,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": true,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 4,
-     "name": "Gadgets & Lifestyle",
-     "slug": "gadgets-lifestyle",
-     "description": "Statement gadgets, bling accessories and cameras.",
-     "imageUrl": null,
-     "sortOrder": 4,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-18T04:00:00Z"
+   "createdAt": "2026-12-30T00:00:00Z"
   },
   "coconut-oil-100ml": {
    "id": 23,
@@ -1783,87 +1689,78 @@
   }
  },
  "related": {
-  "portable-speaker-3-inch": [
-   "mini-cylinder-speaker",
-   "pocket-speaker-with-strap",
-   "tube-speaker-with-strap"
+  "portable-bluetooth-speaker": [],
+  "steam-iron": [
+   "aroma-diffuser",
+   "electric-lint-remover",
+   "portable-steam-cleaner",
+   "handheld-steam-iron"
   ],
-  "mini-cylinder-speaker": [
-   "portable-speaker-3-inch",
-   "pocket-speaker-with-strap",
-   "tube-speaker-with-strap"
+  "aroma-diffuser": [
+   "steam-iron",
+   "electric-lint-remover",
+   "portable-steam-cleaner",
+   "handheld-steam-iron"
   ],
-  "pocket-speaker-with-strap": [
-   "portable-speaker-3-inch",
-   "mini-cylinder-speaker",
-   "tube-speaker-with-strap"
+  "electric-lint-remover": [
+   "steam-iron",
+   "aroma-diffuser",
+   "portable-steam-cleaner",
+   "handheld-steam-iron"
   ],
-  "tube-speaker-with-strap": [
-   "portable-speaker-3-inch",
-   "mini-cylinder-speaker",
-   "pocket-speaker-with-strap"
+  "portable-steam-cleaner": [
+   "steam-iron",
+   "aroma-diffuser",
+   "electric-lint-remover",
+   "handheld-steam-iron"
   ],
-  "handheld-steam-iron-purple": [
-   "volcano-aroma-diffuser-wood",
-   "vacuum-flask-bottle",
-   "window-glass-cleaner-grey",
-   "lint-remover"
+  "handheld-steam-iron": [
+   "steam-iron",
+   "aroma-diffuser",
+   "electric-lint-remover",
+   "portable-steam-cleaner"
   ],
-  "volcano-aroma-diffuser-wood": [
-   "handheld-steam-iron-purple",
-   "vacuum-flask-bottle",
-   "window-glass-cleaner-grey",
-   "lint-remover"
+  "phone-holder": [
+   "stick-on-power-bank",
+   "usb-car-charger"
   ],
-  "vacuum-flask-bottle": [
-   "handheld-steam-iron-purple",
-   "volcano-aroma-diffuser-wood",
-   "window-glass-cleaner-grey",
-   "lint-remover"
+  "stick-on-power-bank": [
+   "phone-holder",
+   "usb-car-charger"
   ],
-  "folding-phone-holder-grey": [
-   "magnetic-power-bank-black",
-   "wireless-car-charger-holder",
-   "mini-magnetic-power-bank"
+  "usb-car-charger": [
+   "phone-holder",
+   "stick-on-power-bank"
   ],
-  "magnetic-power-bank-black": [
-   "folding-phone-holder-grey",
-   "wireless-car-charger-holder",
-   "mini-magnetic-power-bank"
+  "kids-digital-camera": [
+   "sparkling-hand-fan",
+   "pocket-digital-camera",
+   "sparkling-water-bottle",
+   "water-bottle-with-pearls"
   ],
-  "window-glass-cleaner-grey": [
-   "handheld-steam-iron-purple",
-   "volcano-aroma-diffuser-wood",
-   "vacuum-flask-bottle",
-   "lint-remover"
+  "sparkling-hand-fan": [
+   "kids-digital-camera",
+   "pocket-digital-camera",
+   "sparkling-water-bottle",
+   "water-bottle-with-pearls"
   ],
-  "wireless-car-charger-holder": [
-   "folding-phone-holder-grey",
-   "magnetic-power-bank-black",
-   "mini-magnetic-power-bank"
+  "pocket-digital-camera": [
+   "kids-digital-camera",
+   "sparkling-hand-fan",
+   "sparkling-water-bottle",
+   "water-bottle-with-pearls"
   ],
-  "mini-magnetic-power-bank": [
-   "folding-phone-holder-grey",
-   "magnetic-power-bank-black",
-   "wireless-car-charger-holder"
+  "sparkling-water-bottle": [
+   "kids-digital-camera",
+   "sparkling-hand-fan",
+   "pocket-digital-camera",
+   "water-bottle-with-pearls"
   ],
-  "lint-remover": [
-   "handheld-steam-iron-purple",
-   "volcano-aroma-diffuser-wood",
-   "vacuum-flask-bottle",
-   "window-glass-cleaner-grey"
-  ],
-  "diamond-bling-bottle": [
-   "diamond-mini-fan",
-   "handheld-gimbal-pocket-camera"
-  ],
-  "diamond-mini-fan": [
-   "diamond-bling-bottle",
-   "handheld-gimbal-pocket-camera"
-  ],
-  "handheld-gimbal-pocket-camera": [
-   "diamond-bling-bottle",
-   "diamond-mini-fan"
+  "water-bottle-with-pearls": [
+   "kids-digital-camera",
+   "sparkling-hand-fan",
+   "pocket-digital-camera",
+   "sparkling-water-bottle"
   ],
   "coconut-oil-100ml": [
    "virgin-coconut-oil-250ml",
@@ -1927,22 +1824,20 @@
   ]
  },
  "reviews": {
-  "portable-speaker-3-inch": [],
-  "mini-cylinder-speaker": [],
-  "pocket-speaker-with-strap": [],
-  "tube-speaker-with-strap": [],
-  "handheld-steam-iron-purple": [],
-  "volcano-aroma-diffuser-wood": [],
-  "vacuum-flask-bottle": [],
-  "folding-phone-holder-grey": [],
-  "magnetic-power-bank-black": [],
-  "window-glass-cleaner-grey": [],
-  "wireless-car-charger-holder": [],
-  "mini-magnetic-power-bank": [],
-  "lint-remover": [],
-  "diamond-bling-bottle": [],
-  "diamond-mini-fan": [],
-  "handheld-gimbal-pocket-camera": [],
+  "kids-digital-camera": [],
+  "portable-bluetooth-speaker": [],
+  "steam-iron": [],
+  "aroma-diffuser": [],
+  "phone-holder": [],
+  "stick-on-power-bank": [],
+  "usb-car-charger": [],
+  "electric-lint-remover": [],
+  "sparkling-hand-fan": [],
+  "pocket-digital-camera": [],
+  "portable-steam-cleaner": [],
+  "handheld-steam-iron": [],
+  "sparkling-water-bottle": [],
+  "water-bottle-with-pearls": [],
   "coconut-oil-100ml": [],
   "virgin-coconut-oil-250ml": [],
   "virgin-coconut-oil-300ml": [],
@@ -1958,25 +1853,23 @@
  },
  "sortOrder": {
   "featured": [
-   "portable-speaker-3-inch",
-   "tube-speaker-with-strap",
-   "handheld-steam-iron-purple",
-   "volcano-aroma-diffuser-wood",
-   "magnetic-power-bank-black",
-   "wireless-car-charger-holder",
-   "diamond-bling-bottle",
-   "handheld-gimbal-pocket-camera",
+   "portable-bluetooth-speaker",
+   "steam-iron",
+   "aroma-diffuser",
+   "stick-on-power-bank",
+   "pocket-digital-camera",
    "virgin-coconut-oil-250ml",
    "body-butter-300ml",
    "hair-butter",
-   "mini-cylinder-speaker",
-   "pocket-speaker-with-strap",
-   "vacuum-flask-bottle",
-   "folding-phone-holder-grey",
-   "window-glass-cleaner-grey",
-   "mini-magnetic-power-bank",
-   "lint-remover",
-   "diamond-mini-fan",
+   "kids-digital-camera",
+   "phone-holder",
+   "usb-car-charger",
+   "electric-lint-remover",
+   "sparkling-hand-fan",
+   "portable-steam-cleaner",
+   "handheld-steam-iron",
+   "sparkling-water-bottle",
+   "water-bottle-with-pearls",
    "coconut-oil-100ml",
    "virgin-coconut-oil-300ml",
    "virgin-coconut-oil-350ml",
@@ -1988,22 +1881,20 @@
    "nourishing-conditioner-250ml"
   ],
   "popular": [
-   "portable-speaker-3-inch",
-   "mini-cylinder-speaker",
-   "pocket-speaker-with-strap",
-   "tube-speaker-with-strap",
-   "handheld-steam-iron-purple",
-   "volcano-aroma-diffuser-wood",
-   "vacuum-flask-bottle",
-   "folding-phone-holder-grey",
-   "magnetic-power-bank-black",
-   "window-glass-cleaner-grey",
-   "wireless-car-charger-holder",
-   "mini-magnetic-power-bank",
-   "lint-remover",
-   "diamond-bling-bottle",
-   "diamond-mini-fan",
-   "handheld-gimbal-pocket-camera",
+   "portable-bluetooth-speaker",
+   "steam-iron",
+   "aroma-diffuser",
+   "stick-on-power-bank",
+   "electric-lint-remover",
+   "sparkling-water-bottle",
+   "water-bottle-with-pearls",
+   "kids-digital-camera",
+   "phone-holder",
+   "usb-car-charger",
+   "sparkling-hand-fan",
+   "pocket-digital-camera",
+   "portable-steam-cleaner",
+   "handheld-steam-iron",
    "coconut-oil-100ml",
    "virgin-coconut-oil-250ml",
    "virgin-coconut-oil-300ml",
@@ -2030,120 +1921,112 @@
    "virgin-coconut-oil-300ml",
    "virgin-coconut-oil-250ml",
    "coconut-oil-100ml",
-   "handheld-gimbal-pocket-camera",
-   "diamond-mini-fan",
-   "diamond-bling-bottle",
-   "lint-remover",
-   "mini-magnetic-power-bank",
-   "wireless-car-charger-holder",
-   "window-glass-cleaner-grey",
-   "magnetic-power-bank-black",
-   "folding-phone-holder-grey",
-   "vacuum-flask-bottle",
-   "volcano-aroma-diffuser-wood",
-   "handheld-steam-iron-purple",
-   "tube-speaker-with-strap",
-   "pocket-speaker-with-strap",
-   "mini-cylinder-speaker",
-   "portable-speaker-3-inch"
+   "water-bottle-with-pearls",
+   "sparkling-water-bottle",
+   "handheld-steam-iron",
+   "portable-steam-cleaner",
+   "pocket-digital-camera",
+   "sparkling-hand-fan",
+   "electric-lint-remover",
+   "usb-car-charger",
+   "stick-on-power-bank",
+   "phone-holder",
+   "aroma-diffuser",
+   "steam-iron",
+   "portable-bluetooth-speaker",
+   "kids-digital-camera"
   ],
   "price-asc": [
-   "lint-remover",
-   "vacuum-flask-bottle",
-   "folding-phone-holder-grey",
-   "volcano-aroma-diffuser-wood",
-   "mini-magnetic-power-bank",
    "coconut-oil-100ml",
-   "mini-cylinder-speaker",
-   "pocket-speaker-with-strap",
-   "diamond-mini-fan",
    "nourishing-shampoo-250ml",
    "nourishing-conditioner-250ml",
-   "diamond-bling-bottle",
    "hair-butter",
-   "wireless-car-charger-holder",
    "virgin-coconut-oil-250ml",
    "body-butter-300ml",
    "black-liquid-soap-500ml",
    "black-soap-300g",
    "hair-oil",
    "virgin-coconut-oil-300ml",
-   "tube-speaker-with-strap",
+   "electric-lint-remover",
    "virgin-coconut-oil-350ml",
    "shea-butter-350ml",
-   "portable-speaker-3-inch",
-   "magnetic-power-bank-black",
-   "handheld-steam-iron-purple",
-   "handheld-gimbal-pocket-camera",
-   "window-glass-cleaner-grey"
+   "sparkling-hand-fan",
+   "water-bottle-with-pearls",
+   "sparkling-water-bottle",
+   "aroma-diffuser",
+   "portable-bluetooth-speaker",
+   "phone-holder",
+   "kids-digital-camera",
+   "stick-on-power-bank",
+   "usb-car-charger",
+   "steam-iron",
+   "handheld-steam-iron",
+   "portable-steam-cleaner",
+   "pocket-digital-camera"
   ],
   "price-desc": [
-   "window-glass-cleaner-grey",
-   "handheld-gimbal-pocket-camera",
-   "handheld-steam-iron-purple",
-   "magnetic-power-bank-black",
-   "portable-speaker-3-inch",
+   "pocket-digital-camera",
+   "portable-steam-cleaner",
+   "steam-iron",
+   "handheld-steam-iron",
+   "stick-on-power-bank",
+   "usb-car-charger",
+   "kids-digital-camera",
+   "phone-holder",
+   "portable-bluetooth-speaker",
+   "aroma-diffuser",
+   "sparkling-water-bottle",
+   "water-bottle-with-pearls",
+   "sparkling-hand-fan",
    "virgin-coconut-oil-350ml",
    "shea-butter-350ml",
-   "tube-speaker-with-strap",
+   "electric-lint-remover",
    "virgin-coconut-oil-300ml",
    "body-butter-300ml",
    "black-liquid-soap-500ml",
    "black-soap-300g",
    "hair-oil",
    "virgin-coconut-oil-250ml",
-   "wireless-car-charger-holder",
    "hair-butter",
-   "diamond-bling-bottle",
    "nourishing-shampoo-250ml",
    "nourishing-conditioner-250ml",
-   "diamond-mini-fan",
-   "pocket-speaker-with-strap",
-   "mini-cylinder-speaker",
-   "volcano-aroma-diffuser-wood",
-   "mini-magnetic-power-bank",
-   "coconut-oil-100ml",
-   "folding-phone-holder-grey",
-   "vacuum-flask-bottle",
-   "lint-remover"
+   "coconut-oil-100ml"
   ],
   "name": [
+   "aroma-diffuser",
    "black-liquid-soap-500ml",
    "black-soap-300g",
    "body-butter-300ml",
    "coconut-oil-100ml",
-   "diamond-bling-bottle",
-   "diamond-mini-fan",
-   "folding-phone-holder-grey",
+   "electric-lint-remover",
    "hair-butter",
    "hair-oil",
-   "handheld-gimbal-pocket-camera",
-   "handheld-steam-iron-purple",
-   "lint-remover",
-   "magnetic-power-bank-black",
-   "mini-cylinder-speaker",
-   "mini-magnetic-power-bank",
+   "handheld-steam-iron",
+   "kids-digital-camera",
    "nourishing-conditioner-250ml",
    "nourishing-shampoo-250ml",
-   "pocket-speaker-with-strap",
-   "portable-speaker-3-inch",
+   "phone-holder",
+   "pocket-digital-camera",
+   "portable-bluetooth-speaker",
+   "portable-steam-cleaner",
    "shea-butter-350ml",
-   "tube-speaker-with-strap",
-   "vacuum-flask-bottle",
+   "sparkling-hand-fan",
+   "sparkling-water-bottle",
+   "steam-iron",
+   "stick-on-power-bank",
+   "usb-car-charger",
    "virgin-coconut-oil-250ml",
    "virgin-coconut-oil-300ml",
    "virgin-coconut-oil-350ml",
-   "volcano-aroma-diffuser-wood",
-   "window-glass-cleaner-grey",
-   "wireless-car-charger-holder"
+   "water-bottle-with-pearls"
   ]
  },
  "content": {
   "store": {
    "locale": "en-GB",
    "currency": "GBP",
-   "gbpPerEspee": 1,
-   "note": "Prices show in Espees (ESP) first with pounds (GBP) underneath. Update gbpPerEspee under Admin → Content → store if 1 ESP differs from £1.00."
+   "gbpPerEspee": 1.1111111111,
+   "note": "Prices show in Espees (ESP) first with pounds (GBP) underneath using the Signature Collection rate (£1.00 = 0.90 ESP, 1 ESP = £1.1111)."
   },
   "hero": {
    "eyebrow": "Luxury souvenirs & personalised gifting",
