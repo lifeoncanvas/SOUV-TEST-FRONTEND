@@ -12,9 +12,6 @@ const COLLECTIONS = [
   ['home-kitchen', 'Home & Kitchen'],
   ['phone-car', 'Phone & Car Accessories'],
   ['gadgets-lifestyle', 'Gadgets & Lifestyle'],
-  ['virgin-coconut-oil', 'Virgin Coconut Oil'],
-  ['skincare-essentials', 'Skincare Essentials'],
-  ['haircare-collection', 'Haircare Collection'],
   ['new-arrivals', 'New Arrivals'],
   ['bestsellers', 'Bestsellers'],
 ];

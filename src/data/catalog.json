@@ -1,6 +1,6 @@
 {
- "note": "Offline copy of the public catalogue containing the 14 Signature Collection products and 12 LICHT Luxe Naturals products.",
- "savedAt": "2026-12-30T00:00:00Z",
+ "note": "Offline copy of the public catalogue containing the 14 Signature Collection products.",
+ "savedAt": "2026-12-29T19:37:03Z",
  "categories": [
   {
    "id": 1,
@@ -37,37 +37,10 @@
    "imageUrl": null,
    "sortOrder": 4,
    "featured": true
-  },
-  {
-   "id": 6,
-   "name": "Virgin Coconut Oil",
-   "slug": "virgin-coconut-oil",
-   "description": "Pure coconut oil for body, skin and hair care.",
-   "imageUrl": null,
-   "sortOrder": 5,
-   "featured": true
-  },
-  {
-   "id": 7,
-   "name": "Skincare Essentials",
-   "slug": "skincare-essentials",
-   "description": "Natural body butters, unrefined shea butter and African black soap.",
-   "imageUrl": null,
-   "sortOrder": 6,
-   "featured": true
-  },
-  {
-   "id": 8,
-   "name": "Haircare Collection",
-   "slug": "haircare-collection",
-   "description": "Nourishing hair oil, Ayurvedic hair butter, shampoo and conditioner.",
-   "imageUrl": null,
-   "sortOrder": 7,
-   "featured": true
   }
  ],
  "priceRange": {
-  "min": 3.9,
+  "min": 9.83,
   "max": 60.28
  },
  "products": [
@@ -349,234 +322,6 @@
    "newArrival": true,
    "categorySlugs": [
     "gadgets-lifestyle"
-   ]
-  },
-  {
-   "id": 23,
-   "name": "Coconut Oil 100ml",
-   "slug": "coconut-oil-100ml",
-   "shortDescription": "Pure coconut oil for body care.",
-   "price": 3.9,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Coconut Oil 100ml",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "virgin-coconut-oil"
-   ]
-  },
-  {
-   "id": 24,
-   "name": "Virgin Coconut Oil 250ml",
-   "slug": "virgin-coconut-oil-250ml",
-   "shortDescription": "Pure coconut body oil.",
-   "price": 7,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Virgin Coconut Oil 250ml",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "virgin-coconut-oil"
-   ]
-  },
-  {
-   "id": 25,
-   "name": "Virgin Coconut Oil 300ml",
-   "slug": "virgin-coconut-oil-300ml",
-   "shortDescription": "Pure coconut body oil.",
-   "price": 9,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Virgin Coconut Oil 300ml",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "virgin-coconut-oil"
-   ]
-  },
-  {
-   "id": 26,
-   "name": "Virgin Coconut Oil 350ml",
-   "slug": "virgin-coconut-oil-350ml",
-   "shortDescription": "Pure coconut body oil.",
-   "price": 10,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Virgin Coconut Oil 350ml",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "virgin-coconut-oil"
-   ]
-  },
-  {
-   "id": 27,
-   "name": "Body Butter 300ml",
-   "slug": "body-butter-300ml",
-   "shortDescription": "Natural butters and oils.",
-   "price": 8,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Body Butter 300ml",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "skincare-essentials"
-   ]
-  },
-  {
-   "id": 28,
-   "name": "Shea Butter 350ml",
-   "slug": "shea-butter-350ml",
-   "shortDescription": "Pure unrefined shea butter.",
-   "price": 10,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Shea Butter 350ml",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "skincare-essentials"
-   ]
-  },
-  {
-   "id": 29,
-   "name": "Black Liquid Soap 500ml",
-   "slug": "black-liquid-soap-500ml",
-   "shortDescription": "Liquid cleansing soap.",
-   "price": 8,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Black Liquid Soap 500ml",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "skincare-essentials"
-   ]
-  },
-  {
-   "id": 30,
-   "name": "Black Soap 300g",
-   "slug": "black-soap-300g",
-   "shortDescription": "Botanical oil cleansing bar.",
-   "price": 8,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Black Soap 300g",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "skincare-essentials"
-   ]
-  },
-  {
-   "id": 31,
-   "name": "Hair Oil",
-   "slug": "hair-oil",
-   "shortDescription": "Hair care oil.",
-   "price": 8,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Hair Oil",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "haircare-collection"
-   ]
-  },
-  {
-   "id": 32,
-   "name": "Hair Butter",
-   "slug": "hair-butter",
-   "shortDescription": "Hair conditioning butter.",
-   "price": 6,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Hair Butter",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "haircare-collection"
-   ]
-  },
-  {
-   "id": 33,
-   "name": "Nourishing Shampoo 250ml",
-   "slug": "nourishing-shampoo-250ml",
-   "shortDescription": "Hair cleansing product.",
-   "price": 5.85,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Nourishing Shampoo 250ml",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "haircare-collection"
-   ]
-  },
-  {
-   "id": 34,
-   "name": "Nourishing Conditioner 250ml",
-   "slug": "nourishing-conditioner-250ml",
-   "shortDescription": "Hair conditioning product.",
-   "price": 5.85,
-   "compareAtPrice": null,
-   "imageUrl": null,
-   "imageAlt": "Nourishing Conditioner 250ml",
-   "hoverImageUrl": null,
-   "personalisable": false,
-   "inStock": true,
-   "stock": 100,
-   "bestseller": false,
-   "newArrival": true,
-   "categorySlugs": [
-    "haircare-collection"
    ]
   }
  ],
@@ -1182,510 +927,6 @@
    "averageRating": null,
    "reviewCount": 0,
    "createdAt": "2026-12-30T00:00:00Z"
-  },
-  "coconut-oil-100ml": {
-   "id": 23,
-   "name": "Coconut Oil 100ml",
-   "slug": "coconut-oil-100ml",
-   "shortDescription": "Pure coconut oil for body care.",
-   "description": "LICHT Luxe Naturals hot-pressed pure coconut oil for hair, skin and body care in a compact 100ml bottle.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "100ml"
-    },
-    {
-     "label": "Collection",
-     "value": "LICHT Luxe Naturals"
-    }
-   ],
-   "price": 3.9,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": false,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 6,
-     "name": "Virgin Coconut Oil",
-     "slug": "virgin-coconut-oil",
-     "description": "Pure coconut oil for body, skin and hair care.",
-     "imageUrl": null,
-     "sortOrder": 6,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-29T18:00:00Z"
-  },
-  "virgin-coconut-oil-250ml": {
-   "id": 24,
-   "name": "Virgin Coconut Oil 250ml",
-   "slug": "virgin-coconut-oil-250ml",
-   "shortDescription": "Pure coconut body oil.",
-   "description": "LICHT Luxe Naturals cold-pressed 100% natural virgin coconut oil to nourish skin and moisturise hair.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "250ml"
-    },
-    {
-     "label": "Collection",
-     "value": "LICHT Luxe Naturals"
-    }
-   ],
-   "price": 7,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": true,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 6,
-     "name": "Virgin Coconut Oil",
-     "slug": "virgin-coconut-oil",
-     "description": "Pure coconut oil for body, skin and hair care.",
-     "imageUrl": null,
-     "sortOrder": 6,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-29T18:00:00Z"
-  },
-  "virgin-coconut-oil-300ml": {
-   "id": 25,
-   "name": "Virgin Coconut Oil 300ml",
-   "slug": "virgin-coconut-oil-300ml",
-   "shortDescription": "Pure coconut body oil.",
-   "description": "LICHT Luxe Naturals cold-pressed 100% natural virgin coconut oil to nourish skin and moisturise hair.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "300ml"
-    },
-    {
-     "label": "Collection",
-     "value": "LICHT Luxe Naturals"
-    }
-   ],
-   "price": 9,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": false,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 6,
-     "name": "Virgin Coconut Oil",
-     "slug": "virgin-coconut-oil",
-     "description": "Pure coconut oil for body, skin and hair care.",
-     "imageUrl": null,
-     "sortOrder": 6,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-29T18:00:00Z"
-  },
-  "virgin-coconut-oil-350ml": {
-   "id": 26,
-   "name": "Virgin Coconut Oil 350ml",
-   "slug": "virgin-coconut-oil-350ml",
-   "shortDescription": "Pure coconut body oil.",
-   "description": "LICHT Luxe Naturals cold-pressed 100% natural virgin coconut oil in a generous 350ml bottle for everyday body and hair care.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "350ml"
-    },
-    {
-     "label": "Collection",
-     "value": "LICHT Luxe Naturals"
-    }
-   ],
-   "price": 10,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": false,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 6,
-     "name": "Virgin Coconut Oil",
-     "slug": "virgin-coconut-oil",
-     "description": "Pure coconut oil for body, skin and hair care.",
-     "imageUrl": null,
-     "sortOrder": 6,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-29T18:00:00Z"
-  },
-  "body-butter-300ml": {
-   "id": 27,
-   "name": "Body Butter 300ml",
-   "slug": "body-butter-300ml",
-   "shortDescription": "Natural butters and oils.",
-   "description": "LICHT Luxe Naturals whipped body butter blended with natural butters and oils for soft, deeply moisturised skin.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "300ml"
-    },
-    {
-     "label": "Collection",
-     "value": "LICHT Luxe Naturals"
-    }
-   ],
-   "price": 8,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": true,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 7,
-     "name": "Skincare Essentials",
-     "slug": "skincare-essentials",
-     "description": "Natural body butters, unrefined shea butter and African black soap.",
-     "imageUrl": null,
-     "sortOrder": 7,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-29T18:00:00Z"
-  },
-  "shea-butter-350ml": {
-   "id": 28,
-   "name": "Shea Butter 350ml",
-   "slug": "shea-butter-350ml",
-   "shortDescription": "Pure unrefined shea butter.",
-   "description": "LICHT Luxe Naturals pure unrefined African shea butter for rich, everyday skin hydration and nourishment.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "350ml"
-    },
-    {
-     "label": "Collection",
-     "value": "LICHT Luxe Naturals"
-    }
-   ],
-   "price": 10,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": false,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 7,
-     "name": "Skincare Essentials",
-     "slug": "skincare-essentials",
-     "description": "Natural body butters, unrefined shea butter and African black soap.",
-     "imageUrl": null,
-     "sortOrder": 7,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-29T18:00:00Z"
-  },
-  "black-liquid-soap-500ml": {
-   "id": 29,
-   "name": "Black Liquid Soap 500ml",
-   "slug": "black-liquid-soap-500ml",
-   "shortDescription": "Liquid cleansing soap.",
-   "description": "LICHT Luxe Naturals African black liquid cleansing soap in an easy-pump 500ml bottle.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "500ml"
-    },
-    {
-     "label": "Collection",
-     "value": "LICHT Luxe Naturals"
-    }
-   ],
-   "price": 8,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": false,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 7,
-     "name": "Skincare Essentials",
-     "slug": "skincare-essentials",
-     "description": "Natural body butters, unrefined shea butter and African black soap.",
-     "imageUrl": null,
-     "sortOrder": 7,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-29T18:00:00Z"
-  },
-  "black-soap-300g": {
-   "id": 30,
-   "name": "Black Soap 300g",
-   "slug": "black-soap-300g",
-   "shortDescription": "Botanical oil cleansing bar.",
-   "description": "LICHT Luxe Naturals African black soap bar crafted with botanical oils for gentle, thorough cleansing.",
-   "specifications": [
-    {
-     "label": "Weight",
-     "value": "300g"
-    },
-    {
-     "label": "Collection",
-     "value": "LICHT Luxe Naturals"
-    }
-   ],
-   "price": 8,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": false,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 7,
-     "name": "Skincare Essentials",
-     "slug": "skincare-essentials",
-     "description": "Natural body butters, unrefined shea butter and African black soap.",
-     "imageUrl": null,
-     "sortOrder": 7,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-29T18:00:00Z"
-  },
-  "hair-oil": {
-   "id": 31,
-   "name": "Hair Oil",
-   "slug": "hair-oil",
-   "shortDescription": "Hair care oil.",
-   "description": "LICHT Luxe Naturals Hair Growth Oil — a potent blend of natural oils and botanical extracts that nourishes the scalp, reduces breakage and promotes healthier, longer and thicker hair.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "100ml"
-    },
-    {
-     "label": "Collection",
-     "value": "LICHT Luxe Naturals"
-    }
-   ],
-   "price": 8,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": false,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 8,
-     "name": "Haircare Collection",
-     "slug": "haircare-collection",
-     "description": "Nourishing hair oil, Ayurvedic hair butter, shampoo and conditioner.",
-     "imageUrl": null,
-     "sortOrder": 8,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-29T18:00:00Z"
-  },
-  "hair-butter": {
-   "id": 32,
-   "name": "Hair Butter",
-   "slug": "hair-butter",
-   "shortDescription": "Hair conditioning butter.",
-   "description": "LICHT Luxe Naturals Ayurvedic Hair Butter — a rich, creamy conditioning butter infused with traditional Ayurvedic herbs to nourish the scalp, strengthen hair and reduce breakage.",
-   "specifications": [
-    {
-     "label": "Weight",
-     "value": "300g"
-    },
-    {
-     "label": "Collection",
-     "value": "LICHT Luxe Naturals"
-    }
-   ],
-   "price": 6,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": true,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 8,
-     "name": "Haircare Collection",
-     "slug": "haircare-collection",
-     "description": "Nourishing hair oil, Ayurvedic hair butter, shampoo and conditioner.",
-     "imageUrl": null,
-     "sortOrder": 8,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-29T18:00:00Z"
-  },
-  "nourishing-shampoo-250ml": {
-   "id": 33,
-   "name": "Nourishing Shampoo 250ml",
-   "slug": "nourishing-shampoo-250ml",
-   "shortDescription": "Hair cleansing product.",
-   "description": "LICHT Luxe Naturals Nourishing Shampoo formulated with natural extracts, aloe vera, shea butter and coconut oil to gently cleanse the scalp and leave hair soft and manageable.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "250ml"
-    },
-    {
-     "label": "Collection",
-     "value": "LICHT Luxe Naturals"
-    }
-   ],
-   "price": 5.85,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": false,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 8,
-     "name": "Haircare Collection",
-     "slug": "haircare-collection",
-     "description": "Nourishing hair oil, Ayurvedic hair butter, shampoo and conditioner.",
-     "imageUrl": null,
-     "sortOrder": 8,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-29T18:00:00Z"
-  },
-  "nourishing-conditioner-250ml": {
-   "id": 34,
-   "name": "Nourishing Conditioner 250ml",
-   "slug": "nourishing-conditioner-250ml",
-   "shortDescription": "Hair conditioning product.",
-   "description": "LICHT Luxe Naturals Nourishing Conditioner enriched with shea butter, coconut oil, aloe vera and botanical extracts to deeply moisturise, soften and detangle hair.",
-   "specifications": [
-    {
-     "label": "Size",
-     "value": "250ml"
-    },
-    {
-     "label": "Collection",
-     "value": "LICHT Luxe Naturals"
-    }
-   ],
-   "price": 5.85,
-   "compareAtPrice": null,
-   "stock": 100,
-   "inStock": true,
-   "active": true,
-   "featured": false,
-   "bestseller": false,
-   "newArrival": true,
-   "soldCount": 0,
-   "images": [],
-   "categories": [
-    {
-     "id": 8,
-     "name": "Haircare Collection",
-     "slug": "haircare-collection",
-     "description": "Nourishing hair oil, Ayurvedic hair butter, shampoo and conditioner.",
-     "imageUrl": null,
-     "sortOrder": 8,
-     "featured": true
-    }
-   ],
-   "personalisation": null,
-   "averageRating": null,
-   "reviewCount": 0,
-   "createdAt": "2026-12-29T18:00:00Z"
   }
  },
  "related": {
@@ -1761,66 +1002,6 @@
    "sparkling-hand-fan",
    "pocket-digital-camera",
    "sparkling-water-bottle"
-  ],
-  "coconut-oil-100ml": [
-   "virgin-coconut-oil-250ml",
-   "virgin-coconut-oil-300ml",
-   "virgin-coconut-oil-350ml"
-  ],
-  "virgin-coconut-oil-250ml": [
-   "coconut-oil-100ml",
-   "virgin-coconut-oil-300ml",
-   "virgin-coconut-oil-350ml"
-  ],
-  "virgin-coconut-oil-300ml": [
-   "coconut-oil-100ml",
-   "virgin-coconut-oil-250ml",
-   "virgin-coconut-oil-350ml"
-  ],
-  "virgin-coconut-oil-350ml": [
-   "coconut-oil-100ml",
-   "virgin-coconut-oil-250ml",
-   "virgin-coconut-oil-300ml"
-  ],
-  "body-butter-300ml": [
-   "shea-butter-350ml",
-   "black-liquid-soap-500ml",
-   "black-soap-300g"
-  ],
-  "shea-butter-350ml": [
-   "body-butter-300ml",
-   "black-liquid-soap-500ml",
-   "black-soap-300g"
-  ],
-  "black-liquid-soap-500ml": [
-   "body-butter-300ml",
-   "shea-butter-350ml",
-   "black-soap-300g"
-  ],
-  "black-soap-300g": [
-   "body-butter-300ml",
-   "shea-butter-350ml",
-   "black-liquid-soap-500ml"
-  ],
-  "hair-oil": [
-   "hair-butter",
-   "nourishing-shampoo-250ml",
-   "nourishing-conditioner-250ml"
-  ],
-  "hair-butter": [
-   "hair-oil",
-   "nourishing-shampoo-250ml",
-   "nourishing-conditioner-250ml"
-  ],
-  "nourishing-shampoo-250ml": [
-   "hair-oil",
-   "hair-butter",
-   "nourishing-conditioner-250ml"
-  ],
-  "nourishing-conditioner-250ml": [
-   "hair-oil",
-   "hair-butter",
-   "nourishing-shampoo-250ml"
   ]
  },
  "reviews": {
@@ -1837,19 +1018,7 @@
   "portable-steam-cleaner": [],
   "handheld-steam-iron": [],
   "sparkling-water-bottle": [],
-  "water-bottle-with-pearls": [],
-  "coconut-oil-100ml": [],
-  "virgin-coconut-oil-250ml": [],
-  "virgin-coconut-oil-300ml": [],
-  "virgin-coconut-oil-350ml": [],
-  "body-butter-300ml": [],
-  "shea-butter-350ml": [],
-  "black-liquid-soap-500ml": [],
-  "black-soap-300g": [],
-  "hair-oil": [],
-  "hair-butter": [],
-  "nourishing-shampoo-250ml": [],
-  "nourishing-conditioner-250ml": []
+  "water-bottle-with-pearls": []
  },
  "sortOrder": {
   "featured": [
@@ -1858,9 +1027,6 @@
    "aroma-diffuser",
    "stick-on-power-bank",
    "pocket-digital-camera",
-   "virgin-coconut-oil-250ml",
-   "body-butter-300ml",
-   "hair-butter",
    "kids-digital-camera",
    "phone-holder",
    "usb-car-charger",
@@ -1869,16 +1035,7 @@
    "portable-steam-cleaner",
    "handheld-steam-iron",
    "sparkling-water-bottle",
-   "water-bottle-with-pearls",
-   "coconut-oil-100ml",
-   "virgin-coconut-oil-300ml",
-   "virgin-coconut-oil-350ml",
-   "shea-butter-350ml",
-   "black-liquid-soap-500ml",
-   "black-soap-300g",
-   "hair-oil",
-   "nourishing-shampoo-250ml",
-   "nourishing-conditioner-250ml"
+   "water-bottle-with-pearls"
   ],
   "popular": [
    "portable-bluetooth-speaker",
@@ -1894,33 +1051,9 @@
    "sparkling-hand-fan",
    "pocket-digital-camera",
    "portable-steam-cleaner",
-   "handheld-steam-iron",
-   "coconut-oil-100ml",
-   "virgin-coconut-oil-250ml",
-   "virgin-coconut-oil-300ml",
-   "virgin-coconut-oil-350ml",
-   "body-butter-300ml",
-   "shea-butter-350ml",
-   "black-liquid-soap-500ml",
-   "black-soap-300g",
-   "hair-oil",
-   "hair-butter",
-   "nourishing-shampoo-250ml",
-   "nourishing-conditioner-250ml"
+   "handheld-steam-iron"
   ],
   "newest": [
-   "nourishing-conditioner-250ml",
-   "nourishing-shampoo-250ml",
-   "hair-butter",
-   "hair-oil",
-   "black-soap-300g",
-   "black-liquid-soap-500ml",
-   "shea-butter-350ml",
-   "body-butter-300ml",
-   "virgin-coconut-oil-350ml",
-   "virgin-coconut-oil-300ml",
-   "virgin-coconut-oil-250ml",
-   "coconut-oil-100ml",
    "water-bottle-with-pearls",
    "sparkling-water-bottle",
    "handheld-steam-iron",
@@ -1937,19 +1070,7 @@
    "kids-digital-camera"
   ],
   "price-asc": [
-   "coconut-oil-100ml",
-   "nourishing-shampoo-250ml",
-   "nourishing-conditioner-250ml",
-   "hair-butter",
-   "virgin-coconut-oil-250ml",
-   "body-butter-300ml",
-   "black-liquid-soap-500ml",
-   "black-soap-300g",
-   "hair-oil",
-   "virgin-coconut-oil-300ml",
    "electric-lint-remover",
-   "virgin-coconut-oil-350ml",
-   "shea-butter-350ml",
    "sparkling-hand-fan",
    "water-bottle-with-pearls",
    "sparkling-water-bottle",
@@ -1978,46 +1099,22 @@
    "sparkling-water-bottle",
    "water-bottle-with-pearls",
    "sparkling-hand-fan",
-   "virgin-coconut-oil-350ml",
-   "shea-butter-350ml",
-   "electric-lint-remover",
-   "virgin-coconut-oil-300ml",
-   "body-butter-300ml",
-   "black-liquid-soap-500ml",
-   "black-soap-300g",
-   "hair-oil",
-   "virgin-coconut-oil-250ml",
-   "hair-butter",
-   "nourishing-shampoo-250ml",
-   "nourishing-conditioner-250ml",
-   "coconut-oil-100ml"
+   "electric-lint-remover"
   ],
   "name": [
    "aroma-diffuser",
-   "black-liquid-soap-500ml",
-   "black-soap-300g",
-   "body-butter-300ml",
-   "coconut-oil-100ml",
    "electric-lint-remover",
-   "hair-butter",
-   "hair-oil",
    "handheld-steam-iron",
    "kids-digital-camera",
-   "nourishing-conditioner-250ml",
-   "nourishing-shampoo-250ml",
    "phone-holder",
    "pocket-digital-camera",
    "portable-bluetooth-speaker",
    "portable-steam-cleaner",
-   "shea-butter-350ml",
    "sparkling-hand-fan",
    "sparkling-water-bottle",
    "steam-iron",
    "stick-on-power-bank",
    "usb-car-charger",
-   "virgin-coconut-oil-250ml",
-   "virgin-coconut-oil-300ml",
-   "virgin-coconut-oil-350ml",
    "water-bottle-with-pearls"
   ]
  },
@@ -2069,13 +1166,13 @@
      "title": "Baby Showers",
      "slug": "baby-showers",
      "image": null,
-     "category": "skincare-essentials"
+     "category": "gadgets-lifestyle"
     },
     {
      "title": "Christenings & Celebrations",
      "slug": "christenings",
      "image": null,
-     "category": "virgin-coconut-oil"
+     "category": "home-kitchen"
     },
     {
      "title": "Graduations",

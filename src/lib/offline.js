@@ -149,8 +149,8 @@ export function reconcileCatalogData(path, data) {
       next.occasions = {
         ...next.occasions,
         items: next.occasions.items.map((item) => {
-          if (item.category === 'kids') {
-            return { ...item, category: item.slug === 'baby-showers' ? 'skincare-essentials' : 'virgin-coconut-oil' };
+          if (!ALLOWED_CATEGORIES.has(item.category)) {
+            return { ...item, category: item.slug === 'baby-showers' ? 'gadgets-lifestyle' : 'home-kitchen' };
           }
           return item;
         }),

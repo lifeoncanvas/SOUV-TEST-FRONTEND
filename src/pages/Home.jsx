@@ -19,7 +19,7 @@ export default function Home() {
   const catalogue = useCatalogue();
   return (
     <>
-      <Seo description="Souvenirs, gifts and natural care for every kind of moment — speakers, home and kitchen pieces, gadgets, virgin coconut oil, skincare and haircare."
+      <Seo description="Souvenirs and smart lifestyle gifts for every kind of moment — speakers, home and kitchen pieces, phone and car accessories, and gadgets."
         jsonLd={{ '@context': 'https://schema.org', '@type': 'Store', name: 'LICHT Signature Souvenirs', slogan: 'Memorable Moments. Beautifully Preserved.' }} />
       <Hero hero={content.hero} catalogue={catalogue} />
       <FocusBand catalogue={catalogue} />
@@ -207,7 +207,7 @@ function Collections({ categories }) {
         <Reveal className="lg:col-span-4">
           <span className="eyebrow">03 &nbsp; Collections</span>
           <h2 className="display-lg mt-6">Souvenirs for every kind of moment</h2>
-          <p className="lede mt-6 max-w-sm">From a speaker for the road to natural skincare and haircare essentials — gifts people actually use, and keep.</p>
+          <p className="lede mt-6 max-w-sm">From a speaker for the road to smart home and lifestyle essentials — gifts people actually use, and keep.</p>
           <Link to="/shop" className="btn-outline mt-9">View all products <ArrowUpRight size={15} /></Link>
         </Reveal>
         <div className="lg:col-span-8">
