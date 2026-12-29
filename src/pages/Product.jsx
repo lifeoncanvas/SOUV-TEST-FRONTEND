@@ -4,7 +4,7 @@ import { Heart, Truck, Gift, Upload, ShieldCheck } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { api } from '../lib/api';
 import { date as fmtDate, currencyCode, espees, pounds } from '../lib/format';
-import { getProductFallback, isCustomImageUrl, normalizeImageUrl, productImage, productImages } from '../lib/images';
+import { getProductFallback, hasProductImage, isCustomImageUrl, normalizeImageUrl, productImage, productImages } from '../lib/images';
 import ProductCard from '../components/ProductCard';
 import { QtyStepper } from '../components/CartDrawer';
 import { ErrorState, Field, Img, Notice, PageLoader, Price, Seo, Spinner, Stars } from '../components/ui';
@@ -83,9 +83,11 @@ function Gallery({ images, name, slug }) {
   const customImages = (images || [])
     .filter((img) => isCustomImageUrl(img?.url))
     .map((img) => ({ url: normalizeImageUrl(img.url), altText: img.altText || name }));
-  const list = customImages.length > 0
-    ? customImages
-    : productImages(slug).map((url, i) => ({ url, altText: images?.[i]?.altText || name }));
+  const list = hasProductImage(slug)
+    ? productImages(slug).map((url, i) => ({ url, altText: images?.[i]?.altText || name }))
+    : customImages.length > 0
+      ? customImages
+      : [{ url: fallback, altText: name }];
   const current = list[active] || list[0];
   return (
     <div className="grid gap-3 sm:grid-cols-[72px_1fr]">

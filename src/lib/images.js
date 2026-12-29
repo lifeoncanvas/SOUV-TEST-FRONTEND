@@ -76,7 +76,21 @@ export function normalizeImageUrl(url) {
   return trimmed;
 }
 
+export function hasProductImage(slugOrName) {
+  return PRODUCTS.has(slugOrName) || PRODUCTS.has(slugify(slugOrName));
+}
+
+export function hasCategoryImage(slug) {
+  return CATEGORIES.has(slug);
+}
+
 export const getProductFallback = (slug) => productImage(slug);
 export const getCategoryFallback = (slug) => categoryImage(slug);
-export const resolveProductImage = (url, slug) => (isCustomImageUrl(url) ? normalizeImageUrl(url) : productImage(slug));
-export const resolveCategoryImage = (url, slug) => (isCustomImageUrl(url) ? normalizeImageUrl(url) : categoryImage(slug));
+export const resolveProductImage = (url, slug) => {
+  if (hasProductImage(slug)) return productImage(slug);
+  return isCustomImageUrl(url) ? normalizeImageUrl(url) : DEFAULT_IMAGE;
+};
+export const resolveCategoryImage = (url, slug) => {
+  if (hasCategoryImage(slug)) return categoryImage(slug);
+  return isCustomImageUrl(url) ? normalizeImageUrl(url) : DEFAULT_IMAGE;
+};

@@ -124,7 +124,7 @@ export function reconcileCatalogData(path, data) {
 
   if (p === '/api/categories') {
     const bySlug = new Map(
-      (data || []).filter((c) => c && ALLOWED_CATEGORIES.has(c.slug)).map((c) => [c.slug, c]),
+      (data || []).filter((c) => c && ALLOWED_CATEGORIES.has(c.slug)).map((c) => [c.slug, { ...c, imageUrl: null }]),
     );
     return catalog.categories.map((c) => bySlug.get(c.slug) || c);
   }

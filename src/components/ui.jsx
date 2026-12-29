@@ -36,23 +36,13 @@ export function Seo({ title, description, image, type = 'website', jsonLd, noind
   );
 }
 
-/** Lazy image with a soft fade-in, warm placeholder tone, and frontend fallback. */
+/** Image with a warm placeholder background and reliable frontend fallback. */
 export function Img({ src, alt = '', className = '', imgClassName = '', eager = false, sizes, fallback = DEFAULT_IMAGE }) {
   const [imgSrc, setImgSrc] = useState(src || fallback);
-  // Remember which picture finished loading rather than a plain flag, so a load that fires before this
-  // component's effects run (cached or bundled images) is never undone and the picture cannot stay hidden.
-  const [loadedSrc, setLoadedSrc] = useState(null);
-  const ref = useRef(null);
-  const loaded = loadedSrc === imgSrc;
 
   useEffect(() => {
     setImgSrc(src || fallback);
   }, [src, fallback]);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (el && el.complete && el.naturalWidth > 0) setLoadedSrc(imgSrc);
-  }, [imgSrc]);
 
   const handleError = () => {
     if (fallback && imgSrc !== fallback) {
@@ -66,15 +56,13 @@ export function Img({ src, alt = '', className = '', imgClassName = '', eager = 
     <div className={`relative overflow-hidden bg-champagne ${className}`}>
       {imgSrc && (
         <img
-          ref={ref}
           src={imgSrc}
           alt={alt}
           sizes={sizes}
           loading={eager ? 'eager' : 'lazy'}
           decoding="async"
-          onLoad={() => setLoadedSrc(imgSrc)}
           onError={handleError}
-          className={`h-full w-full object-cover transition-opacity duration-700 ${loaded ? 'opacity-100' : 'opacity-0'} ${imgClassName}`}
+          className={`h-full w-full object-cover ${imgClassName}`}
         />
       )}
     </div>
