@@ -10,7 +10,7 @@ export default function BulkOrders() {
   return (
     <>
       <Seo title="Bulk & Event Orders" description={d.body?.slice(0, 155)} image={siteImage('bulk')} />
-      <PageHero eyebrow="Bulk & Event Orders" title={d.heading || 'Planning an Event? Let Us Help.'} text={d.body} image={siteImage('bulk')} imageAlt="An elegant event table">
+      <PageHero eyebrow="Bulk & Event Orders" title={d.heading || 'Planning an Event? Let Us Help.'} text={d.body} image={siteImage('bulk')} imageAlt="LICHT car phone charger beside its box">
         <a href="#quote" className="btn-dark mt-10">Request a Quote</a>
       </PageHero>
       <section className="container-site py-20">

@@ -287,7 +287,7 @@ function Reviews({ slug, p }) {
         <h2 className="display-md">Reviews</h2>
         {p.reviewCount > 0
           ? <p className="mt-3 flex items-center gap-2 text-sm"><Stars value={p.averageRating} /> {Number(p.averageRating).toFixed(1)} from {p.reviewCount}</p>
-          : <p className="mt-3 text-sm text-espresso-muted">No reviews yet.</p>}
+          : <p className="mt-3 text-sm text-espresso-muted">No reviews yet. Be the first to review this product.</p>}
         {user ? (
           <form onSubmit={submit} className="mt-8 space-y-4">
             <div className="flex gap-1" role="radiogroup" aria-label="Rating">

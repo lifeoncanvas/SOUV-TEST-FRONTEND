@@ -204,10 +204,10 @@ export function Testimonials() {
   return (
     <CrudList title="Testimonials" adminEndpoint="/api/admin/testimonials"
       blank={{ authorName: '', occasion: '', quote: '', rating: 5, active: true, placeholder: false, sortOrder: 0 }}
-      sortHint="Only publish genuine reviews with the customer's permission. Placeholder items are labelled on the site."
+      sortHint="Only publish genuine reviews with the customer's permission. Placeholder items are never shown on the site: untick Placeholder when you replace one with a real review."
       columns={[['Author', (t) => <>{t.authorName}<p className="text-xs text-espresso-muted">{t.occasion}</p></>], ['Quote', (t) => <span className="line-clamp-2 max-w-md">{t.quote}</span>], ['Rating', (t) => '★'.repeat(t.rating)],
         ['Status', (t) => <>{t.active ? 'Live' : 'Hidden'}{t.placeholder && <span className="ml-2 text-xs text-gold-deep">placeholder</span>}</>]]}
-      fields={[['authorName', 'Author name'], ['occasion', 'Occasion'], ['quote', 'Quote', 'textarea'], ['rating', 'Rating (1–5)', 'number'], ['sortOrder', 'Sort order', 'number'], ['active', 'Show on site', 'checkbox'], ['placeholder', 'Placeholder (label on site)', 'checkbox']]} />
+      fields={[['authorName', 'Author name'], ['occasion', 'Occasion'], ['quote', 'Quote', 'textarea'], ['rating', 'Rating (1–5)', 'number'], ['sortOrder', 'Sort order', 'number'], ['active', 'Show on site', 'checkbox'], ['placeholder', 'Placeholder (hidden from site)', 'checkbox']]} />
   );
 }
 

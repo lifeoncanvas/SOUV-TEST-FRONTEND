@@ -20,7 +20,7 @@ export default function Corporate() {
   return (
     <>
       <Seo title="Corporate Gifts" description={d.body?.slice(0, 155)} image={siteImage('corporate')} />
-      <PageHero eyebrow="Corporate Gifting" title={d.heading || 'Corporate Gifting, With a Signature Touch.'} text={d.body} image={siteImage('corporate')} imageAlt="A business meeting">
+      <PageHero eyebrow="Corporate Gifting" title={d.heading || 'Corporate Gifting, With a Signature Touch.'} text={d.body} image={siteImage('corporate')} imageAlt="LICHT stick-on power bank attached to a phone">
         <ul className="mt-8 space-y-3">
           {(d.points || []).map((p) => <li key={p} className="flex items-center gap-3 text-sm"><span className="h-px w-6 bg-gold" />{p}</li>)}
         </ul>

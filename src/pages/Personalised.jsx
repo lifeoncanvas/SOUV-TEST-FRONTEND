@@ -21,7 +21,7 @@ export default function Personalised() {
   return (
     <>
       <Seo title="Personalised Gifts" description="Personalise souvenirs with names, dates, initials, messages, logos and event details." image={siteImage('personalised')} />
-      <PageHero eyebrow="Personalised Gifting" title={d.heading || 'Make It Personal.'} text={d.body} image={siteImage('personalised')} imageAlt="Personalised stationery">
+      <PageHero eyebrow="Personalised Gifting" title={d.heading || 'Make It Personal.'} text={d.body} image={siteImage('personalised')} imageAlt="LICHT phone holder with a gold logo">
         <ul className="mt-8 flex flex-wrap gap-2">
           {(d.options || []).map((o) => <li key={o} className="border border-espresso/15 bg-ivory/70 px-4 py-2 font-display text-lg italic">{o}</li>)}
         </ul>

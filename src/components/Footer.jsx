@@ -26,7 +26,7 @@ export function NewsletterForm({ dark = true }) {
       setState('done'); setEmail(''); notify(r.message);
     } catch (err) { setState('idle'); setError(err.message); }
   };
-  if (state === 'done') return <p className={`font-display text-xl font-semibold uppercase tracking-tight ${dark ? 'text-white' : ''}`}>Thank you — a little letter will find you soon.</p>;
+  if (state === 'done') return <p className={`font-display text-xl font-semibold uppercase tracking-tight ${dark ? 'text-white' : ''}`}>Thank you — you're on our email list.</p>;
   return (
     <form onSubmit={submit} noValidate className="w-full">
       <div className={`flex items-center border-b ${dark ? 'border-ivory/30' : 'border-espresso/30'}`}>
@@ -54,7 +54,7 @@ export default function Footer() {
         <div className="max-w-sm">
           <Logo light markClassName="h-16" />
           <p className="mt-6 font-display text-3xl font-semibold uppercase leading-[0.95] tracking-tight text-white">Every moment deserves <span className="text-white/45">a signature.</span></p>
-          <p className="mt-6 text-sm leading-relaxed">Letters on new collections, studio notes and occasional private offers.</p>
+          <p className="mt-6 text-sm leading-relaxed">Sign up for emails about new collections, gift ideas and occasional special offers.</p>
           <div className="mt-4"><NewsletterForm /></div>
         </div>
         <div className="grid grid-cols-2 gap-6 sm:grid-cols-4">

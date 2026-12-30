@@ -200,30 +200,6 @@ export function useParallax(ref, speed = 0.08) {
   }, [ref, speed]);
 }
 
-/** Counts up to a number the first time it scrolls into view. Non-numeric values are shown as they are. */
-export function CountUp({ value, duration = 1200, format = (n) => n.toLocaleString() }) {
-  const ref = useRef(null);
-  const inView = useInView(ref, '0px');
-  const target = typeof value === 'number' ? value : Number(value);
-  const numeric = Number.isFinite(target) && value !== '' && value !== null;
-  const [n, setN] = useState(0);
-  useEffect(() => {
-    if (!numeric || !inView) return undefined;
-    if (reducedMotion()) { setN(target); return undefined; }
-    let raf;
-    const start = performance.now();
-    const tick = (t) => {
-      const k = Math.min((t - start) / duration, 1);
-      setN(target * (1 - (1 - k) ** 3));
-      if (k < 1) raf = requestAnimationFrame(tick);
-    };
-    raf = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(raf);
-  }, [inView, numeric, target, duration]);
-  if (!numeric) return <span ref={ref}>{value}</span>;
-  return <span ref={ref} className="tabular-nums">{format(Number.isInteger(target) ? Math.round(n) : n)}</span>;
-}
-
 /** Shows price in Espees (ESP) first with pounds (GBP) underneath. */
 export function Price({ value, gbp, prefix = '', className = '', espeeClassName = '', poundClassName = 'text-[0.82em] opacity-75', strike = false, align = 'start' }) {
   const alignCls = align === 'end' ? 'items-end text-right' : align === 'center' ? 'items-center text-center' : 'items-start text-left';

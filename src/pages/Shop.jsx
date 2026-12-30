@@ -131,7 +131,6 @@ export default function Shop() {
           <div className="mb-8 flex flex-wrap items-center justify-between gap-4 border-b border-espresso/10 pb-5">
             <div className="flex items-center gap-3">
               <button className="btn-outline !min-h-[40px] !px-4 lg:hidden" onClick={() => setFiltersOpen(true)}><SlidersHorizontal size={14} /> Filter</button>
-              <p className="text-sm text-espresso-muted">{data ? `${data.totalElements} ${data.totalElements === 1 ? 'piece' : 'pieces'}` : ' '}</p>
             </div>
             <div className="flex items-center gap-3">
               <form onSubmit={(e) => { e.preventDefault(); set({ q: new FormData(e.currentTarget).get('q') }); }} className="hidden sm:block">

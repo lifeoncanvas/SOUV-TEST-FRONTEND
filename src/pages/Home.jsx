@@ -3,11 +3,10 @@ import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Plus } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { api } from '../lib/api';
-import { espees, pounds } from '../lib/format';
 import ProductCard from '../components/ProductCard';
 import { NewsletterForm } from '../components/Footer';
 import { getCategoryFallback, productImages, resolveCategoryImage } from '../lib/images';
-import { CountUp, Img, Price, Reveal, Seo, Spinner, Stars, useInView, useParallax } from '../components/ui';
+import { Img, Price, Reveal, Seo, Spinner, Stars, useInView, useParallax } from '../components/ui';
 import { occasionImage } from '../lib/siteImages';
 
 /* Products shown like a spec sheet on the homepage. Change the slugs to feature other products. */
@@ -16,14 +15,14 @@ const SPOTLIGHT_PRODUCT = 'portable-bluetooth-speaker';
 
 export default function Home() {
   const { content } = useApp();
-  const catalogue = useCatalogue();
+  const categories = useCategories();
   return (
     <>
       <Seo description="Souvenirs and smart lifestyle gifts for every kind of moment — speakers, home and kitchen pieces, phone and car accessories, and gadgets."
         jsonLd={{ '@context': 'https://schema.org', '@type': 'Store', name: 'LICHT Signature Souvenirs', slogan: 'Memorable Moments. Beautifully Preserved.' }} />
-      <Hero hero={content.hero} catalogue={catalogue} />
-      <FocusBand catalogue={catalogue} />
-      <Collections categories={catalogue.categories} />
+      <Hero hero={content.hero} />
+      <FocusBand />
+      <Collections categories={categories} />
       <Bestsellers />
       <Spotlight />
       <Occasions data={content.occasions} />
@@ -35,16 +34,10 @@ export default function Home() {
   );
 }
 
-/** Categories plus a summary of the live catalogue, for the counters. */
-function useCatalogue() {
-  const [state, setState] = useState({ categories: null, products: [], total: 0 });
-  useEffect(() => {
-    Promise.all([
-      api('/api/categories').catch(() => []),
-      api('/api/products?category=all&size=60').catch(() => ({ content: [], totalElements: 0 })),
-    ]).then(([categories, page]) => setState({ categories, products: page.content || [], total: page.totalElements || 0 }));
-  }, []);
-  return state;
+function useCategories() {
+  const [categories, setCategories] = useState(null);
+  useEffect(() => { api('/api/categories').then(setCategories).catch(() => setCategories([])); }, []);
+  return categories;
 }
 
 function useProduct(slug) {
@@ -88,7 +81,7 @@ function Callout({ title, text, className = '', side = 'left', light = true }) {
 }
 
 /* 01 — Hero: oversized grotesk type beside a product framed like a spec sheet. */
-function Hero({ hero, catalogue }) {
+function Hero({ hero }) {
   const h = hero || {};
   const p = useProduct(HERO_PRODUCT);
   const img = productImages(HERO_PRODUCT)[0];
@@ -113,11 +106,6 @@ function Hero({ hero, catalogue }) {
               <span className="arrow-dot border-espresso/40 group-hover:border-gold group-hover:bg-gold group-hover:text-white"><ArrowRight size={14} /></span>
               {h.secondaryCta || 'Explore the collections'}
             </a>
-          </div>
-          <div className="mt-auto flex flex-wrap gap-x-10 gap-y-4 border-t border-espresso/15 pt-6 max-lg:mt-14">
-            <Meta value={catalogue.total || '—'} label="Products" />
-            <Meta value={catalogue.categories?.length || '—'} label="Collections" />
-            <Meta value={catalogue.products.length ? espees(Math.min(...catalogue.products.map((x) => Number(x.price)))) : '—'} sub={catalogue.products.length ? pounds(Math.min(...catalogue.products.map((x) => Number(x.price)))) : ''} label="Prices from" />
           </div>
         </div>
 
@@ -147,31 +135,13 @@ function Hero({ hero, catalogue }) {
   );
 }
 
-function Meta({ value, sub, label }) {
-  return (
-    <div>
-      <p className="font-display text-2xl font-semibold tabular-nums tracking-tight"><CountUp value={value} /></p>
-      {sub && <p className="font-mono text-xs tabular-nums text-espresso-muted">{sub}</p>}
-      <p className="index-label mt-1">{label}</p>
-    </div>
-  );
-}
-
-/* 02 — Dark focus band with live catalogue figures. */
-function FocusBand({ catalogue }) {
-  const units = catalogue.products.reduce((n, p) => n + (Number(p.stock) || 0), 0);
-  const ready = catalogue.products.filter((p) => p.inStock).length;
+/* 02 — Dark focus band. */
+function FocusBand() {
   const img = productImages('steam-iron')[0];
-  const stats = [
-    [catalogue.total || '—', 'Products in the range'],
-    [catalogue.categories?.length || '—', 'Collections'],
-    [ready || '—', 'In stock now'],
-    [units || '—', 'Units ready to ship'],
-  ];
   return (
     <section className="bg-ink text-white">
-      <div className="grid lg:grid-cols-12">
-        <Reveal className="flex flex-col justify-between gap-10 px-5 py-16 sm:px-8 lg:col-span-4 lg:px-12 lg:py-20">
+      <div className="mx-auto grid max-w-site lg:grid-cols-[1fr_auto] min-[1440px]:pr-12">
+        <Reveal className="flex flex-col justify-between gap-10 px-5 py-16 sm:px-8 lg:px-12 lg:py-20">
           <div>
             <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-white/50"><span className="text-gold">/ 02</span>&nbsp;&nbsp;Our focus</p>
             <h2 className="display-lg mt-6">Chosen in<br />every detail</h2>
@@ -179,20 +149,12 @@ function FocusBand({ catalogue }) {
           </div>
           <Link to="/about" className="group inline-flex items-center gap-3 text-[13px] font-medium">Our approach <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" /></Link>
         </Reveal>
-        <InView className="relative min-h-[320px] overflow-hidden lg:col-span-5">
-          <ParallaxImg src={img} alt="" aria-hidden="true" loading="lazy" speed={0.1} className="absolute inset-0 h-full w-full object-cover opacity-80 grayscale-[35%]" />
-          <div className="tech-grid-dark absolute inset-0 bg-gradient-to-r from-ink/40 to-transparent" />
-          <SpecFrame className="left-[18%] top-[20%] h-[55%] w-[58%]" />
-          <span className="absolute bottom-5 left-5 font-mono text-[10px] uppercase tracking-[0.14em] text-white/60">LICHT Signature / Steam Iron</span>
+        <InView className="relative aspect-square w-full overflow-hidden lg:w-[min(50vw,680px)]">
+          <img src={img} alt="" aria-hidden="true" loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-90" />
+          <div className="tech-grid-dark absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent" />
+          <SpecFrame className="left-[48%] top-[18%] h-[67%] w-[44%]" />
+          <span className="absolute bottom-5 left-5 font-mono text-[10px] uppercase tracking-[0.14em] text-white/90">LICHT Signature / Steam Iron</span>
         </InView>
-        <div className="grid grid-cols-2 border-white/10 lg:col-span-3 lg:grid-cols-1 lg:border-l">
-          {stats.map(([v, l], i) => (
-            <Reveal key={l} delay={i * 80} className="flex flex-col justify-center border-b border-white/10 px-6 py-8 lg:px-10">
-              <p className="font-display text-4xl font-medium tabular-nums tracking-tight"><CountUp value={v} /></p>
-              <p className="mt-1 text-[13px] text-white/55">{l}</p>
-            </Reveal>
-          ))}
-        </div>
       </div>
     </section>
   );
@@ -329,7 +291,7 @@ function Occasions({ data }) {
       <div className="scrollbar-none mt-12 flex snap-x snap-mandatory gap-3 overflow-x-auto px-5 pb-2 sm:px-8 lg:px-12">
         {items.map((o, i) => (
           <Link key={o.slug} to={`/shop/${o.category}`} className="group relative w-[72vw] max-w-[300px] shrink-0 snap-start bg-linen sm:w-[280px]">
-            <Img src={occasionImage(o.slug)} alt={o.title} className="aspect-[3/4]" imgClassName="transition-transform duration-[1400ms] ease-silk group-hover:scale-105" />
+            <Img src={occasionImage(o.slug)} alt={o.title} className="aspect-square" imgClassName="transition-transform duration-[1400ms] ease-silk group-hover:scale-105" />
             <div className="flex items-center justify-between gap-3 border-t border-espresso/10 p-4">
               <div>
                 <span className="index-label">{String(i + 1).padStart(2, '0')}</span>
@@ -404,17 +366,31 @@ function CtaBand({ data }) {
   );
 }
 
-/* 09 — Testimonials carousel. */
+/* 09 — Testimonials carousel, or an invitation while there are no real reviews. */
 function Testimonials() {
-  const [items, setItems] = useState([]);
+  const [items, setItems] = useState(null);
   const [i, setI] = useState(0);
-  useEffect(() => { api('/api/testimonials').then(setItems).catch(() => {}); }, []);
+  useEffect(() => { api('/api/testimonials').then((r) => setItems(r.filter((x) => !x.placeholder))).catch(() => {}); }, []);
   useEffect(() => {
-    if (items.length < 2) return undefined;
+    if (!items || items.length < 2) return undefined;
     const t = setInterval(() => setI((x) => (x + 1) % items.length), 7000);
     return () => clearInterval(t);
-  }, [items.length]);
-  if (!items.length) return null;
+  }, [items]);
+  if (!items) return null;
+  if (!items.length) {
+    return (
+      <section className="border-t border-espresso/10 py-20 lg:py-28">
+        <div className="container-site grid gap-10 lg:grid-cols-12">
+          <div className="lg:col-span-4"><span className="eyebrow">09 &nbsp; Kind words</span></div>
+          <div className="lg:col-span-8">
+            <h2 className="font-display text-2xl font-medium leading-snug tracking-tight sm:text-4xl">No reviews yet</h2>
+            <p className="lede mt-4 max-w-lg">Bought something from us? Be the first to share your experience by leaving a review on the product's page.</p>
+            <Link to="/shop" className="btn-outline mt-8">Browse products <ArrowUpRight size={15} /></Link>
+          </div>
+        </div>
+      </section>
+    );
+  }
   const t = items[i];
   return (
     <section className="border-t border-espresso/10 py-20 lg:py-28">
@@ -433,7 +409,6 @@ function Testimonials() {
           <Stars value={t.rating} className="text-base" />
           <blockquote className="mt-5 font-display text-2xl font-medium leading-snug tracking-tight text-balance sm:text-4xl">“{t.quote}”</blockquote>
           <p className="mt-8 font-mono text-[11px] uppercase tracking-[0.14em]">{t.authorName}{t.occasion && <span className="text-espresso-muted"> — {t.occasion}</span>}</p>
-          {t.placeholder && <p className="mt-2 font-mono text-[10px] uppercase tracking-wide text-gold">Placeholder testimonial</p>}
         </div>
       </div>
     </section>

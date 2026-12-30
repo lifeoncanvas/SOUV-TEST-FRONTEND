@@ -1,13 +1,13 @@
 /**
- * Pictures for the storefront's content sections (hero, about, occasions, gift boxes, Instagram grid,
+ * Pictures for the storefront's content sections (hero, occasions, gift boxes, Instagram grid,
  * corporate / personalised / bulk banners). Like product pictures, they live in the frontend: image URLs in
  * the database's site-content blocks are ignored.
  *
- * To replace one, drop a file into src/assets/site/ named after its key, e.g. hero.jpg, about-2.jpg,
+ * To replace one, drop a file into src/assets/site/ named after its key, e.g. hero.jpg,
  * occasion-weddings.jpg, gift-box-the-wedding-box.jpg, instagram-3.jpg, corporate.jpg. A file there always
  * wins; otherwise the section reuses the matching product or category photo below.
  */
-import { DEFAULT_IMAGE, categoryImage, productImage, productImages, slugify } from './images';
+import { DEFAULT_IMAGE, productImage, productImages, slugify } from './images';
 
 const files = import.meta.glob('../assets/site/*.{png,jpg,jpeg,webp,avif,svg}', { eager: true, query: '?url', import: 'default' });
 const SITE = new Map(Object.entries(files).map(([path, url]) => [path.split('/').pop().replace(/\.[^.]+$/, ''), url]));
@@ -16,28 +16,30 @@ const keepsakeBox = productImages('the-signature-keepsake-box');
 
 const DEFAULTS = {
   hero: keepsakeBox[0],
-  'about-2': productImage('hand-thrown-keepsake-cups'),
-  'about-3': productImage('personalised-soy-candle'),
-  'occasion-weddings': categoryImage('wedding-souvenirs'),
-  'occasion-birthdays': categoryImage('birthday-gifts'),
-  'occasion-baby-showers': productImage('water-bottle-with-pearls'),
-  'occasion-christenings': productImage('aroma-diffuser'),
-  'occasion-graduations': productImage('linen-notebook-pen-set'),
-  'gift-box-the-signature-box': keepsakeBox[0],
-  'gift-box-the-celebration-box': categoryImage('gift-boxes'),
-  'gift-box-the-wedding-box': productImage('monogrammed-ring-dish'),
-  'gift-box-the-corporate-box': productImage('leather-travel-pouch'),
-  'gift-box-the-luxury-box': productImage('initial-pendant-necklace'),
+  // Products from the current catalogue. Their photos are square, so the pages show them in square frames.
+  'occasion-weddings': productImage('water-bottle-with-pearls'),
+  'occasion-birthdays': productImage('sparkling-hand-fan'),
+  'occasion-anniversaries': productImage('aroma-diffuser'),
+  'occasion-baby-showers': productImage('kids-digital-camera'),
+  'occasion-christenings': productImage('sparkling-water-bottle'),
+  'occasion-graduations': productImage('stick-on-power-bank'),
+  'occasion-corporate-events': productImage('phone-holder'),
+  'occasion-celebrations': productImage('portable-bluetooth-speaker'),
+  'gift-box-the-signature-box': productImage('aroma-diffuser'),
+  'gift-box-the-celebration-box': productImage('sparkling-hand-fan'),
+  'gift-box-the-wedding-box': productImage('water-bottle-with-pearls'),
+  'gift-box-the-corporate-box': productImage('usb-car-charger'),
+  'gift-box-the-luxury-box': productImage('sparkling-water-bottle'),
   'instagram-1': productImage('personalised-soy-candle'),
   'instagram-2': productImage('hand-thrown-keepsake-cups'),
   'instagram-3': productImage('initial-pendant-necklace'),
   'instagram-5': productImage('artisan-chocolate-favour-box'),
-  'instagram-6': 'occasion-celebrations',
+  'instagram-6': productImage('portable-bluetooth-speaker'),
   'instagram-7': productImage('canvas-event-tote'),
   'instagram-8': productImage('pressed-bloom-keepsake-frame'),
-  corporate: 'occasion-corporate-events',
-  personalised: productImage('linen-notebook-pen-set'),
-  bulk: 'occasion-celebrations',
+  corporate: productImage('stick-on-power-bank'),
+  personalised: productImage('phone-holder'),
+  bulk: productImage('usb-car-charger'),
 };
 
 /** Picture for a content-section key (see the file comment). Never empty. */

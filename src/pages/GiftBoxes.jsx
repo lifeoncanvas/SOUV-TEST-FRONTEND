@@ -23,7 +23,7 @@ export default function GiftBoxes() {
       <section className="container-site grid gap-6 py-20 sm:grid-cols-2 lg:grid-cols-5">
         {boxes.map((b, i) => (
           <Reveal key={b.title} delay={i * 70}>
-            <Img src={giftBoxImage(b.title)} alt={b.title} className="aspect-[3/4]" />
+            <Img src={giftBoxImage(b.title)} alt={b.title} className="aspect-square" />
             <h2 className="mt-4 font-display text-2xl">{b.title}</h2>
             <p className="mt-1 text-sm text-espresso-muted">{b.description}</p>
           </Reveal>

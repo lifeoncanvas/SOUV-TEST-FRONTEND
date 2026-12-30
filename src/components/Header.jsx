@@ -64,7 +64,7 @@ export default function Header() {
             <nav className="hidden items-center gap-9 lg:flex" aria-label="Main">
               {NAV.map((n) => (
                 <NavLink key={n.to} to={n.to} end={n.to === '/'}
-                  className={({ isActive }) => `relative text-[13px] font-medium transition-colors after:absolute after:-bottom-2 after:left-0 after:h-[2px] after:bg-gold after:transition-all ${isActive ? 'text-ink after:w-full' : 'text-espresso-soft after:w-0 hover:text-ink'}`}>
+                  className={({ isActive }) => `relative text-[14px] font-medium transition-colors after:absolute after:-bottom-2 after:left-0 after:h-[2px] after:bg-gold after:transition-all ${isActive ? 'text-ink after:w-full' : 'text-espresso-soft after:w-0 hover:text-ink'}`}>
                   {n.label}
                 </NavLink>
               ))}
